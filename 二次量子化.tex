@@ -7168,7 +7168,7 @@ $$\psi(\vb{r}^{}_1,t^{}_1)=\hat{\tau}\qty(t^{}_1)\psi\qty(\vb{r}^{}_1)=\int K(\v
 同时由于算符$\hat{\tau}\qty(t^{}_1-t^{}_0)$使得两个坐标态的时间一致，因此可以写出密度矩阵表示的核
 \begin{equation}K(\vb{r}^{}_1,t^{}_1;\vb{r}^{}_0,t^{}_0)=\hat{\tau}\qty(t^{}_1-t^{}_0)\zeta^{(1)}(\vb{r}^{}_0,\vb{r}^{}_1)\theta\qty(t^{}_1-t^{}_0).\end{equation}
 因而我们可以说，积分核$K$确定了粒子在$t^{}_0$时刻从$\vb{r}^{}_0$位置处，在$t^{}_1$时刻运动到$\vb{r}^{}_1$处的相干性振幅，体现了波包在传播中的概率。基于这样的物理性质，我们将这个核称为粒子的\textbf{传播子 \textit{Propagator}}，是粒子微观性质的体现，下面我们来具体计算两个积分核。
-\subsubsection{传播子的路径积分表示}
+\subsubsection{传播子的路径积分表示}\label{Cc2erfg0}
 \noindent 若粒子的能量守恒，则在能级态下积分核的结果是显而易见的，只需要用密度矩阵元(\ref{napless})计算即可。由于这里只涉及单粒子，所以不需要额外参数$\xi$的参与，同时在粒子运动过程中相应的能级$E^{}_n$和能级态$\ket{n}=\psi^{}_n$保持不变，因此$w^{}_{mn}=\delta^{}_{mn}$。于是我们得到定态的相干核和含时的传播子为
 \begin{equation}\begin{aligned}&K\qty(\vb{r}^{}_1,\vb{r}^{}_0)=\sum_n\braket{\vb{r}^{}_1}{n}\braket{n}{\vb{r}^{}_0}=\sum_n\psi^{*}_n\qty(\vb{r}^{}_0)\psi^{}_n\qty(\vb{r}^{}_1);\\&K\qty(\vb{r}^{}_1,t^{}_1;\vb{r}^{}_0,t^{}_0)=\theta\qty(t^{}_1-t^{}_0)\sum_n\psi^{*}_n\qty(\vb{r}^{}_0)\psi^{}_n\qty(\vb{r}^{}_1)\exp{\frac{-iE^{}_n}{\hbar}\qty(t^{}_1-t^{}_0)}.\end{aligned}\label{Vonnerru}\end{equation}
 当然读者也可以利用\textsl{Dirac}符号直接计算，比如参考\cite{L488}中的推导，这里不做展示。同时我们还能以此得到传播子满足的方程，态$\psi^{}_n\qty(\vb{r}^{}_1)$满足\textsl{Schrödinger}方程
@@ -7328,11 +7328,11 @@ $$Z^{}_{\text{flu}}=\bigintsss_{x^{}_i}^{x^{}_f}\exp{\frac{i}{\hbar}\int_0^{\mat
 若我们根据泛函积分定义(\ref{feimanlj21})计算，上述积分的数值为
 $$Z^{}_{\text{flu}}=\bigintsss\exp{\frac{i}{2\hbar}\int\qty(\omega^2-\omega^2_0)y^2_{\omega}\frac{\dd\omega}{2\pi}}\dd{y^{}_{\omega}}.$$
 连续谱不太方便计算，我们按照一般的逻辑改成离散谱$\omega=\dfrac{2\pi n}{\mathfrak T},\quad n\in\Z$，于是积分给出
-\begin{equation}\begin{aligned}Z^{}_{\text{flu}}&=\bigintsss\exp{\frac{i}{2\hbar}\sum_{n=-\infty}^{\infty}\qty(\qty(\frac{2\pi n}{T})^2-\omega^2_0)y^2_n}\prod_n\dd{y^{}_n}\\&=\prod_{n=-\infty}^{\infty}\bigintsss\exp{\frac{i}{2\hbar}\qty(\qty(\frac{2\pi n}{T})^2-\omega^2_0)y^2_n}\dd{y^{}_n}.\end{aligned}\end{equation}
+\begin{equation}\begin{aligned}Z^{}_{\text{flu}}&=\bigintsss\exp{\frac{i}{2\hbar}\sum_{n=-\infty}^{\infty}\qty(\qty(\frac{2\pi n}{\mathfrak T})^2-\omega^2_0)y^2_n}\prod_n\dd{y^{}_n}\\&=\prod_{n=-\infty}^{\infty}\bigintsss\exp{\frac{i}{2\hbar}\qty(\qty(\frac{2\pi n}{\mathfrak T})^2-\omega^2_0)y^2_n}\dd{y^{}_n}.\end{aligned}\end{equation}
 这就是\textsl{Gau\ss}积分的连乘，不难得到结果为
 $$Z^{}_{\text{flu}}=\prod_{n=-\infty}^{\infty}\sqrt{2\pi i\hbar\qty{\qty(-\frac{2\pi n}{\mathfrak T})^2+\omega^2_0}^{-1}}.$$
 需要强调的是\emph{这是解析延拓的结果}，因为相位震荡本身不可积，后续我们默认此操作合法。这个结果是发散的发散，为了符合实际理论需要做正规化处理，我们这里直接给出结果
-\begin{equation}Z^{}_{\text{flu}}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}},\end{equation}
+\begin{equation}Z^{}_{\text{flu}}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}},\label{CDce60ef}\end{equation}
 具体技术细节参见第\ref{M+-+00.RG}节，于是一维谐振子的路径积分最终为
 \begin{equation}\braket{x^{}_i}{x^{}_f}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}}\exp{\frac{i\omega^{}_0}{2\hbar\sin(\omega^{}_0\mathfrak T)}\qty(x^2_f\cos(\omega^{}_0\mathfrak T)-x^{}_ix^{}_f)}.\end{equation}
 我们来计算其总配分函数，也就是乘上涨落部分和经典部分配分函数的乘积。代入周期边界(\ref{9876r*})，我们得到
@@ -7916,6 +7916,28 @@ $$\begin{aligned}Z(\vb{J})=&\exp{\frac{i}{\hbar}\int\qty[\Lambda^{}_1-\vb{J}^{}_
 忽略这里的常数和函数$I$后，我们根据式(\ref{bufang})得到有效作用量为
 \begin{equation}\Gamma(\bm{\eta})=F+\int\vb{J}\cdot\bm{\eta}\dd\Omega=\int\Lambda(\bm{\eta})\dd\Omega+\frac{i\hbar}{2}\ln\abs{\mathscr H^{\bm{\eta}}_{ij}(\Lambda^{}_1)}.\label{shizhendisttSs}\end{equation}
 可见$\Gamma$只和序参量有关，这正是我们所需要的。并且在形式上，第一项是经典演化路径的作用量，因此在最低阶近似中，\textsl{Hessian}的行列式起到了表征涨落的角色，这和第\ref{lujingjjf}节中的表述一致。\\
+\\
+对于\textsl{Gaussian}型$\Lambda^{}_1$，我们可以对\textsl{Hessian}行列式做一定的评述。在二次型下，我们可以将\textit{Lagrangian}写为
+\begin{equation}\Lambda^{}_1(\vb{q})=\vb{q}\cdot\hat{\mathcal D}\vb{q}\implies \mathscr H^{\bm{\eta}}_{ij}(\Lambda^{}_1)=\hat{\mathcal D},\end{equation}
+其中$\hat{\mathcal D}$是相应的算符，它和位形$\vb{q}$无关。这样，\textsl{Hessian}行列式就是此算符的行列式
+\begin{equation}\abs{\mathscr H^{\bm{\eta}}_{ij}(\Lambda^{}_1)}=\det(\hat{\mathcal D}).\end{equation}
+为了计算此行列式，我们不妨回到本征值连乘，假设在某一向量空间下算符可对角化，则行列式为
+$$\det(\hat{\mathcal D})=\prod_k\lambda^{}_k=\prod_k\hat{\mathcal D}^{}_k,\quad \abs{\hat{\mathcal D}} x^{(k)}=\lambda^{}_kx^{(k)}.$$
+我们知道计算连乘最简便的方法，是取对数变为求和，因此对于此算符$\hat{\mathcal D}$，我们有
+\begin{equation}\det(\hat{\mathcal D})=\prod_k\lambda^{}_k=\exp{\sum_k\ln(\lambda^{}_k)}=\exp{\tr(\ln\hat{\mathcal D})}.\label{DFwrt66}\end{equation}
+其中最后一步，我们将$\ln\hat{\mathcal D}$当作一个整体算符处理，可以证明其本征值为
+\begin{equation}\ln\hat{\mathcal D}x^{(k)}=\ln(\lambda^{}_k)x^{(k)}.\end{equation}
+当然需要说明的是，上述的对角化是完全的，它同时对角化了向量空间的算符，以及内部的矩阵。这里特别指出，对于\textsl{Dirac}场，其位形是旋量$\bm{\psi}$，\textsl{Dirac}算符$\hat{\slashed{\mathcal D}}$里包含$\gamma$矩阵，比如自由场
+$$\hat{\slashed{\mathcal D}}=i\gamma^\mu\partial^{}_\mu-m=\mqty(-i\partial^{}_3-m+\cdots&\cdots\\ \cdots&i\partial^{}_3-m+\cdots).$$
+主要这在外层就是一个矩阵，因此本征值$\lambda^{}_k$应当满足矩阵方程，加上旋量指标$\tilde{i}$我们写出
+\begin{equation}\hat{\slashed{\mathcal D}}^{}_{\tilde{i}\tilde{j}}\bm{\psi}^{\tilde{j}}_{(k)}=\lambda^{\qty(\tilde{i})}_k\bm{\psi}^{\tilde{i}}_{(k)}.\end{equation}
+于是在求迹时，我们应当对这两个指标同时求和，其中对旋量指标$\tilde{i}$的求和，给出$\gamma$矩阵的迹，我们记为$\Tr$
+\begin{equation}\Tr(\hat{\slashed{\mathcal D}}^{}_{\tilde{i}\tilde{j}})=\sum_{\tilde{j}}\lambda^{\qty(\tilde{i})}\sim \gamma^{\tilde{i}}_{\tilde{j}}.\label{VAFG4GH0}\end{equation}
+相对的，小写$\tr$现在代表对纯函数算符求迹，将总迹写为
+$$\Tr\otimes\tr(\hat{\slashed{\mathcal D}}^{}_{\tilde{i}\tilde{j}})=\Tr(\sum_k\lambda^{\qty(\tilde{i})}_k)=\sum_{k,\tilde{i}}\lambda^{(\tilde{i})}_k,$$
+则\textsl{Dirac}场算符的行列式(\ref{DFwrt66})应当写为
+\begin{equation}\det(\hat{\slashed{\mathcal D}})=\prod_{k,\tilde{i}}\lambda^{(\tilde{i})}_k=\exp{\sum_{k,\tilde{i}}\ln(\lambda^{(\tilde{i})}_k)}=\exp{\Tr\otimes\tr(\ln\hat{\slashed{\mathcal D}})}.\label{Vf3rtg4g0}\end{equation}
+这是需要特别注意的，在函数算符之外，我们需要考虑到旋量所导致的矩阵性，因此要同时求迹。\\
 \\
 根据\textsl{Landau}理论，热力学场中的热力学函数应取到极值，特别的对于自由能和自由焓应取到极小。在现在的记号下，这意味着对于有效作用量$\Gamma$满足
 \begin{equation}\eval{\pdv{\Gamma}{\bm{\eta}(x)}}_{\bm{\eta}^{}_0}=\eval{\vb{J}(x)}_{\bm{\eta}^{}_0}=\vb{0},\quad \Gamma\qty[\bm{\eta}^{}_0(x)]=\Gamma_{\text{min}}.\label{RE+-H*//-/UH}\end{equation}
@@ -10353,17 +10375,13 @@ $$\abs{\mathscr H^{\psi}(\Lambda)}=-2\det(\square+m^2),$$
 \\
 现在我们希望直接计算泛函行列式，以避免连乘导致的发散性。根据行列式的性质，矩阵乘积和行列式乘积同态$\det(\vb{A}\vb{B})=\det(\vb{A})\det(\vb{B})$，我们不难得到
 \begin{equation}\det(\square+m^2-\lambda)=\det{(\square+m^2)\qty(1-\frac{\lambda}{\square+m^2})}=\det(\square+m^2)\det(1-\frac{\lambda}{\square+m^2}).\end{equation}
-在最后一步中，第一项对应自由\textsl{KG}场的泛函行列式$Z^{}_{KG}(0)$，第二项是相互作用导致的额外部分。现在我们要证明的是，这一项是收敛的，并且可以从关联函数得到。先回到连乘，我们知道计算连乘最简便的方法，是取对数变为求和，因此对于任意的算符$\hat{\mathcal D}$，我们有
-\begin{equation}\det(\hat{\mathcal D})=\prod_k\hat{\mathcal D}^{}_k=\exp{\sum_k\ln(\hat{\mathcal D}^{}_k)}=\exp{\tr(\ln\hat{\mathcal D})}.\label{DFwrt66}\end{equation}
-其中最后一步，我们将$\ln\hat{\mathcal D}$当作一个整体算符处理，前一步的求和就是求它的迹。对于微扰$\lambda\to0$，我们将对数展开得到
+在最后一步中，第一项对应自由\textsl{KG}场的泛函行列式$Z^{}_{KG}(0)$，第二项是相互作用导致的额外部分。现在我们要证明的是，这一项是收敛的，并且可以从关联函数得到。对于微扰$\lambda\to0$，我们将对数展开得到
 $$\det(1-\frac{\lambda}{\square+m^2})=\exp{\tr\ln(1-\frac{\lambda}{\square+m^2})}=\exp{-\sum_{u=1}\frac{1}{u}\tr\qty(\frac{\lambda}{\square+m^2})^u},$$
 从而路径积分(\ref{lujing666hg7})给出
 \begin{equation}Z(0)=\sqrt{\frac{-i\pi}{\det(\square+m^2)}}\sqrt{\det(1-\frac{\lambda}{\square+m^2})^{-1}}=Z^{}_{KG}(0)\exp{\sum_{u=1}\frac{1}{2u}\tr\qty(\frac{\lambda}{\square+m^2})^u}.\label{esFSDFnn0688}\end{equation}
 现在我们将指数打开到一阶
 \begin{equation}Z(0)=Z^{}_{KG}(0)\qty{1+\sum_{u=1}\frac{1}{2u}\tr\qty(\frac{\lambda}{\square+m^2})^u},\label{esgsddyann098}\end{equation}
-这里在形式上假设了上述级数收敛，证明这个假设还要更多具体细节。\\
-\\
-现在我们按前文中，正常的微扰展开计算路径积分，打开相互作用
+这里在形式上假设了上述级数收敛，证明这个假设还要更多具体细节。按前文中正常的微扰展开计算路径积分，打开相互作用
 $$\begin{aligned}Z(0)&=\bigintsss\D\psi\exp(iS^{}_{KG})\qty{1+\sum_{u=1}\frac{1}{u!}\qty(i\lambda\int_{\M}\psi^2\dd\Omega)^u}\\&=Z^{}_{KG}(0)+\sum_{u=1}\frac{1}{u!}\bigintsss\D\psi\exp(iS^{}_{KG})\qty(i\lambda\int_{\M}\psi^2\dd\Omega)^u.\end{aligned}$$
 这个结果和式(\ref{esgsddyann098})等价，因此我们得到级数等价
 $$Z^{}_{KG}(0)\sum_{u=1}\frac{1}{2u}\tr\qty(\frac{\lambda}{\square+m^2})^u=\sum_{u=1}\frac{1}{u!}\bigintsss\D\psi\exp(iS^{}_{KG})\qty(i\lambda\int_{\M}\psi^2\dd\Omega)^u,$$
@@ -12539,7 +12557,7 @@ $$\qty(\hat{\slashed{\DD}}-mc)\qty(\hat{\slashed{\DD}}+mc)\bm{\psi}=0,$$
 则我们会得到额外的线性方程$\qty(\hat{\slashed{\DD}}+mc)\bm{\psi}=0$的解，这在正规波动方程(\ref{bbggOOI})中是没有的，和代数方程平方后多出的解是类似的。既然$\hat{\DD}^{}_A$不对易，则我们需要另外的手段来化简方程。注意到$\bm{\gamma}^A$的反对易性，我们给出
 \begin{equation}\bm{\gamma}^A\bm{\gamma}^B=\frac{1}{2}\qty(\comm{\bm{\gamma}^A}{\bm{\gamma}^B}_++\comm{\bm{\gamma}^A}{\bm{\gamma}^B})=\eta^{AB}+\bm{\sigma}^{AB},\end{equation}
 其中$\bm{\sigma}^{AB}\in A^2(\M)$是反对称张量，这样的将二阶张量分解为对称和反对称部分之和的形式称为\textbf{二阶张量分解定理}。类似的分解算符乘积，并考虑到反对称部分(\ref{woooww**})无迹，我们得到二阶算符为
-$$\bm{\gamma}^A\bm{\gamma}^B\hat{\DD}^{}_A\hat{\DD}^{}_B=\eta^{AB}\qty(\hat{\DD}^{}_A\hat{\DD}^{}_B)+\frac{1}{2}\bm{\sigma}^{AB}\comm{\hat{\DD}^A}{\hat{\DD}^B}=\hat{\DD}^{}_A\hat{\DD}^A-\frac{ie\hbar}{2c}\bm{\sigma}^{AB}\vb{F}^{}_{AB}.$$
+$$\bm{\gamma}^A\bm{\gamma}^B\hat{\DD}^{}_A\hat{\DD}^{}_B=\eta^{AB}\qty(\hat{\DD}^{}_A\hat{\DD}^{}_B)+\frac{1}{2}\bm{\sigma}^{AB}\comm{\hat{\DD}^{}_A}{\hat{\DD}^{}_B}=\hat{\DD}^{}_A\hat{\DD}^A-\frac{ie\hbar}{2c}\bm{\sigma}^{AB}\vb{F}^{}_{AB}.$$
 于是最终二阶\textsl{Dirac}方程写为
 \begin{equation}\qty{\hat{\DD}^A\hat{\DD}^{}_A-m^2c^2-\frac{ie\hbar}{2c}\bm{\sigma}^{AB}\vb{F}^{}_{AB}}\bm{\psi}=0.\label{bbg2OOI}\end{equation}
 对比正规波动形式(\ref{bbggOOI})我们发现，其多出了电磁场张量$\vb{F}^{}_{AB}$项。为了分析这一项的含义，我们不妨将其具体展开为三维形式。\\
@@ -13619,6 +13637,7 @@ $$\expval{\T\qty{\hat{\overline{\bm{\psi}}}^{\tilde{i}}(a)\gamma^\mu_{\tilde{i}\
 其中极化旋量的排序方式参考前文。为了后续的表述，这里我们不妨具体的代入\textsl{Feynman}规范，来具体写出\textsl{Bhabha}散射的振幅。对上述结果代入式(\ref{Fhgus34879})，我们得到振幅为
 $$\mathcal A^{(2)}=-4\pi i\eta^{}_{\mu\nu}e^2 \gamma^\mu\gamma^\nu\qty[\frac{1}{t^2}\overline{\vb{u}}_{-p^{}_{i2}}\vb{u}_{-p^{}_{f4}}\overline{\vb{u}}_{p^{}_{f3}}\vb{u}_{p^{}_{i1}}-\frac{1}{s^2}\overline{\vb{u}}_{-p^{}_{i2}}\vb{u}_{p^{}_{i1}}\overline{\vb{u}}_{p^{}_{f3}}\vb{u}_{-p^{}_{f4}}].$$
  关于其高阶修正，这里就不给出了，请读者自行计算，只需要注意到其和\textsl{Møller}散射的区别在于，动量$p^{}_2$和$p^{}_4$此时对应反粒子。
+
 \subsubsection{非极化振幅的有效截面}\label{ZXwe4fg}
 \noindent 由于我们重点关注二次量子化，因此不会大量的涉及有效截面的计算。当然为了理论的完整性，这里我们介绍上述电子耦合的有效截面计算，以及相应的技巧。\\
 \\
@@ -13641,23 +13660,23 @@ $$\begin{aligned}\frac{1}{e^4}\dd\sigma_{\textsl{Møller}}\propto&\sum_{\qty{\up
 当然入射粒子的自旋必然是确定的，因此需要去除重复计数，得到
 \begin{equation}\dd\sigma_{\textsl{Møller}}\propto \frac{e^4}{4}\sum_{\qty{\upsilon^{}_i}}\qty{\frac{1}{t^2}\qty(\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\mu\vb{u}^{}_{\upsilon^{}_3})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_4})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_4}\gamma^{}_\mu\vb{v}^{}_{\upsilon^{}_2})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_3}\gamma^\nu\vb{u}^{}_{\upsilon^{}_1})+\cdots}.\end{equation}
 这是真实可观测的有效截面，其对应的振幅称为\textbf{非极化振幅}，相应的截面称为\textbf{非极化截面}。它共有四项，我们依次计算
-\begin{itemize}\item $t$道点源强度，我们将求和具体对应到每一对双旋量$$S^{}_1=\sum_{\upsilon^{}_1}\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\mu\qty{\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\qty[\sum_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_2}]\overline{\vb{u}}^{}_{\upsilon^{}_3}}\gamma^\nu\vb{u}^{}_{\upsilon^{}_1}.$$这个求和的计算并不困难，回顾到完备性(\ref{eshtt6})，对$\upsilon^{}_4$的求和给出$\slashed{\vb{p}}^{}_4+m$，相邻的中括号求和为$$I=\sum_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_2}.$$根据矩阵乘法，其结果应该是一个实数，以标准二次型的形式给出。由于双旋量的完备性约束，我们将标准二次型写为迹\begin{equation}v^{}_iK^{ij}u^{}_j=\qty(\vb{v}\vb{K})^ju^{}_j=\tr(\vb{v}\vb{K}\vb{u}),\end{equation}从而我们得到$$I=\tr{\qty(\sum_{\upsilon^{}_2}\vb{v}^{}_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2})\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}=\tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}.$$作为实数，这一项就可以提出放到矩阵式外，从而我们可以类似的处理其余两个动量，最终得到\begin{equation}S^{}_1=\tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}.\end{equation}将\textsl{Feynman}形式打开$\slashed{\vb{p}}=p^\mu\gamma^{}_\mu$，标准二次型$I$给出如下的结果\begin{equation}\begin{aligned}I&=\tr{\qty(p^\rho_2\gamma^{}_\rho+m)\gamma^{}_\mu\qty(p^\delta_4\gamma^{}_\delta+m)\gamma^{}_\nu}\\&=p^\rho_2p^\delta_4\tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+mp^\rho_2\tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\nu)+mp^\delta_4\tr(\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+m^2\tr(\gamma^{}_\mu\gamma^{}_\nu).\end{aligned}\end{equation}这个等式由于其中关于$\gamma$矩阵迹的约束可以进一步化简，具体请参考式(\ref{Wew4500})，这里暂时略过。\item $u$道点源强度，类似的利用$t$道点源的计算方法，具体写出求和$$S^{}_2=\sum_{\upsilon^{}_2}\overline{\vb{u}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty{\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\qty[\sum_{\upsilon^{}_1}\overline{\vb{v}}^{}_{\upsilon^{}_1}\gamma^\mu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^\nu\vb{v}^{}_{\upsilon^{}_1}]\overline{\vb{u}}^{}_{\upsilon^{}_3}}\gamma^{}_\nu\vb{u}^{}_{\upsilon^{}_2}.$$我们就得到\begin{equation}S^{}_2=\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^\nu}\tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^{}_\nu}.\end{equation}注意这里$\gamma^\mu\gamma^{}_\mu$是矩阵的缩并，因此可以对哑标$\mu$做重新安排，不会影响到最终的数值结果。\item 第一交叉干涉项，注意到$\overline{\vb{u}}\gamma^\mu\vb{v}\in\mathbb C$是复数，因此括号之间可以重新排列，并将求和具体对应到每一对双旋量$$\begin{aligned} S^{}_3&=\sum_{\qty{\upsilon^{}_i}}\qty(\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\nu\vb{u}^{}_{\upsilon^{}_3})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\vb{v}^{}_{\upsilon^{}_4})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_4}\gamma^{}_\mu\vb{v}^{}_{\upsilon^{}_2})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_3}\gamma^\mu\vb{u}^{}_{\upsilon^{}_1})\\&=\sum_{\upsilon^{}_1}\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^{}_\mu\qty(\sum_{\upsilon^{}_2}\vb{v}^{}_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2})\gamma^{}_\nu\qty(\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\overline{\vb{u}}^{}_{\upsilon^{}_3})\gamma^\mu\vb{u}^{}_{\upsilon^{}_1}.\end{aligned}$$可以看到，每一个小括号都可以使用一次完备性，而对最外层$\upsilon^{}_1$的求和给出一个总的求迹，因此我们写出\begin{equation}S^{}_3=\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu}.\end{equation}\item 第二交叉干涉项，同样的做重新排列，对比第一交叉项我们直接写出\begin{equation}\begin{aligned}S^{}_4&=\sum_{\qty{\upsilon^{}_i}}\qty(\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\vb{u}^{}_{\upsilon^{}_3})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_4})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_4}\gamma^{}_\mu\vb{u}^{}_{\upsilon^{}_1})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_3}\gamma^\mu\vb{v}^{}_{\upsilon^{}_2})\\&=\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu}.\end{aligned}\end{equation}这里请读者自行验证其和$S^{}_3$相同，或使用下文中的恒等式。\end{itemize}
+\begin{itemize}\item $t$道点源强度，我们将求和具体对应到每一对双旋量$$S^{}_1=\sum_{\upsilon^{}_1}\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\mu\qty{\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\qty[\sum_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_2}]\overline{\vb{u}}^{}_{\upsilon^{}_3}}\gamma^\nu\vb{u}^{}_{\upsilon^{}_1}.$$这个求和的计算并不困难，回顾到完备性(\ref{eshtt6})，对$\upsilon^{}_4$的求和给出$\slashed{\vb{p}}^{}_4+m$，相邻的中括号求和为$$I=\sum_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_2}.$$根据矩阵乘法，其结果应该是一个实数，以标准二次型的形式给出。由于双旋量的完备性约束，我们将标准二次型写为迹\begin{equation}v^{}_iK^{ij}u^{}_j=\qty(\vb{v}\vb{K})^ju^{}_j=\Tr(\vb{v}\vb{K}\vb{u}).\end{equation}注意这里是旋量形式，$\vb{K}$包含$\gamma$矩阵，因此迹参考定义(\ref{VAFG4GH0})应当以$\Tr$表示，从而我们得到$$I=\Tr{\qty(\sum_{\upsilon^{}_2}\vb{v}^{}_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2})\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}=\Tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}.$$作为实数，这一项就可以提出放到矩阵式外，从而我们可以类似的处理其余两个动量，最终得到\begin{equation}S^{}_1=\Tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}.\end{equation}将\textsl{Feynman}形式打开$\slashed{\vb{p}}=p^\mu\gamma^{}_\mu$，标准二次型$I$给出如下的结果\begin{equation}\begin{aligned}I&=\Tr{\qty(p^\rho_2\gamma^{}_\rho+m)\gamma^{}_\mu\qty(p^\delta_4\gamma^{}_\delta+m)\gamma^{}_\nu}\\&=p^\rho_2p^\delta_4\Tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+mp^\rho_2\Tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\nu)+mp^\delta_4\Tr(\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+m^2\Tr(\gamma^{}_\mu\gamma^{}_\nu).\end{aligned}\end{equation}这个等式由于其中关于$\gamma$矩阵迹的约束可以进一步化简，具体请参考式(\ref{Wew4500})，这里暂时略过。\item $u$道点源强度，类似的利用$t$道点源的计算方法，具体写出求和$$S^{}_2=\sum_{\upsilon^{}_2}\overline{\vb{u}}^{}_{\upsilon^{}_2}\gamma^{}_\mu\qty{\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\qty[\sum_{\upsilon^{}_1}\overline{\vb{v}}^{}_{\upsilon^{}_1}\gamma^\mu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^\nu\vb{v}^{}_{\upsilon^{}_1}]\overline{\vb{u}}^{}_{\upsilon^{}_3}}\gamma^{}_\nu\vb{u}^{}_{\upsilon^{}_2}.$$我们就得到\begin{equation}S^{}_2=\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^\nu}\Tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^{}_\nu}.\end{equation}注意这里$\gamma^\mu\gamma^{}_\mu$是矩阵的缩并，因此可以对哑标$\mu$做重新安排，不会影响到最终的数值结果。\item 第一交叉干涉项，注意到$\overline{\vb{u}}\gamma^\mu\vb{v}\in\mathbb C$是复数，因此括号之间可以重新排列，并将求和具体对应到每一对双旋量$$\begin{aligned} S^{}_3&=\sum_{\qty{\upsilon^{}_i}}\qty(\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\nu\vb{u}^{}_{\upsilon^{}_3})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\vb{v}^{}_{\upsilon^{}_4})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_4}\gamma^{}_\mu\vb{v}^{}_{\upsilon^{}_2})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_3}\gamma^\mu\vb{u}^{}_{\upsilon^{}_1})\\&=\sum_{\upsilon^{}_1}\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\qty(\sum_{\upsilon^{}_4}\vb{v}^{}_{\upsilon^{}_4}\overline{\vb{v}}^{}_{\upsilon^{}_4})\gamma^{}_\mu\qty(\sum_{\upsilon^{}_2}\vb{v}^{}_{\upsilon^{}_2}\overline{\vb{v}}^{}_{\upsilon^{}_2})\gamma^{}_\nu\qty(\sum_{\upsilon^{}_3}\vb{u}^{}_{\upsilon^{}_3}\overline{\vb{u}}^{}_{\upsilon^{}_3})\gamma^\mu\vb{u}^{}_{\upsilon^{}_1}.\end{aligned}$$可以看到，每一个小括号都可以使用一次完备性，而对最外层$\upsilon^{}_1$的求和给出一个总的求迹，因此我们写出\begin{equation}S^{}_3=\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu}.\end{equation}\item 第二交叉干涉项，同样的做重新排列，对比第一交叉项我们直接写出\begin{equation}\begin{aligned}S^{}_4&=\sum_{\qty{\upsilon^{}_i}}\qty(\overline{\vb{u}}^{}_{\upsilon^{}_1}\gamma^\nu\vb{u}^{}_{\upsilon^{}_3})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_2}\gamma^{}_\nu\vb{v}^{}_{\upsilon^{}_4})\qty(\overline{\vb{v}}^{}_{\upsilon^{}_4}\gamma^{}_\mu\vb{u}^{}_{\upsilon^{}_1})\qty(\overline{\vb{u}}^{}_{\upsilon^{}_3}\gamma^\mu\vb{v}^{}_{\upsilon^{}_2})\\&=\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu}.\end{aligned}\end{equation}这里请读者自行验证其和$S^{}_3$相同，或使用下文中的恒等式。\end{itemize}
 我们将上面的结果总结，写出截面的极化双旋量部分
-\begin{equation}\begin{aligned}\frac{4}{e^4}\dd\sigma_{\textsl{Møller}}\propto &\frac{1}{t^2}S^{}_1+\frac{1}{u^2}S^{}_2-\frac{1}{tu}\qty(S^{}_3+S^{}_4)\\=&\frac{1}{t^2}\tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}\\&+\frac{1}{u^2}\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}\\&-\frac{1}{tu}\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu}\\&-\frac{1}{tu}\tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu}.\end{aligned}\end{equation}
+\begin{equation}\begin{aligned}\frac{4}{e^4}\dd\sigma_{\textsl{Møller}}\propto &\frac{1}{t^2}S^{}_1+\frac{1}{u^2}S^{}_2-\frac{1}{tu}\qty(S^{}_3+S^{}_4)\\=&\frac{1}{t^2}\Tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}\\&+\frac{1}{u^2}\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\nu}\Tr{\qty(\slashed{\vb{p}}^{}_2+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\nu}\\&-\frac{1}{tu}\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu}\\&-\frac{1}{tu}\Tr{\qty(\slashed{\vb{p}}^{}_1+m)\gamma^\nu\qty(\slashed{\vb{p}}^{}_3+m)\gamma^\mu\qty(\slashed{\vb{p}}^{}_2+m)\gamma^{}_\nu\qty(\slashed{\vb{p}}^{}_4+m)\gamma^{}_\mu}.\end{aligned}\end{equation}
 对于\textsl{Bhabha}截面，只需要根据式(\ref{Niyovw5354})，将$p^{}_{2,4}$的粒子完备性替换为反粒子完备性(\ref{esh3a6})，并注意修改系数即可，请读者自行写出。于是，所有的计算都归结到$\gamma$矩阵的迹，这是我们后续的目标。\\
 \\
-首先根据定义(\ref{gammgbt})，所有$\gamma$矩阵都是无迹的，也就是$\tr(\bm{\gamma}^A)=0$。对于二次乘积，根据反对易性(\ref{fpij3458})我们得到
-\begin{equation}\tr(\gamma^{}_\mu\gamma^{}_\nu)=\frac{1}{2}\tr(\comm{\gamma^{}_\mu}{\gamma^{}_\nu}_+)=\eta^{\mu\nu}\tr(\vb{I}^{}_4)=4\eta^{\mu\nu}.\end{equation}
+首先根据定义(\ref{gammgbt})，所有$\gamma$矩阵都是无迹的，也就是$\Tr(\bm{\gamma}^A)=0$。对于二次乘积，根据反对易性(\ref{fpij3458})我们得到
+\begin{equation}\Tr(\gamma^{}_\mu\gamma^{}_\nu)=\frac{1}{2}\Tr(\comm{\gamma^{}_\mu}{\gamma^{}_\nu}_+)=\eta^{\mu\nu}\Tr(\vb{I}^{}_4)=4\eta^{\mu\nu}.\end{equation}
 对于奇数次乘积，注意到以下的事实
-$$\begin{aligned}T&=\tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\cdots\gamma^{\mu^{}_{2n+1}})=2\eta^{\mu^{}_1\mu^{}_2}\tr(\gamma^{\mu^{}_3}\cdots\gamma^{\mu^{}_{2n+1}})-\tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_1}\cdots\gamma^{\mu^{}_{2n+1}})\\&=\cdots\cdots=-\tr(\gamma^{\mu^{}_2}\cdots\gamma^{\mu^{}_{2n+1}}\gamma^{\mu^{}_1})=-T,\end{aligned}$$
+$$\begin{aligned}T&=\Tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\cdots\gamma^{\mu^{}_{2n+1}})=2\eta^{\mu^{}_1\mu^{}_2}\Tr(\gamma^{\mu^{}_3}\cdots\gamma^{\mu^{}_{2n+1}})-\Tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_1}\cdots\gamma^{\mu^{}_{2n+1}})\\&=\cdots\cdots=-\Tr(\gamma^{\mu^{}_2}\cdots\gamma^{\mu^{}_{2n+1}}\gamma^{\mu^{}_1})=-T,\end{aligned}$$
 其中我们将$\gamma^{\mu^{}_1}$挪到最后，利用迹的性质得到的结果和原排序相同，而符号相反，因此$I\equiv0$。也就是说，奇数次积的迹恒为零，这其实是$\gamma$矩阵自身的性质。我们现在重点来计算四次乘积，对于指标不同的情形，类似的操作给出
-$$\begin{aligned}\tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})&=2\eta^{\mu^{}_1\mu^{}_2}\tr(\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})-\tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_1}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})\\&=8\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-2\eta^{\mu^{}_1\mu^{}_3}\tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_4})+\tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_1}\gamma^{\mu^{}_4})\\&=8\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-8\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+8\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3}-\tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4}\gamma^{\mu^{}_1})\\&=8\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3})-\tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4}).\end{aligned}$$
+$$\begin{aligned}\Tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})&=2\eta^{\mu^{}_1\mu^{}_2}\Tr(\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})-\Tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_1}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})\\&=8\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-2\eta^{\mu^{}_1\mu^{}_3}\Tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_4})+\Tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_1}\gamma^{\mu^{}_4})\\&=8\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-8\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+8\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3}-\Tr(\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4}\gamma^{\mu^{}_1})\\&=8\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3})-\Tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4}).\end{aligned}$$
 于是我们得到
-\begin{equation}\tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})=4\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3}).\end{equation}
+\begin{equation}\Tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})=4\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3}).\end{equation}
 其余情形请读者自行计算，这里我们列举一些结果：
-\begin{itemize}\item $\gamma^\mu\gamma^{}_\mu=4\vb{I}^{}_4\implies \tr(\gamma^\mu\gamma^{}_\mu)=16$；\item $\gamma^\mu\gamma^\nu\gamma^{}_\mu=-2\gamma^\nu\implies\gamma^\mu\gamma^\nu\gamma^\rho\gamma^{}_\mu=4\eta^{\nu\rho}\vb{I}^{}_4$；\item $\tr(\gamma^\mu\gamma^\nu)=4\eta^{\mu\nu}$；\item $\gamma^\mu\gamma^a\gamma^b\gamma^c\gamma^{}_\mu=-2\gamma^c\gamma^b\gamma^a$；\item$\tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})=4\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3})$；\item $\gamma^a\gamma^\mu\gamma^b\gamma^{}_\nu\gamma^c\gamma^{}_\mu\gamma^d\gamma^\nu=\gamma^a\qty(-2\gamma^c\gamma^{}_\nu\gamma^b)\gamma^d\gamma^\nu=-8\gamma^a\gamma^c\gamma^b\gamma^d$.\end{itemize}
+\begin{itemize}\item $\gamma^\mu\gamma^{}_\mu=4\vb{I}^{}_4\implies \Tr(\gamma^\mu\gamma^{}_\mu)=16$；\item $\gamma^\mu\gamma^\nu\gamma^{}_\mu=-2\gamma^\nu\implies\gamma^\mu\gamma^\nu\gamma^\rho\gamma^{}_\mu=4\eta^{\nu\rho}\vb{I}^{}_4$；\item $\Tr(\gamma^\mu\gamma^\nu)=4\eta^{\mu\nu}$；\item $\gamma^\mu\gamma^a\gamma^b\gamma^c\gamma^{}_\mu=-2\gamma^c\gamma^b\gamma^a$；\item$\Tr(\gamma^{\mu^{}_1}\gamma^{\mu^{}_2}\gamma^{\mu^{}_3}\gamma^{\mu^{}_4})=4\qty(\eta^{\mu^{}_1\mu^{}_2}\eta^{\mu^{}_3\mu^{}_4}-\eta^{\mu^{}_1\mu^{}_3}\eta^{\mu^{}_2\mu^{}_4}+\eta^{\mu^{}_1\mu^{}_4}\eta^{\mu^{}_2\mu^{}_3})$；\item $\gamma^a\gamma^\mu\gamma^b\gamma^{}_\nu\gamma^c\gamma^{}_\mu\gamma^d\gamma^\nu=\gamma^a\qty(-2\gamma^c\gamma^{}_\nu\gamma^b)\gamma^d\gamma^\nu=-8\gamma^a\gamma^c\gamma^b\gamma^d$.\end{itemize}
 利用上面的结果，我们就得到标准二次型$I$的值
-\begin{equation}I=p^\rho_4p^\delta_2\tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+m^2\tr(\gamma^{}_\mu\gamma^{}_\nu)=4\qty(p^{}_{4\mu}p^{}_{2\nu}-p^{}_4p^{}_2\eta^{}_{\mu\nu}+p^{}_{4\nu}p^{}_{2\mu}+m^2\eta^{}_{\mu\nu}).\label{Wew4500}\end{equation}
+\begin{equation}I=p^\rho_4p^\delta_2\Tr(\gamma^{}_\rho\gamma^{}_\mu\gamma^{}_\delta\gamma^{}_\nu)+m^2\Tr(\gamma^{}_\mu\gamma^{}_\nu)=4\qty(p^{}_{4\mu}p^{}_{2\nu}-p^{}_4p^{}_2\eta^{}_{\mu\nu}+p^{}_{4\nu}p^{}_{2\mu}+m^2\eta^{}_{\mu\nu}).\label{Wew4500}\end{equation}
 将$2$和$4$替换为$1$和$3$并给出逆变形式，两者的乘积给出$t$道部分
 $$\begin{aligned}S^{}_1&=4\qty(p^{}_{4\mu}p^{}_{2\nu}-p^{}_4p^{}_2\eta^{}_{\mu\nu}+p^{}_{4\nu}p^{}_{2\mu}+m^2\eta^{}_{\mu\nu})\cdot4\qty(p^{\mu}_3p^{\nu}_1-p^{}_3p^{}_1\eta^{\mu\nu}+p^{\nu}_3p^{\mu}_1+m^2\eta^{\mu\nu})\\&=32\qty[\qty(p^{}_4p^{}_3)\qty(p^{}_2p^{}_1)+\qty(p^{}_4p^{}_1)\qty(p^{}_3p^{}_2)-m^2\qty(p^{}_4p^{}_2+p^{}_3p^{}_1)+2m^4].\end{aligned}$$
 类似的我们得到$u$道部分
@@ -13667,7 +13686,7 @@ $$S^{}_3=16\qty[-2(p^{}_1p^{}_2)(p^{}_4p^{}_3)+m^2\qty(p^{}_1p^{}_4+p^{}_2p^{}_3
 这样，我们就将作为可观测量的有效截面，表示为只关于动量内积的函数，从而成为实际的可计算量。类似的可以得到\textsl{Bhabha}非极化截面，请读者自行写出完整的双旋量数值部分。\\
 \\
 现在让我们忽略电子质量，在质心系下具体计算完整的\textsl{Bhabha}非极化截面。将散射矩阵按式(\ref{;;445;=;})和式(\ref{Ff909sdfg})转换为振幅，我们得到双旋量部分的迹
-$$\begin{aligned}\frac{4}{e^4}\dd\sigma_{\textsl{Bhabha}}\propto &\frac{1}{t^2}\tr{\slashed{\vb{p}}^{}_2\gamma^{}_\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu}\tr{\slashed{\vb{p}}^{}_3\gamma^\mu\slashed{\vb{p}}^{}_1\gamma^\nu}+\frac{1}{s^2}\tr{\slashed{\vb{p}}^{}_4\gamma^{}_\mu\slashed{\vb{p}}^{}_3\gamma^{}_\nu}\tr{\slashed{\vb{p}}^{}_1\gamma^\mu\slashed{\vb{p}}^{}_2\gamma^\nu}\\&\quad-\frac{1}{ts}\qty(\tr{\slashed{\vb{p}}^{}_1\gamma^\nu\slashed{\vb{p}}^{}_2\gamma^{}_\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu\slashed{\vb{p}}^{}_3\gamma^\mu}+\tr{\slashed{\vb{p}}^{}_1\gamma^\nu\slashed{\vb{p}}^{}_3\gamma^\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu\slashed{\vb{p}}^{}_2\gamma^{}_\mu}).\end{aligned}$$
+$$\begin{aligned}\frac{4}{e^4}\dd\sigma_{\textsl{Bhabha}}\propto &\frac{1}{t^2}\Tr{\slashed{\vb{p}}^{}_2\gamma^{}_\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu}\Tr{\slashed{\vb{p}}^{}_3\gamma^\mu\slashed{\vb{p}}^{}_1\gamma^\nu}+\frac{1}{s^2}\Tr{\slashed{\vb{p}}^{}_4\gamma^{}_\mu\slashed{\vb{p}}^{}_3\gamma^{}_\nu}\Tr{\slashed{\vb{p}}^{}_1\gamma^\mu\slashed{\vb{p}}^{}_2\gamma^\nu}\\&\quad-\frac{1}{ts}\qty(\Tr{\slashed{\vb{p}}^{}_1\gamma^\nu\slashed{\vb{p}}^{}_2\gamma^{}_\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu\slashed{\vb{p}}^{}_3\gamma^\mu}+\Tr{\slashed{\vb{p}}^{}_1\gamma^\nu\slashed{\vb{p}}^{}_3\gamma^\mu\slashed{\vb{p}}^{}_4\gamma^{}_\nu\slashed{\vb{p}}^{}_2\gamma^{}_\mu}).\end{aligned}$$
 利用之前的计算结果，将所有的系数都代入，根据式(\ref{WSTG4-*50})有效非极化截面的完整公式为
 \begin{equation}\frac{F\dd\sigma}{32\pi^2e^4}=\qty[\frac{\qty(p^{}_4p^{}_3)\qty(p^{}_2p^{}_1)+\qty(p^{}_4p^{}_1)\qty(p^{}_3p^{}_2)}{t^2}+\frac{\qty(p^{}_4p^{}_1)\qty(p^{}_2p^{}_3)+\qty(p^{}_4p^{}_2)\qty(p^{}_3p^{}_1)}{s^2}+\frac{2\qty(p^{}_4p^{}_1)\qty(p^{}_2p^{}_3)}{ts}]\dd\Phi^{}_2.\end{equation}
 其中$\dd\Phi^{}_2$是二体协变相空间体元，具体定义参考式(\ref{hjk..6})，$F$是散射的\textsl{Møller}流。动量的内积完全可以用三个\textsl{Mandelstam}不变量表示，只需要注意到现在零质量意味着$p^2_{1,2,3,4}=0$，因此
@@ -13748,7 +13767,7 @@ $$\int \exp(i\vb{q}\cdot\vb{r})\pdv{\vb{q}}\frac{1}{\vb{q}^2}\frac{\dd^3q}{(2\pi
 \begin{equation}\overline{\vb{u}}^{(2)}_4\gamma^i\vb{u}^{(2)}_1=\frac{1}{c}\bm{w}^*_4\qty(\vb{p}^{}_1+\vb{p}^{}_4+i\bm{\sigma}\cp\vb{q}^{}_{14})\bm{w}^{}_1,\quad \vb{q}^{}_{14}=\vb{p}^{}_1-\vb{p}^{}_4.\end{equation}
 可见其和$t$道最根本的区别仅仅在于，它对换了$\vb{p}^{}_3$和$\vb{p}^{}_4$以及$\bm{w}^*_3$和$\bm{w}^*_4$。当然因为最终还要和另一对相乘，乘积必然会呈现为形如式(\ref{sfg4356550})的形式
 $$\mathcal A^{(2)}_{fi}(u=\vb{q}^2)=-4im^2\bm{w}^*_4\bm{w}^*_3U\qty(\vb{p}^{}_1,\vb{p}^{}_2,\vb{q})\bm{w}^{}_2\bm{w}^{}_1,$$
-所以考虑到\textsl{Møller}散射的振幅(\ref{848890.,.,})所对应的，两个道的符号，我们只需要在总动量守恒下，对式(\ref{HDW42GG})取反对称化即可，得到相互作用算符
+所以考虑到\textsl{Møller}散射的振幅(\ref{848890.,.,})所对应的，两个反应道相应的符号，我们只需要在总动量守恒下，对式(\ref{HDW42GG})取反对称化即可，得到相互作用算符
 \begin{equation}\begin{aligned}U^{}_{Breit}\qty(\vb{r}^{}_1,\vb{r}^{}_2,\vb{r})=&\frac{e^2}{r}-\pi\qty(\frac{e}{mc})^2\delta^3(\vb{r})-\frac{e^2}{2m^2c^2r}\qty[\hat{\vb{p}}^{}_1\cdot\hat{\vb{p}}^{}_2+\frac{\qty(\vb{r}\cdot\hat{\vb{p}}^{}_2)\qty(\vb{r}\cdot \hat{\vb{p}}^{}_1)}{r^2}]\\&+\frac{e^2}{4m^2c^2r^3}\qty{\qty(\bm{\sigma}^{}_2+2\bm{\sigma}^{}_1)\cdot \vb{r}\times \hat{\vb{p}}^{}_2-\qty(\bm{\sigma}^{}_1+2\bm{\sigma}^{}_2)\cdot \vb{r}\times \hat{\vb{p}}^{}_1}\\&+\qty(\frac{e}{2mc})^2\qty(\frac{\bm{\sigma}^{}_1\cdot\bm{\sigma}^{}_2}{r^3}-\frac{3\qty(\vb{r}\cdot \bm{\sigma}^{}_1)\qty(\vb{r}\cdot \bm{\sigma}^{}_2)}{r^5}-\frac{8\pi}{3}\delta^3(\vb{r})\bm{\sigma}^{}_1\cdot\bm{\sigma}^{}_2).\end{aligned}\end{equation}
 这个公式称为\textbf{\textsl{Breit-Landau}能}(\textsl{\rusa{Г.А.Шнайдер}}，1929，\textsl{\rusa{Л.Д.Ландау}}，1932)，其对应的\textsl{Schrödinger}方程称为\textbf{\textsl{Breit}方程}。具体写出自由粒子的\textit{Hamiltonian}(\ref{435789./;})，通过式(\ref{254tj001})\textsl{Breit}方程写作
 \begin{equation}\hat{\mathcal{H}}^{}_{Breit}=\frac{1}{2m}\qty(\hat{\vb{p}}^{}_1+\hat{\vb{p}}^{}_2)-\dfrac{1}{8m^3c^2}\qty(\hat{\vb{p}}^4_1+\hat{\vb{p}}^4_2)+\hat{U}^{}_{Breit}\qty(\hat{\vb{p}}^{}_1,\hat{\vb{p}}^{}_2,\vb{r})=i\pdv{t}.\end{equation}
@@ -14064,7 +14083,7 @@ $$(p^{}_2-p^{}_1)^2=k^2=-\abs{\vb{k}}^2=2m^2-2p^{}_1p^{}_2\implies -p^{}_1p^{}_2
 \begin{equation}\dd\sigma^{}_{\vb{n}}=\frac{e^2\abs{A^0_{cl}(\vb{k})}^2\E^2}{4\pi^2}\qty(1-\frac{\abs{\vb{k}}^2}{4\E^2})\dd\mathcal O,\end{equation}
 则对于低速近似$\abs{\vb{k}}=0$以及$\E=m$，我们得到
 $$\dd\sigma^{}_{\vb{n}}=\qty(\frac{m}{2\pi}e\abs{A^0_{cl}(\vb{k})})^2=\qty(\frac{m}{2\pi}U(\vb{k}))^2,\quad U(\vb{k})=e\abs{A^0_{cl}(\vb{k})}.$$
-其中$U(\vb{k})$就是静电场势能的波矢分量，这和式(\ref{VCwwde})完全一致，因此经典外场对低速粒子的最低级修正，和非相对论性理论重合，这是意料之中的。对于一般相对论情形，对标量势的波矢分量代入式(\ref{dengdeng})，并假设场由电荷$Ze$产生，从而得到\textbf{\textsl{Mott}截面}(\textsl{N.F.Mott}，1929)
+其中$U(\vb{k})$就是静电势能的波矢分量，这和式(\ref{VCwwde})完全一致，因此经典外场对低速粒子的最低级修正，和非相对论性理论重合，这是意料之中的。对于一般相对论情形，对标量势的分量代入式(\ref{dengdeng})，并假设场由电荷$Ze$产生，从而得到\textbf{\textsl{Mott}截面}(\textsl{N.F.Mott}，1929)
 \begin{equation}\dd\sigma^{}_{\vb{n}}=\frac{4(Ze^2)^2\E^2}{\abs{\vb{k}}^4}\qty(1-\frac{\abs{\vb{k}}^2}{4\E^2})\dd\mathcal O.\end{equation}
 记散射角为$\theta=\acos(\vb{n}^{}_1\cdot\vb{n}^{}_2)$，我们计算动量差
 $$\abs{\vb{k}}^2=2p^{}_1p^{}_2-2m^2=2\qty(\E^2-\abs{\vb{p}}^2\cos\theta-m^2)=2\abs{\vb{p}}^2(1-\cos\theta)=4\abs{\vb{p}}^2\sin^2\frac{\theta}{2},$$
@@ -14147,25 +14166,63 @@ $$\det(1-\frac{2ieA^\mu\partial^{}_\mu+e^2A^2}{\square+m^2})=\exp(\tr\ln(1-\frac
 回到式(\ref{Xpi34rt})，我们写出电磁场的耦合作用量
 \begin{equation}\exp{iS^{}_{\textit{eff}}\qty[\vb{A}^A]-iS^{}_f\qty[\vb{A}^A]}=\bigintsss\D\psi\D\psi^*\exp(i\int\overline{\bm{\psi}}\qty(\hat{\slashed{\DD}}-m)\bm{\psi}\dd\Omega).\end{equation}
 从式(\ref{labertab})可以知道，\textsl{Grassmann}代数的\textsl{Gau\ss}积分给出行列式，因此上述结果为
-\begin{equation}\exp{iS^{}_{\textit{eff}}\qty[\vb{A}^A]-iS^{}_f\qty[\vb{A}^A]}=\det(\hat{\slashed{\DD}}-m)=\exp(\tr\ln(\hat{\slashed{\DD}}-m)).\end{equation}
-最后一步我们直接使用了式(\ref{DFwrt66})，或者将作用量显式写出
-\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\tr\qty[i\ln(\hat{\slashed{\DD}}-m)].\end{equation}
+\begin{equation}\exp{iS^{}_{\textit{eff}}\qty[\vb{A}^A]-iS^{}_f\qty[\vb{A}^A]}=\det(\hat{\slashed{\DD}}-m)=\exp(\Tr\otimes\tr\ln(\hat{\slashed{\DD}}-m)).\end{equation}
+当然这是\textsl{Dirac}算子，其行列式已经按式(\ref{Vf3rtg4g0})取迹，或者将作用量显式写出
+\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)].\end{equation}
 现在的目标就是要计算这个迹，为此我们引入\textbf{\textsl{Schwinger}参数化}
 \begin{equation}\frac{i}{A}=\int_0^\infty \dd s\exp(-isA),\end{equation}
 这是容易证明的，只需要用$\Gamma$函数的复变形式即可。再对$A$积分，我们就得到对数函数的指数积分表达式
 \begin{equation}i\ln(A)=\int \frac{i}{A}\dd A=\int\int_0^\infty \dd s\exp(-isA)\dd A=\int_0^\infty \frac{\dd s}{s}\exp(-isA).\end{equation}
 这个结论对算符也适用，我们令$A=\hat{\slashed{\DD}}-m$，则给出
-$$\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
-其中迹和积分的对易性请读者自证，从而在坐标表象下，我们打开迹得到
-$$\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\int_0^\infty \frac{\dd s}{s}\int\mel**{x}{\exp{-is\qty(\hat{\slashed{\DD}}-m)}}{x}\dd\Omega^{}_x.$$
-由于$\gamma$矩阵作用在偏导上，不方便计算，因此我们选择对其平方将两者分开，也就是恢复到波动形式，其由式(\ref{C34f804})。这样耦合作用量给出
-\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp{-is\qty(\hat{\DD}^A\hat{\DD}^{}_A-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB})}}{x}\dd\Omega^{}_x.\end{equation}
+$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\otimes\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}-\Tr\otimes\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
+其中迹$\Tr\otimes\tr$和积分的对易性请读者自证，从而在坐标表象下，我们打开函数算符的迹$\tr$得到
+$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\int_0^\infty \frac{\dd s}{s}\int\mel**{x}{\exp{-is\qty(\hat{\slashed{\DD}}-m)}}{x}\dd\Omega^{}_x.$$
+由于$\gamma$矩阵作用在偏导上，不方便计算它的迹$\Tr$，因此我们选择对其平方将两者分开，也就是恢复到波动形式，其由式(\ref{C34f804})确定。这样耦合作用量给出
+\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp{-is\qty(\hat{\DD}^A\hat{\DD}^{}_A-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB})}}{x}\dd\Omega^{}_x.\end{equation}
+如果我们将括号里的算符定义为\textit{Hamiltonian}算符，称为\textbf{\textsl{Schwinger} \textit{Hamiltonian}}，定义为
+\begin{equation}\hat{\mathcal H}=\hat{\DD}^2-m^2-\frac{ie}{2}\bm{\sigma}\cdot\vb{F}=-\square-2ieA^\mu\partial^{}_\mu+e^2A^2-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{equation}
+则我们得到一个更为熟悉的形式
+\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp(-is\hat{H})}{y}\delta^{}_{xy}\dd\Omega^{}_x\dd\Omega^{}_y.\end{equation}
+若将$s$看作时间参数，根据式(\ref{liyouyyb})可知，$\mel**{x}{\exp(-is\hat{H})}{y}$就是$x$到$y$的传播子，不妨仍以核记为
+\begin{equation}K(s,x,y)=\mel**{x}{\exp(-is\hat{H})}{y}.\end{equation}
+注意这是一个矩阵。我们知道，传播子是\textsl{Schrödinger}方程的\textsl{Green}函数，此处时间为$s$，因此它满足方程
+\begin{equation}\pdv{s}K(s,x,y)=\hat{\mathcal H}^{}_xK(s,x,y)=-\square^{}_x K(s,x,y)+\cdots,\quad K(0,x,y)=\delta^{}_{xy}.\end{equation}
+若我们只保留到\textsl{d'Alembertian}，则这就是一个标准的热方程，其解$K(s,x,y)$称为\textbf{热核 \textit{Heat Kernel}}。于是去掉体积分，耦合\textit{Lagrangian}用热核可以写为
+\begin{equation}\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)-\int_0^\infty \frac{\dd s}{s}\Tr K(s,x,x).\end{equation}
+我们知道传播子确定了沿运动轨迹的概率振幅，对于相对论性粒子此运动轨迹就是世界线，则$s$可以认为是间隔，或者是固有时。因此\textsl{Schwinger}参数化也称为\textbf{\textsl{Fock-Schwinger}固有时法}(\textsl{\rusa{В.А.Фок}}，1937，\textsl{J.S.Schwinger}，1951)，$K(s,x,y)$是其热核。对于固有时的基本介绍和框架构建，请读者参考\cite{L6.-*}\S$2.5.4$，这里就不具体介绍了。\\
+\\
+下面我们通过路径积分，在\emph{恒定外场下}计算此热核。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
+\begin{equation}\hat{\mathcal H}=\hat{\mathcal E}^{}_k\qty(\hat{P}^{}_\mu=i\partial^{}_\mu)-m^2+\hat{\mathcal H}^{}_{\text{spin}},\quad\begin{cases}\text{动能}: \hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A)=\hat{\DD}^2=\qty(\hat{\vb{P}}^A-e\vb{A}^A)^2,&\\ \text{自旋耦合}:\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{cases}\end{equation}
+其中$\vb{P}^A$是四维正则动量。这样对于恒定外场，我们将质量和自旋耦合都提出，得到热核
+$$K(s,x,y)=\exp(ism^2-is\hat{\mathcal H}^{}_{\text{spin}})\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}.$$
+对于动能部分，我们引入一个时间参数$u$，取值在区间$[0,s]$内，以及一个四维坐标参数$\bm{\xi}(u)$，则上述动能通过式(\ref{nklll})的四维形式给出作用量
+\begin{equation}S[\bm{\xi}(s),\vb{P}(s)]=\int_0^s \vb{P}(u)\dt{\bm{\xi}}(u)\dd u-\mathcal E^{}_k(\vb{P})s=\int_0^s \qty[P^{}_\mu(u)\dv{\xi^\mu(u)}{u}(u)-\qty(P^\mu(u)-eA^\mu)^2]\dd u.\end{equation}
+注意我们不能直接令动能为\textit{Lagrangian}，因为这是耦合能量，放进积分内是因为这是守恒的$\mathcal E^{}_k=const$。按照第\ref{Cc2erfg0}节的处理方法，对区间$[0,s]$做无穷小分段并插入完备动量态和坐标态，缩合为对动量和坐标的路径积分，则动能部分得到
+$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(iS[\bm{\xi}(s),\vb{P}(s)]).$$
+由于是恒定外场$A^{}_\mu=const$，因此对动量平移$\vb{p}=\vb{P}-e\vb{A}$不改变测度$\D P^\mu=\D p^\mu$，进而这给出一个\textsl{Gaussian}
+$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(i\int_0^s \dd u\qty[\qty(p^{}_\mu+eA^{}_\mu)\dt{\xi}^\mu-p^\mu p^{}_\mu]).$$
+具体积分后，我们得到
+\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\exp(i\int_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u+ieA^{}_\mu\qty(\xi^\mu(s)-\xi^\mu(0))]).\end{equation}
+对于$x=y$的配分函数情形，$\xi^\mu(s)-\xi^\mu(0)=0$，单个指标$\xi^\mu$的动能积分可以直接用式(\ref{CDce60ef})的一维谐振子配分函数，做对应$2s=\mathfrak T$以及取$\omega^{}_0\to 0$的极限
+$$\bigointsss_{\xi(0)=x}\D\xi^\mu(u)\exp(\frac{i}{4}\int_0^s \dt{\bm{\xi}}^2\dd u)=\lim_{\omega^{}_0\to 0}\sqrt{\frac{\omega^{}_0}{2\pi i\sin(2\omega^{}_0s)}}\propto\sqrt{\frac{1}{4\pi s}}.$$
+这里$\mu$作为时空指标，有四个分量，因此总结果为
+\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{x}=\bigointsss_{\xi(0)=x}\D \bm{\xi}^A(u)\exp(\frac{i}{4}\int_0^s \dt{\bm{\xi}}^2\dd u)=\frac{1}{\qty(4\pi s)^2}.\end{equation}
+不难看到结果和坐标$x$无关，这是可以预见的，因为外场是恒定的。可以证明，对于一个$d$维系统，动能热核的一般积分为
+\begin{equation}\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\exp(i\int_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u)=\frac{1}{\qty(4\pi s)^{d/2}}\exp(\frac{(x-y)^2}{4s}),\end{equation}
+这里就不说明了。这样，我们得到恒强外场下的热核
+\begin{equation}K(s,x,x)=\frac{1}{\qty(4\pi s)^2}\exp(ism^2-\dfrac{se}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB}).\end{equation}
+此结果也可以参考\cite{L6.-*}\S$4.3.3$的推导，这里就不介绍了，当然其中的推导是针对电场和特定规范的计算，我们在后文中会用另一种方法得到。\\
+\\
+回到耦合\textit{Lagrangian}，我们现在要计算关于$\gamma$矩阵的迹$\Tr K(s,x,x)$，主要就是自旋耦合。先打开反对称部分
+$$\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{4}\comm{\gamma^\mu}{\gamma^\nu}F^{}_{\mu\nu},$$
 
 
 
 
 
 
+
+利用\cite{NVBV234}中的技术，我们来计算\textsl{EH}有效理论的弱场修正。
 
 
 
@@ -14308,12 +14365,6 @@ $$\delta S=-\frac{1}{2}\int\varphi^{}_{ij}(t^{}_1-t^{}_2)x^i(t^{}_1)x^j(t^{}_2)\
 
 
 
-
-
-
-
-
-
 \subsubsection{响应函数的解析性质}
 \noindent 由于\textsl{Green}函数解是以卷积的形式体现的，因此从频域分量出发是最利于分析的。我们取频域变换，$\theta(t)$限制了积分域为正实数，因此我们得到
 \begin{equation}\Delta x^{}_\omega=\alpha^{}_\omega h^{}_\omega=\int_0^\infty \Delta x(t)\exp(i\omega t)\dd t,\quad \alpha^{}_\omega=\int_0^\infty \alpha(t)\exp(i\omega t)\dd t.\end{equation}
@@ -14343,71 +14394,118 @@ $$h^{}_\omega=\varphi^{}_\omega x^{}_\omega=\varphi^{}_\omega \alpha^{}_\omega h
 一个非常直接想法就是，既然零温场理论是完备的，且热\textsl{Wick}定理是\textsl{Wick}定理的热统计推广，那么不妨直接考察两个真空态之间的关系，并以此建立平衡热场理论。这就是\textbf{热场动力学 \textit{Thermo Field Dynamics}， \textit{TFD}}。(高橋康，梅澤博臣，1996)
 
 \subsubsection{粒子的热场动力学}
-\noindent 不失一般性的，我们从自由场开始，将热场的自由真空态记为$\ket{0,\beta}$，称为\textbf{自由热真空}。虽然这是真空态，但热统计效应依旧存在，也就是说它依旧是混合态，表现为零温占有数态$\ket{n}$的线性组合
-\begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\frac{\ket{n}}{\braket{n}{n}},\quad f^{}_n(\beta)\in\mathbb C.\label{ERf45y00}\end{equation}
-其中，我们将温度归结到系数$f^{}_n(\beta)$上，注意$\ket{n}$也是相互作用中的态，它是非归一化的。于是对于一个算符$\hat{A}$，其热真空均值为
-\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{m,n}f^*_m(\beta)f^{}_n(\beta)\frac{\mel**{m}{\hat{A}}{n}}{\braket{m}{m}\braket{n}{n}}.\end{equation}
+\noindent 不失一般性的，我们从自由粒子开始，将热场的自由真空态记为$\ket{0,\beta}$，称为\textbf{自由热真空}。虽然这是真空态，但热统计效应依旧存在，也就是说它依旧是混合态，表现为零温能级态$\ket{n}$的线性组合
+\begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n},\quad f^{}_n(\beta)\in\mathbb C.\label{ERf45y00}\end{equation}
+其中能级态是归一化的$\braket{m}{n}=\delta^{}_{mn}$，注意$\ket{n}$也是自由态，同时我们将温度归结到系数$f^{}_n(\beta)$上。于是对于一个算符$\hat{A}$，其热真空均值为
+\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{m,n}f^*_m(\beta)f^{}_n(\beta)\mel**{m}{\hat{A}}{n}.\end{equation}
 另一方面对于\emph{平衡热场}，按照正则系综此均值可以写为$\tr(\hat{\vb{w}}\hat{A})$，在热真空下按占有数态$\ket{n}$打开迹给出
-\begin{equation}\begin{aligned}\mel**{0,\beta}{\hat{A}}{0,\beta}&=\frac{1}{Z(\beta)}\tr(\exp(-\beta\hat{H})\hat{A})\\&=\frac{1}{Z(\beta)}\sum_n\frac{\mel**{n}{\exp(-\beta\hat{H})\hat{A}}{n}}{\braket{n}{n}}=\frac{1}{Z(\beta)}\sum_{m,n}\mel**{n}{\exp(-\beta\hat{H})}{m}\frac{\mel**{m}{\hat{A}}{n}}{\braket{m}{m}\braket{n}{n}}.\end{aligned}\label{Ee31rf0}\end{equation}
+\begin{equation}\begin{aligned}\mel**{0,\beta}{\hat{A}}{0,\beta}&=\frac{1}{Z(\beta)}\tr(\exp(-\beta\hat{H})\hat{A})=\frac{1}{Z(\beta)}\sum_n\mel**{n}{\exp(-\beta\hat{H})\hat{A}}{n}\\&=\frac{1}{Z(\beta)}\sum_{m,n}\exp(-\beta E^{}_n)\mel**{m}{\hat{A}}{n}\delta^{}_{mn}.\end{aligned}\label{Ee31rf0}\end{equation}
 两式相等，则矩阵元$\mel**{m}{\hat{A}}{n}$系数相等，我们得到
-\begin{equation}Z(\beta)f^*_m(\beta)f^{}_n(\beta)=\mel**{n}{\exp(-\beta\hat{H})}{m},\quad Z(\beta)=\sum_{n}\mel**{n}{\exp(-\beta\hat{H})}{n}.\label{Brfg80}\end{equation}
-这里出现了一个很严重的问题，由于$f^*_m(\beta)$和$f^{}_n(\beta)$都是复数，因此$f^*_m(\beta)f^{}_n(\beta)\neq0$，对于$\forall m,n$。但我们知道$\hat{H}$是可以对角化的，在对角态下$m\neq n$的矩阵元为零。因此式(\ref{Brfg80})并不成立，因为在$m\neq n$时左侧非零右侧为零。\\
+\begin{equation}Z(\beta)f^*_m(\beta)f^{}_n(\beta)=\exp(-\beta E^{}_n)\delta^{}_{mn},\quad Z(\beta)=\sum_{n}\exp(-\beta E^{}_n).\label{Brfg80}\end{equation}
+这里出现了一个很严重的问题，由于$f^*_m(\beta)$和$f^{}_n(\beta)$都是复数，因此$f^*_m(\beta)f^{}_n(\beta)\neq0$，对于$\forall m,n$。但我们知道右侧在$m\neq n$时为零，因此式(\ref{Brfg80})并不成立，因为两侧对角化不一致。\\
 \\
 我们可以仔细分析一下此悖论的成因。上述热均值$\mel**{0,\beta}{\hat{A}}{0,\beta}$的计算是精确的，因此问题只能出现在最开始，也就是式(\ref{ERf45y00})。进一步的，目前的问题是，系数的乘积和一个对角化矩阵元不可能相等
-$$f^*_m(\beta)f^{}_n(\beta)\neq\mel**{n}{\hat{\vb{w}}}{m},$$
-但均值的精确计算却要求两者相等。为此，我们要解决$m\neq n$时系数乘积非零的问题，最简单的就是乘上一个\textsl{Kronecker delta}写作
-\begin{equation}f^*_m(\beta)f^{}_n(\beta)\delta^{}_{mn}=\mel**{n}{\hat{\vb{w}}}{m}.\end{equation}
-这样$m\neq n$时两侧均为零，完美解决前面的悖论。同时我们知道，$\delta^{}_{mn}$是态的正交系数
-$$\delta^{}_{mn}=\frac{\braket{m}{n}}{\braket{m}{m}\braket{n}{n}},$$
-也就是说此矩阵元为
-$$\qty(f^*_m(\beta)\ket{m})^* \qty(f^{}_n(\beta)\ket{n}).$$
-而式(\ref{ERf45y00})已经将系数$f^{}_n(\beta)$分配给一个固定的$\ket{n}$了，并且最重要的是，它不应参与迹的计算，因而由$\delta^{}_{mn}$确定的正交态应该和$\ket{n}$独立定义，且和$\ket{n}$取张量积给出$f^*_m(\beta)f^{}_n(\beta)\delta^{}_{mn}$。由此我们引入\textbf{相互作用双态}
-\begin{equation}\ket{m,\tilde{n}}=\ket{m}\otimes\ket{\tilde{n}},\quad \braket{m,\tilde{n}}{a,\tilde{b}}=\braket{m}{a}\delta^{}_{ma}\braket{\tilde{n}}{\tilde{b}}\delta^{}_{nb},\end{equation}
-它和一般的双参数态定义一样，但$\ket{\tilde{n}}$是独立的零温态，不参与热均值的计算，记其\textsl{Hilbert}空间为$\tilde{\mathscr H}$。对于其中的算符$\hat{\tilde{A}}\in\mathcal O\qty(\tilde{\mathscr H})$，我们定义其关于双态的矩阵元为
-\begin{equation}\mel**{m,\tilde{n}}{\hat{\tilde{A}}}{a,\tilde{b}}=\braket{m}{a}\mel**{\tilde{n}}{\hat{\tilde{A}}}{\tilde{b}},\label{CVBqerf}\end{equation}
+$$f^*_m(\beta)f^{}_n(\beta)\neq\mel**{n}{\hat{\vb{w}}}{n}\delta^{}_{mn},$$
+但均值的精确计算却要求两者相等。为此，我们要解决$m\neq n$时系数乘积非零的问题，最简单的就是左侧也乘上一个\textsl{Kronecker delta}写作
+\begin{equation}f^*_m(\beta)f^{}_n(\beta)\delta^{}_{mn}=\mel**{n}{\hat{\vb{w}}}{n}\delta^{}_{mn}.\end{equation}
+这样$m\neq n$时两侧均为零，完美解决前面的悖论。同时我们知道，$\delta^{}_{mn}=\braket{m}{n}$是态的正交系数，也就是说此矩阵元可以写为
+$$\qty(f^{}_m(\beta)\cdot\ket{m})^* \qty(f^{}_n(\beta)\cdot\ket{n}).$$
+而式(\ref{ERf45y00})已经将系数$f^{}_n(\beta)$分配给一个$\ket{n}$了，并且最重要的是，它不应参与迹的计算，因而由$\delta^{}_{mn}$确定的正交态应该和$\ket{n}$独立定义，且和$\ket{n}$取张量积给出$f^*_m(\beta)f^{}_n(\beta)\delta^{}_{mn}$。由此我们引入\textbf{自由双态}
+\begin{equation}\ket{m,\tilde{n}}=\ket{m}\otimes\ket{\tilde{n}}=\ket{\tilde{n},m},\quad \braket{m,\tilde{n}}{a,\tilde{b}}=\delta^{}_{ma}\delta^{}_{nb},\label{CVVBtrf}\end{equation}
+它和一般的双参数态定义一样，但$\ket{\tilde{n}}$是独立的零温态，不参与热均值的计算，记其\textsl{Hilbert}空间为$\tilde{\mathscr H}$。对于其中的可观测量算符$\hat{\tilde{A}}\in\hat{\mathcal O}\qty(\tilde{\mathscr H})$，我们定义其关于双态的矩阵元为
+\begin{equation}\mel**{m,\tilde{n}}{\hat{\tilde{A}}}{a,\tilde{b}}=\delta^{}_{ma}\mel**{\tilde{n}}{\hat{\tilde{A}}}{\tilde{b}},\label{CVBqerf}\end{equation}
 也就是它只和$\ket{\tilde{n}}$作用。对$\ket{\tilde{n}}$的求和简写为$\sum\limits_n$，我们写出$\tilde{\mathscr H}$上的迹
 \begin{equation}\widetilde{\mathrm{tr}}\qty(\hat{\tilde{A}})=\sum_n\mel**{\tilde{n}}{\hat{\tilde{A}}}{\tilde{n}}.\end{equation}
 这样一来，我们就将系统分为两个部分，他们各自独立的取热统计，全系统是两者的张量积。事实上如过我们对比\textsl{CTP}形式，就可以清晰地看到，双态完全可以理解为正反分支合态，单个零温态只能描述单向的演化，从而无法达到边界条件要求的闭合时间回路，因此必须引入另一个态来补全回路。\\
 \\
-现在，我们将相互作用热真空写为双态的组合，采用前面的记号约定
-\begin{equation}\ket{0,\beta}=\sum_{m,n}C^{}_{mn}(\beta)\frac{\ket{m,\tilde{n}}}{\braket{m,\tilde{n}}{m,\tilde{n}}},\quad C^{}_{mn}(\beta)\in\mathbb C.\label{Chernfg2}\end{equation}
-对于一个可观测量$A\in\mathcal 0$，在目前系统中对应两个算符$\hat{A}\in\mathcal O(\mathscr H)$和$\hat{\tilde{A}}\in\mathcal O\qty(\tilde{\mathscr H})$。但可观测量是唯一的，因此我们引入\textbf{\textsl{TFD}热态公式}，它要求这两个算符的热真空均值相等
-\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}}{0,\beta}.\end{equation}
+现在，我们将自由热真空写为双态的组合，采用前面的记号约定
+\begin{equation}\ket{0,\beta}=\sum_{m,n}C^{}_{mn}(\beta)\ket{m,\tilde{n}},\quad C^{}_{mn}(\beta)\in\mathbb C.\label{Chernfg2}\end{equation}
+对于一个可观测量$A\in\mathcal O$，在目前系统中对应两个算符$\hat{A}\in\hat{\mathcal O}(\mathscr H)$和$\hat{\tilde{A}}\in\hat{\mathcal O}\qty(\tilde{\mathscr H})$。但可观测量是唯一的，因此我们引入\textbf{热态条件 \textit{Thermal State Condition}}，它要求这两个算符的热真空均值相等
+\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}}{0,\beta}.\label{CVfwrgb}\end{equation}
 按矩阵元(\ref{CVBqerf})具体打开，我们得到
-$$\begin{aligned}\mel**{0,\beta}{\hat{A}}{0,\beta}&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\frac{\mel**{m^{}_1,\tilde{n}^{}_1}{\hat{A}}{m^{}_2,\tilde{n}^{}_2}}{\braket{m,\tilde{n}}{m,\tilde{n}}^2}\\&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\delta^{}_{n^{}_1n^{}_2}\frac{\mel**{m^{}_1}{\hat{A}}{m^{}_2}}{\braket{m}{m}^2}\\&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\delta^{}_{m^{}_1m^{}_2}\frac{\mel**{\tilde{n}^{}_1}{\hat{\tilde{A}}}{\tilde{n}^{}_2}}{\braket{\tilde{n}}{\tilde{n}}^2}=\mel**{0,\beta}{\hat{\tilde{A}}}{0,\beta}.\end{aligned}$$
+$$\begin{aligned}\mel**{0,\beta}{\hat{A}}{0,\beta}&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\mel**{m^{}_1,\tilde{n}^{}_1}{\hat{A}}{m^{}_2,\tilde{n}^{}_2}\\&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\delta^{}_{n^{}_1n^{}_2}\mel**{m^{}_1}{\hat{A}}{m^{}_2}\\&=\sum_{\qty{m},\qty{n}}C^*_{m^{}_1n^{}_1}(\beta)C^{}_{m^{}_2n^{}_2}(\beta)\delta^{}_{m^{}_1m^{}_2}\mel**{\tilde{n}^{}_1}{\hat{\tilde{A}}}{\tilde{n}^{}_2}=\mel**{0,\beta}{\hat{\tilde{A}}}{0,\beta}.\end{aligned}$$
 将$\delta$求和的哑换都换为$n$，我们得到
-\begin{equation}\sum_{\qty{m},n}C^*_{m^{}_1n}(\beta)C^{}_{m^{}_2n}(\beta)\frac{\mel**{m^{}_1}{\hat{A}}{m^{}_2}}{\braket{m}{m}^2}=\sum_{\qty{m},n}C^*_{nm^{}_1}(\beta)C^{}_{nm^{}_2}(\beta)\frac{\mel**{\tilde{m}^{}_1}{\hat{\tilde{A}}}{\tilde{m}^{}_2}}{\braket{\tilde{m}}{\tilde{m}}^2}.\end{equation}
+\begin{equation}\sum_{\qty{m},n}C^*_{m^{}_1n}(\beta)C^{}_{m^{}_2n}(\beta)\mel**{m^{}_1}{\hat{A}}{m^{}_2}=\sum_{\qty{m},n}C^*_{nm^{}_1}(\beta)C^{}_{nm^{}_2}(\beta)\mel**{\tilde{m}^{}_1}{\hat{\tilde{A}}}{\tilde{m}^{}_2}.\end{equation}
 将$n$重新放回双态中，上述等式的矩阵元给出
-$$C^*_{m^{}_1n}(\beta)C^{}_{m^{}_2n}(\beta)\frac{\mel**{m^{}_1,\tilde{n}}{\hat{A}}{m^{}_2,\tilde{n}}}{\braket{m}{m}^2\braket{\tilde{n}}{\tilde{n}}^2}=C^*_{nm^{}_1}(\beta)C^{}_{nm^{}_2}(\beta)\frac{\mel**{n,\tilde{m}^{}_1}{\hat{\tilde{A}}}{n,\tilde{m}^{}_2}}{\braket{n}{n}^2\braket{\tilde{m}}{\tilde{m}}^2}.$$
-也就是说，在$m$和$n$交换了所属\textsl{Hilbert}空间后，矩阵元保持不变，唯一的可能性便是两个相同记号的双态$\ket{m,\tilde{m}}$。这样一来，线性叠加(\ref{Chernfg2})就写为
-\begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\frac{\ket{n,\tilde{n}}}{\braket{n,\tilde{n}}{n,\tilde{n}}},\quad f^{}_n(\beta)\in\mathbb C,\label{Cwqed840'}\end{equation}
+$$C^*_{m^{}_1n}(\beta)C^{}_{m^{}_2n}(\beta)\mel**{m^{}_1,\tilde{n}}{\hat{A}}{m^{}_2,\tilde{n}}=C^*_{nm^{}_1}(\beta)C^{}_{nm^{}_2}(\beta)\mel**{n,\tilde{m}^{}_1}{\hat{\tilde{A}}}{n,\tilde{m}^{}_2}.$$
+也就是说，在$m$和$n$交换了所属\textsl{Hilbert}空间后，矩阵元保持不变，唯一的可能性便是两个相同能级的双态$\ket{m,\tilde{m}}$。这样一来，线性叠加(\ref{Chernfg2})就写为
+\begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n,\tilde{n}},\quad f^{}_n(\beta)\in\mathbb C,\label{Cwqed840'}\end{equation}
 其中$f^{}_n(\beta)$和式(\ref{ERf45y00})中的系数是相同的，当然由于前文中的对称性，事实上它也可以看作$\ket{\tilde{n}}$的系数。于是$\mathscr H$中的算符$\hat{A}$的热真空均值为
-\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\frac{\mel**{m,\tilde{m}}{\hat{A}}{n,\tilde{n}}}{\braket{m,\tilde{m}}{m,\tilde{m}}\braket{n,\tilde{n}}{n,\tilde{n}}},\end{equation}
+\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m,\tilde{m}}{\hat{A}}{n,\tilde{n}},\end{equation}
 按照矩阵元(\ref{CVBqerf})打开得到
-$$\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\frac{\mel**{m}{\hat{A}}{n}\braket{\tilde{m}}{\tilde{n}}}{\braket{m,\tilde{m}}{m,\tilde{m}}\braket{n,\tilde{n}}{n,\tilde{n}}}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\frac{\mel**{m}{\hat{A}}{n}}{\braket{m}{m}\braket{n}{n}}\delta^{}_{mn}.$$
-它和式(\ref{Ee31rf0})相等，从而矩阵元$\mel**{m}{\hat{A}}{n}$的系数给出
-\begin{equation}\delta^{}_{mn}f^*_m(\beta)f^{}_n(\beta)=\frac{1}{Z(\beta)}\mel**{n}{\exp(-\beta\hat{H})}{m}=\mel**{n}{\hat{\vb{w}}}{m}.\end{equation}
-或者我们直接取$n=m$的对角元，并令系数$f^{}_n(\beta)\in\R$为实数，这样就得到
-\begin{equation}f^*_n(\beta)=f^{}_n(\beta)=\sqrt{\abs{\mel**{n}{\hat{\vb{w}}}{n}}},\quad \ket{0,\beta}=\sum_n\frac{\sqrt{\abs{\mel**{n}{\hat{\vb{w}}}{n}}}}{\braket{n,\tilde{n}}{n,\tilde{n}}}\ket{n,\tilde{n}}.\label{CVBergva}\end{equation}
+$$\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m}{\hat{A}}{n}\delta^{}_{mn}=\sum_nf^*_n(\beta)f^{}_n(\beta)\mel**{n}{\hat{A}}{n}.$$
+它和式(\ref{Ee31rf0})相等，从而矩阵元$\mel**{n}{\hat{A}}{n}$的系数给出
+\begin{equation}f^*_n(\beta)f^{}_n(\beta)=\frac{1}{Z(\beta)}\mel**{n}{\exp(-\beta\hat{H})}{n}=\mel**{n}{\hat{\vb{w}}}{n}.\label{XXc2rfgVBH}\end{equation}
+或者我们直接取系数$f^{}_n(\beta)\in\R$为实数，这样就得到
+\begin{equation}f^*_n(\beta)=f^{}_n(\beta)=\frac{1}{\sqrt{Z(\beta)}}\exp(-\frac{\beta E^{}_n}{2}),\quad \ket{0,\beta}=\frac{1}{\sqrt{Z(\beta)}}\sum_n\exp(-\frac{\beta E^{}_n}{2})\ket{n,\tilde{n}}.\label{CVBergva}\end{equation}
 这样我们就完成了对热真空态的零温占有数态表示，可以看到系数是由统计矩阵在$\mathscr H$中的对角元确定的，而$\tilde{\mathscr H}$的态被单独求和了。这个结论可以用另一种方式写出，对于态$\ket{0,\beta}$的统计算符，我们得到
 \begin{equation}\hat{\vb{w}}=\widetilde{\mathrm{tr}}\dyad{0,\beta}{0,\beta}.\end{equation}
 也就是说，统计矩阵本身就是对$\tilde{\mathscr H}$态求迹的结果，这是匹配密度矩阵定义的，因此双态的引入就是将系统拆成两个子系统。需要强调的是，上述理论是针对平衡场的，虽然是“动力学”，但此术语是代数层面的，而绝非代表演化，因为容易看到热真空是静止的。\\
 \\
 虽然目前来看，$\tilde{\mathscr H}$只是为了弥补代数层面的缺陷，或者说是对应\textsl{CTP}形式的正反支才引入的一个额外态，但通过前面的推导，我们已经可以窥见其物理意义：一个系统中，子系统的热统计来自于另一半子系统的屏蔽效应，或者从第\ref{Cqwr3g}节和热浴的耦合角度来讲，这是将另一半子系统整体看作热浴，则我们自然处于正则系综。这是一个非常实用的观点，事实上这就是匀加速系中粒子的产生机制，比如\textsl{Unruh}效应和\textsl{Hawking}辐射等，具体参见第\ref{Cd23f3rf084}节。\\
 \\
-现在，我们处理非平衡\textsl{TFD}。在\textsl{CTP}形式中，非平衡的引入是
+我们进一步的考察双态。不妨将自由热态空间记为$\mathscr H(\beta)$，其中包含真空热态$\ket{0,\beta}\in\mathscr H(\beta)$，从而按双态的张量定义我们得到
+\begin{equation}\mathscr H(\beta)\cong\qty{\ket{m,\tilde{n}}}=\mathscr H\otimes \tilde{\mathscr H}.\label{Zxdg32df}\end{equation}
+若在形式上，将飘号看作两个子空间之间的映射
+$$\widetilde{(\cdot)}\,:\mathscr H\to\tilde{\mathscr H},\quad \widetilde{\ket{n}}=\ket{\tilde{n}},$$
+则它诱导了$\mathscr H(\beta)$上的自同构
+\begin{equation}\widetilde{(\cdot)}\,:\mathscr H(\beta)\to\mathscr H(\beta),\quad \widetilde{\ket{m,\tilde{n}}}=\ket{\tilde{m},n}=\ket{n,\tilde{m}}\in\mathscr H(\beta).\end{equation}
+重点讨论热真空态$\ket{0,\beta}$，虽然显而易见的有恒等变换$\widetilde{\ket{n,\tilde{n}}}=\ket{n,\tilde{n}}$，但系数$f^{}_n(\beta)$同样需要被变换，由定义(\ref{XXc2rfgVBH})这由$\mathscr H$中的统计矩阵$\hat{\vb{w}}$的对角元确定，而在变换后给出应当有
+\begin{equation}\tilde{f}^*_n(\beta)\tilde{f}^{}_n(\beta)=\mel**{\tilde{n}}{\hat{\tilde{\vb{w}}}}{\tilde{n}}=\frac{1}{\tilde{Z}(\beta)}\mel**{\tilde{n}}{\exp(-\beta\hat{\tilde{H}})}{\tilde{n}},\quad \tilde{Z}(\beta)=\sum_n\exp(-\beta\tilde{E}^{}_n).\end{equation}
+其中$\hat{\tilde{H}}$是$\tilde{\mathscr H}$中的\textit{Hamiltonian}算符，能量表象
+\begin{equation}\tilde{\mathscr H}\ket{\tilde{n}}=\tilde{E}^{}_n\ket{\tilde{n}}.\end{equation}
+由于热态条件(\ref{CVfwrgb})，对于\textit{Hamiltonian}算符我们写出
+$$\mel**{0,\beta}{\hat{H}}{0,\beta}=\sum_nf^*_n(\beta)f^{}_n(\beta)E^{}_n=\sum_nf^*_n(\beta)f^{}_n(\beta)\tilde{E}^{}_n=\mel**{0,\beta}{\hat{\tilde{H}}}{0,\beta},$$
+从而两个能量相等
+\begin{equation}\tilde{E}^{}_n=E^{}_n\implies Z=\tilde{Z},\quad f^{}_n=\tilde{f}^{}_n\implies \widetilde{\ket{0,\beta}}=\ket{0,\beta}.\end{equation}
+也就是说热真空态在此变换下不变，这实际上是符合$\mathscr H(\beta)$的自同构的。类似的，飘号也可诱导了可观测算符间的映射，定义为
+\begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H)\to\hat{\mathcal O}\qty(\tilde{\mathscr H}),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\end{equation}
+再回到热态关系，考虑转置共轭$\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}$，取变换给出
+$$\widetilde{\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}}=\mel**{0,\beta}{\widetilde{\hat{A}^\dagger}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}.$$
+它们都作用在$\tilde{\mathscr H}$上，也就是说，我们得到它和转置共轭对易
+\begin{equation}\widetilde{\hat{A}^\dagger}=\hat{\tilde{A}}^\dagger\iff \comm{\widetilde{(\cdot)}}{(\cdot)^\dagger}=0.\end{equation}
+这样，对于任意双态和$\mathscr H$上的单个可观测量算符，飘号变换由上述所有条件完全确定，当然具体的依赖结构还需要具体系统给出。\\
+\\
+对于$\mathscr H$上的任意算符$\hat{A}:\mathscr H\to\mathscr H$，热态条件(\ref{CVfwrgb})自然不再成立，我们需要重新考察。仍然考虑作用到自由热真空，我们在左侧插入一组完备态得到
+$$\hat{A}\ket{0,\beta}=\sum_nf^{}_n\qty(\sum_m\dyad{m}{m})\hat{A}\ket{n}\otimes\ket{\tilde{n}}=\sum_{m,n}f^{}_n\mel**{m}{\hat{A}}{n}\ket{m,\tilde{n}}.$$
 
 
 
 
 
 
+现在我们来考虑算符的乘积，不妨从$\mathscr H$上可观测量算符开始。由于乘积$\hat{A}\hat{B}$并不一定是可观测量，因此它作为一个整体，不一定符合上述所有变换条件。但对于热平衡态场，其必然满足\textsl{KMS}条件(\ref{KNS];;GY})，在\textsl{TFD}中以热真空均值写为
+\begin{equation}\mel**{0,\beta}{\hat{A}(t)\hat{B}(t')}{0,\beta}=\mel**{0,\beta}{\hat{B}\qty(t')\hat{A}(t+i\beta)}{0,\beta}=\mel**{0,\beta}{\hat{B}\qty(t')\exp(-\beta\hat{H})\hat{A}(t)\exp(\beta\hat{H})}{0,\beta}.\end{equation}
+其中算符均处于\textsl{Heisenberg}绘景，而$i\beta$是虚时。
 
 
 
-\subsubsection{费米子的热场动力学分析}
-先从自由费米子开始，假设系统只有一个费米子，则自由双态共有四个，我们假设它们是单位正交的
-\begin{equation}\ket{0,\tilde{0}},\quad\ket{0,\tilde{1}},\quad\ket{1,\tilde{0}},\quad\ket{1,\tilde{1}},\quad \braket{i,\tilde{m}}{j,\tilde{n}}=\delta^{}_{ij}\delta^{}_{mn}.\label{Raf35h0}\end{equation}
+
+
+
+自由热态空间的算符$\hat{\mathcal O}\qty(\mathscr H(\beta))$开始，按照张量定义我们写出
+\begin{equation}\hat{\mathcal O}\qty(\mathscr H(\beta))=\hat{\mathcal O}(\mathscr H)\otimes\hat{\mathcal O}\qty(\tilde{\mathscr H}),\end{equation}
+其中的算符可以写为$\hat{A}\otimes\hat{\tilde{B}}$。对于乘积算符的变换，作为一个整体它应当满足单个可观测量算符的变换，
+
+
+
+
+
+现在，我们处理非平衡\textsl{TFD}。在\textsl{CTP}形式中，非平衡的引入是因为统计矩阵的含时性导致的，而在\textsl{TFD}中，统计矩阵已被纳入系数$f^{}_n(\beta)$中。因此，我们只需要让该系数含时即可，叠加式(\ref{Cwqed840'})变为
+\begin{equation}\ket{0,\beta,t}=\sum_nf^{}_n(\beta,t)\ket{n,\tilde{n},t},\quad f^{}_n(\beta,t)\in\mathbb C.\end{equation}
+对于热真空态，我们可以写出
+$$\ket{0,\beta}=\sum_nf^{}_n(\beta)\qty(\hat{\vb{I}}\ket{n})\otimes\qty(\hat{\tilde{\vb{I}}}\ket{\tilde{n}})=\sum_{m,n}\qty{f^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}}}\delta^{}_{mn}\ket{n,\tilde{n}}.$$
+于是我们可以定义一个总态和一个总算符
+\begin{equation}\ket{\zeta}=\sum_n\ket{n,\tilde{n}}\in\mathscr H(\beta),\quad \hat{\varPi}(\beta)=\sum_mf^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}}\in\hat{\mathcal O}\qty(\mathscr H(\beta)),\end{equation}
+自然我们得到热真空态
+\begin{equation}\ket{0,\beta}=\hat{\varPi}(\beta)\ket{\zeta}.\end{equation}
+
+
+\subsubsection{费米子的热场动力学}
+\noindent 现在我们考察二次量子化表述，方便起见，占有数态空间依旧记为$\mathscr H$，先从自由费米子开始。\\
+\\
+假设系统只有一个费米子，则自由双态共有四个，我们假设它们是单位正交的，正交性按式(\ref{CVVBtrf})定义。由式(\ref{Zxdg32df})写出热态空间
+\begin{equation}\mathscr H(\beta)=\text{Span}\qty{\ket{0,\tilde{0}},\ket{0,\tilde{1}},\ket{1,\tilde{0}},\ket{1,\tilde{1}}},\quad \braket{i,\tilde{m}}{j,\tilde{n}}=\delta^{}_{ij}\delta^{}_{mn}.\label{Raf35h0}\end{equation}
 这样自由热真空由式(\ref{Cwqed840'})给出
 \begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n,\tilde{n}}=f^{}_0(\beta)\ket{0,\tilde{0}}+f^{}_1(\beta)\ket{1,\tilde{1}},\quad f^{}_0(\beta),f^{}_1(\beta)\in\mathbb R.\end{equation}
 于是，热自由真空的归一化给出
@@ -14468,13 +14566,13 @@ $$\hat{a}^{(2)}(\beta)\ket{0,\tilde{0}}=\qty(\hat{X}\hat{a}\hat{X}-\frac{1}{2}\h
 \begin{equation}\hat{\tilde{a}}(\beta)\ket{0,\beta}=0,\quad \hat{a}(\beta)\ket{0,\beta}=0.\end{equation}
 但需要强调的是，这和我们前文中的\textsl{Bogoliubov}变换均不同。因为前文是为了对角化\textit{Hermitian}算符，而此处则是态变换诱导的算符变换，两者共享一个数学结构，但物理含义不同。进一步考虑矩阵形式，参考式(\ref{namnpp1})引入\textsl{Nambu}基，这里我们将$\tilde{\mathscr H}$类比$-\vb{k}$表象算符
 \begin{equation}\bm{\Psi}=\mqty(\hat{a}\\ \hat{\tilde{a}}^\dagger),\quad \widetilde{\bm{\Psi}}=\mqty(\hat{\tilde{a}}^\dagger\\ \hat{a})\implies \widetilde{\bm{\Psi}}^\dagger=\mqty(\hat{\tilde{a}}& \hat{a}^\dagger),\quad i\hat{X}(\beta)=\theta(\beta)\widetilde{\bm{\Psi}}^\dagger\mqty(\dmat{1,-1})\bm{\Psi},\end{equation}
-其中在形式上定义$\tilde{\mathscr H}$的双重作用为
+其中按飘号的平方恒等有(\ref{Cfertg4g5})
 \begin{equation}\hat{\tilde{\tilde{a}}}=\hat{a},\label{Frghk}\end{equation}
 则我们得到
 \begin{equation}\bm{\Psi}(\beta)=\mqty(\hat{a}(\beta)\\ \hat{\tilde{a}}^\dagger(\beta))=\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))\mqty(\hat{a}\\ \hat{\tilde{a}}^\dagger)=\vb{R}(\theta)\bm{\Psi},\quad \widetilde{\bm{\Psi}}(\beta)=\vb{R}^{-1}(\theta)\widetilde{\bm{\Psi}}.\end{equation}
 其中$\vb{R}(\theta)=\displaystyle\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))$就是通常的旋转矩阵，对比\textsl{Keyldsh}旋转(\ref{haRT455++64sFFG})可以看到，这是热角度$\theta(\beta)=\pi/4$的特殊情形，所以\textsl{CTP}形式形如\textsl{TFD}但不完全一致。我们也可以解释式(\ref{Frghk})的来源，双重$\tilde{\tilde{\cdot}}$可以看作从正分支到反分支再回到正分支，因而相同。\\
 \\
-这样，我们事实上就得到自由热态空间$\mathscr H(\beta)$，通过热动力学绘景的占有数算符可以构造基
+这样，我们就得到自由热态空间$\mathscr H(\beta)$，通过热动力学绘景的占有数算符可以构造基
 \begin{equation}\tilde{\mathscr H}(\beta)=\text{Span}\qty{\ket{0,\beta},\hat{a}^\dagger(\beta)\ket{0,\beta},\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta},\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}}.\end{equation}
 其中四个基对应四个自由真空双态(\ref{Raf35h0})，不难看到$\hat{a}^\dagger(\beta)\ket{0,\beta}$就是其中的激发态。对于双态，不难注意到我们有
 \begin{equation}\hat{a}\ket{1,\tilde{1}}=\hat{\tilde{a}}^\dagger\ket{0,\tilde{0}},\quad \hat{a}^\dagger\ket{0,\tilde{0}}=\hat{\tilde{a}}\ket{1,\tilde{1}},\end{equation}
@@ -16646,6 +16744,7 @@ $$I=\oint y^{}_i\dd x^i,$$
 \bibitem{L6f} 周环\_pericyclic. 理论力学. 理论物理学 第一卷. 2025. \url{https://pan.baidu.com/s/53uvZApTkLBq0au8aotMj4A}.
 \bibitem{Bishop1980TensorAO} Bishop, Richard L.; Goldberg, Samuel I. (1980). Tensor Analysis on Manifolds. (1th ed.). Dover Publication Inc, Nwe York. ISBN 978-0486-64039-6.
 \bibitem{L6hh} Davidson, Sacha.; Gambino, Paolo.; Laine, Mikko.; Neubert, Matthias.; Salomon, Christophe. (2020). Effective Field Theory in Particle Physics and Cosmology: Lecture Notes of the Les Houches Summer School: Volume 108, July 2017. Oxford University Press. ISBN 978-0-198-85574-3
+\bibitem{NVBV234} Ivanov, A.V.; Kharuk, N.V. \emph{Heat kernel: Proper-time method, Fock–Schwinger gauge, path integral, and Wilson line}. 2020. Theor Math Phys Vol 205, 1456–1472.\url{https://doi.org/10.1134/S0040577920110057}
 \bibitem{PTCP5a} Domb, Cyril.; Green, Melville S. (1976). Phase Transitions and Critical Phenomena Vol. 5a. (1st ed.). Academic Press INC. ISBN 978-0-122-20305-4.
 \bibitem{xURFgmm} Weyl, Hermann. (1930). Quantenmechanik und Gruppentheorie. (2nd ed.). \\ Translated by Robertson Howard P. (1950). Zeitschrift für Physik. ISSN 0044-3328. \url{https://doi.org/10.1007/BF02055756}.
 \bibitem{Lwer[]]} W.H. Klink. \emph{Point form electrodynamics and the Gupta–Bleuler formalism}. (2003). Nuclear Physics A, Vol 716; 158 - 168. ISSN 0375-9474.
