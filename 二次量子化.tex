@@ -7332,7 +7332,7 @@ $$Z^{}_{\text{flu}}=\bigintsss\exp{\frac{i}{2\hbar}\int\qty(\omega^2-\omega^2_0)
 这就是\textsl{Gau\ss}积分的连乘，不难得到结果为
 $$Z^{}_{\text{flu}}=\prod_{n=-\infty}^{\infty}\sqrt{2\pi i\hbar\qty{\qty(-\frac{2\pi n}{\mathfrak T})^2+\omega^2_0}^{-1}}.$$
 需要强调的是\emph{这是解析延拓的结果}，因为相位震荡本身不可积，后续我们默认此操作合法。这个结果是发散的发散，为了符合实际理论需要做正规化处理，我们这里直接给出结果
-\begin{equation}Z^{}_{\text{flu}}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}},\label{CDce60ef}\end{equation}
+\begin{equation}Z^{}_{\text{flu}}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}},\end{equation}
 具体技术细节参见第\ref{M+-+00.RG}节，于是一维谐振子的路径积分最终为
 \begin{equation}\braket{x^{}_i}{x^{}_f}=\sqrt{\frac{\omega^{}_0}{2\pi i\hbar\sin(\omega^{}_0\mathfrak T)}}\exp{\frac{i\omega^{}_0}{2\hbar\sin(\omega^{}_0\mathfrak T)}\qty(x^2_f\cos(\omega^{}_0\mathfrak T)-x^{}_ix^{}_f)}.\end{equation}
 我们来计算其总配分函数，也就是乘上涨落部分和经典部分配分函数的乘积。代入周期边界(\ref{9876r*})，我们得到
@@ -12555,7 +12555,7 @@ $$\begin{aligned}\comm{\hat{\DD}^A}{\hat{\DD}^B}f&=\comm{\hat{\vb{P}}^A-\frac{e}
 但是我们无法将其化为正规波动形式(\ref{bbggOOI})，因为非对易性给出$\bm{\gamma}^A\bm{\gamma}^B\hat{\DD}^{}_A\hat{\DD}^{}_B\neq\bm{\gamma}^B\bm{\gamma}^A\hat{\DD}^{}_A\hat{\DD}^{}_B$，自然也就无法缩并为一个\textsl{Laplace}核。不难想到，这个二阶方程的解比正规波动方程要多，因为若我们将其表述为算符乘积形式
 $$\qty(\hat{\slashed{\DD}}-mc)\qty(\hat{\slashed{\DD}}+mc)\bm{\psi}=0,$$
 则我们会得到额外的线性方程$\qty(\hat{\slashed{\DD}}+mc)\bm{\psi}=0$的解，这在正规波动方程(\ref{bbggOOI})中是没有的，和代数方程平方后多出的解是类似的。既然$\hat{\DD}^{}_A$不对易，则我们需要另外的手段来化简方程。注意到$\bm{\gamma}^A$的反对易性，我们给出
-\begin{equation}\bm{\gamma}^A\bm{\gamma}^B=\frac{1}{2}\qty(\comm{\bm{\gamma}^A}{\bm{\gamma}^B}_++\comm{\bm{\gamma}^A}{\bm{\gamma}^B})=\eta^{AB}+\bm{\sigma}^{AB},\end{equation}
+\begin{equation}\bm{\gamma}^A\bm{\gamma}^B=\frac{1}{2}\qty(\comm{\bm{\gamma}^A}{\bm{\gamma}^B}_++\comm{\bm{\gamma}^A}{\bm{\gamma}^B})=\eta^{AB}+\bm{\sigma}^{AB},\label{Dccvrer999}\end{equation}
 其中$\bm{\sigma}^{AB}\in A^2(\M)$是反对称张量，这样的将二阶张量分解为对称和反对称部分之和的形式称为\textbf{二阶张量分解定理}。类似的分解算符乘积，并考虑到反对称部分(\ref{woooww**})无迹，我们得到二阶算符为
 $$\bm{\gamma}^A\bm{\gamma}^B\hat{\DD}^{}_A\hat{\DD}^{}_B=\eta^{AB}\qty(\hat{\DD}^{}_A\hat{\DD}^{}_B)+\frac{1}{2}\bm{\sigma}^{AB}\comm{\hat{\DD}^{}_A}{\hat{\DD}^{}_B}=\hat{\DD}^{}_A\hat{\DD}^A-\frac{ie\hbar}{2c}\bm{\sigma}^{AB}\vb{F}^{}_{AB}.$$
 于是最终二阶\textsl{Dirac}方程写为
@@ -14174,7 +14174,7 @@ $$\det(1-\frac{2ieA^\mu\partial^{}_\mu+e^2A^2}{\square+m^2})=\exp(\tr\ln(1-\frac
 这是容易证明的，只需要用$\Gamma$函数的复变形式即可。再对$A$积分，我们就得到对数函数的指数积分表达式
 \begin{equation}i\ln(A)=\int \frac{i}{A}\dd A=\int\int_0^\infty \dd s\exp(-isA)\dd A=\int_0^\infty \frac{\dd s}{s}\exp(-isA).\end{equation}
 这个结论对算符也适用，我们令$A=\hat{\slashed{\DD}}-m$，则给出
-$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\otimes\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}-\Tr\otimes\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
+$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\otimes\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}\Tr\otimes\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
 其中迹$\Tr\otimes\tr$和积分的对易性请读者自证，从而在坐标表象下，我们打开函数算符的迹$\tr$得到
 $$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\int_0^\infty \frac{\dd s}{s}\int\mel**{x}{\exp{-is\qty(\hat{\slashed{\DD}}-m)}}{x}\dd\Omega^{}_x.$$
 由于$\gamma$矩阵作用在偏导上，不方便计算它的迹$\Tr$，因此我们选择对其平方将两者分开，也就是恢复到波动形式，其由式(\ref{C34f804})确定。这样耦合作用量给出
@@ -14183,38 +14183,67 @@ $$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\int_0^\infty \frac{\dd s}{s
 \begin{equation}\hat{\mathcal H}=\hat{\DD}^2-m^2-\frac{ie}{2}\bm{\sigma}\cdot\vb{F}=-\square-2ieA^\mu\partial^{}_\mu+e^2A^2-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{equation}
 则我们得到一个更为熟悉的形式
 \begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp(-is\hat{H})}{y}\delta^{}_{xy}\dd\Omega^{}_x\dd\Omega^{}_y.\end{equation}
-若将$s$看作时间参数，根据式(\ref{liyouyyb})可知，$\mel**{x}{\exp(-is\hat{H})}{y}$就是$x$到$y$的传播子，不妨仍以核记为
-\begin{equation}K(s,x,y)=\mel**{x}{\exp(-is\hat{H})}{y}.\end{equation}
+若将$s$看作时间参数，根据式(\ref{liyouyyb})可知，$\mel**{x}{\exp(-is\hat{\mathcal H})}{y}$就是$x$到$y$的传播子，不妨仍以核记为
+\begin{equation}K(s,x,y)=\mel**{x}{\exp(-is\hat{\mathcal H})}{y}.\end{equation}
 注意这是一个矩阵。我们知道，传播子是\textsl{Schrödinger}方程的\textsl{Green}函数，此处时间为$s$，因此它满足方程
 \begin{equation}\pdv{s}K(s,x,y)=\hat{\mathcal H}^{}_xK(s,x,y)=-\square^{}_x K(s,x,y)+\cdots,\quad K(0,x,y)=\delta^{}_{xy}.\end{equation}
 若我们只保留到\textsl{d'Alembertian}，则这就是一个标准的热方程，其解$K(s,x,y)$称为\textbf{热核 \textit{Heat Kernel}}。于是去掉体积分，耦合\textit{Lagrangian}用热核可以写为
 \begin{equation}\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)-\int_0^\infty \frac{\dd s}{s}\Tr K(s,x,x).\end{equation}
 我们知道传播子确定了沿运动轨迹的概率振幅，对于相对论性粒子此运动轨迹就是世界线，则$s$可以认为是间隔，或者是固有时。因此\textsl{Schwinger}参数化也称为\textbf{\textsl{Fock-Schwinger}固有时法}(\textsl{\rusa{В.А.Фок}}，1937，\textsl{J.S.Schwinger}，1951)，$K(s,x,y)$是其热核。对于固有时的基本介绍和框架构建，请读者参考\cite{L6.-*}\S$2.5.4$，这里就不具体介绍了。\\
 \\
-下面我们通过路径积分，在\emph{恒定外场下}计算此热核。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
+下面我们在\emph{恒定外场下}计算此热核，当然重点要强调的是，恒定外场指的是$F^{\mu\nu}=const$，绝非$A^{}_\mu=const$。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
 \begin{equation}\hat{\mathcal H}=\hat{\mathcal E}^{}_k\qty(\hat{P}^{}_\mu=i\partial^{}_\mu)-m^2+\hat{\mathcal H}^{}_{\text{spin}},\quad\begin{cases}\text{动能}: \hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A)=\hat{\DD}^2=\qty(\hat{\vb{P}}^A-e\vb{A}^A)^2,&\\ \text{自旋耦合}:\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{cases}\end{equation}
 其中$\vb{P}^A$是四维正则动量。这样对于恒定外场，我们将质量和自旋耦合都提出，得到热核
 $$K(s,x,y)=\exp(ism^2-is\hat{\mathcal H}^{}_{\text{spin}})\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}.$$
-对于动能部分，我们引入一个时间参数$u$，取值在区间$[0,s]$内，以及一个四维坐标参数$\bm{\xi}(u)$，则上述动能通过式(\ref{nklll})的四维形式给出作用量
-\begin{equation}S[\bm{\xi}(s),\vb{P}(s)]=\int_0^s \vb{P}(u)\dt{\bm{\xi}}(u)\dd u-\mathcal E^{}_k(\vb{P})s=\int_0^s \qty[P^{}_\mu(u)\dv{\xi^\mu(u)}{u}(u)-\qty(P^\mu(u)-eA^\mu)^2]\dd u.\end{equation}
+对于动能部分，我们引入一个时间参数$u$，取值在区间$[0,s]$内，以及一个四维坐标参数$\bm{\xi}(u)$，此时电磁场为$A^\mu(\bm{\xi})$。则上述动能通过式(\ref{nklll})的四维形式给出作用量
+\begin{equation}S[\bm{\xi}(s),\vb{P}(s)]=\int_0^s \vb{P}(u)\dt{\bm{\xi}}(u)\dd u-\mathcal E^{}_k(\vb{P})s=\int_0^s \qty[P^{}_\mu(u)\dv{\xi^\mu(u)}{u}(u)-\qty(P^\mu(u)-eA^\mu(\bm{\xi}))^2]\dd u.\end{equation}
 注意我们不能直接令动能为\textit{Lagrangian}，因为这是耦合能量，放进积分内是因为这是守恒的$\mathcal E^{}_k=const$。按照第\ref{Cc2erfg0}节的处理方法，对区间$[0,s]$做无穷小分段并插入完备动量态和坐标态，缩合为对动量和坐标的路径积分，则动能部分得到
-$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(iS[\bm{\xi}(s),\vb{P}(s)]).$$
-由于是恒定外场$A^{}_\mu=const$，因此对动量平移$\vb{p}=\vb{P}-e\vb{A}$不改变测度$\D P^\mu=\D p^\mu$，进而这给出一个\textsl{Gaussian}
-$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(i\int_0^s \dd u\qty[\qty(p^{}_\mu+eA^{}_\mu)\dt{\xi}^\mu-p^\mu p^{}_\mu]).$$
-具体积分后，我们得到
-\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\exp(i\int_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u+ieA^{}_\mu\qty(\xi^\mu(s)-\xi^\mu(0))]).\end{equation}
-对于$x=y$的配分函数情形，$\xi^\mu(s)-\xi^\mu(0)=0$，单个指标$\xi^\mu$的动能积分可以直接用式(\ref{CDce60ef})的一维谐振子配分函数，做对应$2s=\mathfrak T$以及取$\omega^{}_0\to 0$的极限
-$$\bigointsss_{\xi(0)=x}\D\xi^\mu(u)\exp(\frac{i}{4}\int_0^s \dt{\bm{\xi}}^2\dd u)=\lim_{\omega^{}_0\to 0}\sqrt{\frac{\omega^{}_0}{2\pi i\sin(2\omega^{}_0s)}}\propto\sqrt{\frac{1}{4\pi s}}.$$
-这里$\mu$作为时空指标，有四个分量，因此总结果为
-\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{x}=\bigointsss_{\xi(0)=x}\D \bm{\xi}^A(u)\exp(\frac{i}{4}\int_0^s \dt{\bm{\xi}}^2\dd u)=\frac{1}{\qty(4\pi s)^2}.\end{equation}
-不难看到结果和坐标$x$无关，这是可以预见的，因为外场是恒定的。可以证明，对于一个$d$维系统，动能热核的一般积分为
-\begin{equation}\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\exp(i\int_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u)=\frac{1}{\qty(4\pi s)^{d/2}}\exp(\frac{(x-y)^2}{4s}),\end{equation}
-这里就不说明了。这样，我们得到恒强外场下的热核
-\begin{equation}K(s,x,x)=\frac{1}{\qty(4\pi s)^2}\exp(ism^2-\dfrac{se}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB}).\end{equation}
+$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{y}=\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(iS[\bm{\xi}(s),\vb{P}(s)]).$$
+不难证明，对动量平移$\vb{p}=\vb{P}-e\vb{A}$不改变测度$\D P^\mu=\D p^\mu$，进而这给出一个\textsl{Gaussian}
+$$\begin{aligned}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{y}=&\bigintsss_{\bm{\xi}(0)=y}^{\bm{\xi}(s)=x}\D \bm{\xi}^A(u)\exp(ie\int_0^s \dd uA^{}_\mu(\bm{\xi})\dt{\xi}^\mu)\\&\times\bigintsss_{\vb{P}(0)}^{\vb{P}(s)}\D \vb{P}^{}_A(u)\exp(i\int_0^s \dd u\qty[p^{}_\mu\dt{\xi}^\mu-p^\mu p^{}_\mu]).\end{aligned}$$
+具体积分后，我们得到回路积分
+\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{x}=\bigointsss_{\bm{\xi}(u)}\D \bm{\xi}^A(u)\exp(i\int_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u+ie\int_{\bm{\xi}(0)}^{\bm{\xi}(s)} A^{}_\mu\dd\xi^\mu).\end{equation}
+不难看到，此额外相位$\displaystyle\int A^{}_\mu\dd\xi^\mu=\displaystyle\int \vb{A}$就是\textsl{AB}相，通过\textsl{Stokes}定理我们得到
+$$\int_{\bm{\xi}(0)}^{\bm{\xi}(s)} \vb{A}(\bm{\xi})=\int_\Sigma\vb{dA}=\int_\Sigma\vb{F}(\bm{\xi})=F^{}_{\mu\nu}\int_\Sigma\dd \xi^\mu\dd \xi^\nu=F^{}_{\mu\nu}\int_0^s\xi^\mu\dt{\xi}^\nu\dd u.$$
+其中我们带入了恒定外场分量$F^{}_{\mu\nu}=const$，对动能项分布积分后提出一个$\xi$，这样我们得到双线性型总相位
+$$\bigintsss_0^s \frac{1}{4}\dt{\bm{\xi}}^2\dd u+e\bigintsss_{\bm{\xi}(0)}^{\bm{\xi}(s)} \vb{A}=\bigintsss_0^s\dd u\qty(eF^{}_{\mu\nu}\xi^\mu\dt{\xi}^\nu-\frac{1}{4}\ddt{\xi}^{}_\mu\xi^\mu)=\bigintsss_0^s\xi^\mu\qty(eF^{}_{\mu\nu}\dv{u}-\frac{1}{4}\eta^{}_{\mu\nu}\dv[2]{u})\xi^\nu\dd u.$$
+由于坐标$\bm{\xi}$是玻色型的，所以路径积分的结果就是上述导数的行列式的倒数
+\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{x}\propto\sqrt{\det(eF^{}_{\mu\nu}\dv{u}-\frac{1}{4}\eta^{}_{\mu\nu}\dv[2]{u})}^{-1}.\end{equation}
+这是一个周期函数，我们不妨从离散频谱$\omega^{}_n=n\omega^{}_0$计算行列式，此系统有固有频率$\omega^{}_0=2\pi/s$，导数给出$\dv*{u}\to-i\omega^{}_n$，于是打开两个张量给出矩阵
+$$\begin{aligned}eF^{}_{\mu\nu}\dv{u}-\frac{1}{4}\eta^{}_{\mu\nu}\dv[2]{u}&=\mqty(-\dfrac{1}{4}\dv*[2]{u}&eE^{}_x\dv*{u}&eE^{}_y\dv*{u}&eE^{}_z\dv*{u}\\-eE^{}_x\dv*{u}&\dfrac{1}{4}\dv*[2]{u}&-eH^{}_z\dv*{u}&eH^{}_y\dv*{u}\\-eE^{}_y\dv*{u}&eH^{}_z\dv*{u}&\dfrac{1}{4}\dv*[2]{u}&-eH^{}_x\dv*{u}\\-eE^{}_z\dv*{u}&-eH^{}_y\dv*{u}&eH^{}_x\dv*{u}&\dfrac{1}{4}\dv*[2]{u})\\&\to\vb{K}(n)=\mqty(\dfrac{1}{4}n^2\omega^2_0&-ieE^{}_xn\omega^{}_0&-ieE^{}_yn\omega^{}_0&-ieE^{}_zn\omega^{}_0\\ieE^{}_xn\omega^{}_0&-\dfrac{1}{4}n^2\omega^2_0&ieH^{}_zn\omega^{}_0&-ieH^{}_yn\omega^{}_0\\ieE^{}_yn\omega^{}_0&-ieH^{}_zn\omega^{}_0&-\dfrac{1}{4}n^2\omega^2_0&ieH^{}_xn\omega^{}_0\\ieE^{}_zn\omega^{}_0&ieH^{}_yn\omega^{}_0&-ieH^{}_xn\omega^{}_0&-\dfrac{1}{4}n^2\omega^2_0).\end{aligned}$$
+令归一化系数为$F^{}_{\mu\nu}=0$的值，于是回路积分$x=y$给出
+$$\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{x}=\sqrt{\det(-\frac{1}{4}\eta^{}_{\mu\nu}\dv[2]{u})^{-1}}\prod_{n=1}^\infty\sqrt{\frac{\det(\eta^{}_{\mu\nu}n^2\omega^2_0/4)}{\abs{\vb{K}(n)}}}.$$
+可以通过热核证明，归一化系数给出$\qty(4\pi s)^{-2}$，比值的计算这里就不展示了，带入$\omega^{}_0$后我们直接给出结果
+\begin{equation}\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k)}{x}=\frac{1/2}{\qty(4\pi s)^2}\frac{eas}{\sinh(eas)}\frac{ebs}{\sinh(ebs)},\end{equation}
+其中两个参数$a$和$b$用电场$\vb{E}$和磁场$\vb{H}$表示为
+\begin{equation}a^2-b^2=\vb{E}^2-\vb{H}^2,\quad ab=\vb{E}\cdot\vb{H}.\label{Ccg757**DGH}\end{equation}
+这样，我们得到恒强外场下的热核
+\begin{equation}K(s,x,x)=\frac{e^2ab}{32\pi^2}\frac{\exp(ism^2-se\bm{\sigma}^{AB}\vb{F}^{}_{AB}/2)}{\sinh(eas)\sin(ebs)}.\end{equation}
 此结果也可以参考\cite{L6.-*}\S$4.3.3$的推导，这里就不介绍了，当然其中的推导是针对电场和特定规范的计算，我们在后文中会用另一种方法得到。\\
 \\
-回到耦合\textit{Lagrangian}，我们现在要计算关于$\gamma$矩阵的迹$\Tr K(s,x,x)$，主要就是自旋耦合。先打开反对称部分
-$$\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{4}\comm{\gamma^\mu}{\gamma^\nu}F^{}_{\mu\nu},$$
+回到耦合\textit{Lagrangian}，我们现在要计算关于$\gamma$矩阵的迹$\Tr K(s,x,x)$，主要就是自旋耦合。在指数的展开中，我们必然会涉及到
+$$\qty(\sigma^{\mu\nu}F^{}_{\mu\nu})^2=\sigma^{\mu\nu}\sigma^{\gamma\rho}F^{}_{\mu\nu}F^{}_{\gamma\rho},$$
+由于$F^{}_{\mu\nu}$的反对称性，我们只需要计算$\qty(\sigma^{\mu\nu})^2$的全反对称部分和交叉指标部分即可。按定义(\ref{Dccvrer999})我们写出$\sigma^{\mu\nu}=\gamma^\mu\gamma^\nu-\eta^{\mu\nu}$，从而得到
+$$\sigma^{\mu\nu}\sigma^{\gamma\rho}=\gamma^\mu\gamma^\nu\gamma^\gamma\gamma^\rho+f(\bm{\eta})=\gamma^\mu\gamma^\nu\gamma^\gamma\gamma^\rho.$$
+其中$f(\bm{\eta})$是和度规$\eta^{\mu\nu}$显式相关的对称部分，目前我们不需要，这样就只剩下四个$\gamma$矩阵的乘积。这里不加证明的，直接给出矩阵$\vb{M}(s)=\qty(-is\hat{\mathcal H}^{}_{\text{spin}})^2$的结果
+$$\vb{M}=\frac{e^2s^2}{4}\qty(2F^{}_{\mu\nu}F^{\mu\nu}+i\epsilon^{\nu\mu\gamma\rho}F^{}_{\mu\nu}F^{}_{\gamma\rho}\gamma^5)=e^2s^2\qty[\vb{F}\cdot\vb{F}+i\vb{F}\cdot\qty(\star\vb{F})\gamma^5].$$
+其中我们使用了外形式语言，方便起见我们引入两个实数量
+\begin{equation}\mathcal X(s)=e^2s^2\vb{F}\cdot\vb{F}\in\mathbb R,\quad \mathcal Y(s)=e^2s^2\vb{F}\cdot\qty(\star\vb{F})\in\mathbb R,\end{equation}
+则我们得到一个对角矩阵
+\begin{equation}\vb{M}(s)=\qty(-is\hat{\mathcal H}^{}_{\text{spin}})^2=\mathcal X(s)+i\mathcal Y(s)\gamma^5=\mqty(\mathcal X(s)+i\mathcal Y(s)&\vb{0}^{}_2\\ \vb{0}^{}_2&\mathcal X(s)-i\mathcal Y(s)).\end{equation}
+现在打开指数矩阵
+$$\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=\sum_n\frac{1}{n!}\qty(-is\hat{\mathcal H}^{}_{\text{spin}})^n=\vb{I}^{}_4-is\hat{\mathcal H}^{}_{\text{spin}}+\frac{1}{2}\vb{M}-\frac{1}{6}is\hat{\mathcal H}^{}_{\text{spin}}\vb{M}+\cdots,$$
+我们由式(\ref{,RTEK})知道$\gamma^5$无迹$\Tr(\gamma^5)=0$以及$\qty(\gamma^5)^2=\vb{I}^{}_4$，且不难验证反对称部分无迹$\Tr(\sigma^{\mu\nu})=0$，再使用恒等式$\sigma^{ab}\gamma^5=i\epsilon^{abcd}\sigma^{}_{cd}/2$，因此展开式的奇数项的迹为
+$$\Tr(-is\hat{\mathcal H}^{}_{\text{spin}})^{2k+1}\propto\Tr(\sigma^{\mu\nu}\vb{M}^k)\sim A\Tr(\sigma^{\mu\nu})+B\Tr(\sigma^{\mu\nu}\gamma^5)\propto\Tr(\sigma^{\mu\nu})=0.$$
+于是，展开式中只有偶数项的迹非零，每一项的平方都给出矩阵$\vb{M}$，得到
+\begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=\sum_n\frac{1}{(2n)!}\Tr\qty(-is\hat{\mathcal H}^{}_{\text{spin}})^{2n}=\sum_n\frac{1}{(2n)!}\Tr\vb{M}^n\end{equation}
+由于$\vb{M}$本身是对角的，因此上式的计算是初等的，这里直接给出结果
+\begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=2\qty(\cosh\lambda^{}_+(s)+\cosh\lambda^{}_-(s)),\quad \lambda^{}_{\pm}(s)=\sqrt{-\mathcal X(s)\pm\sqrt{\mathcal X^2(s)-\mathcal Y^2(s)}}.\end{equation}
+若我们用式(\ref{Ccg757**DGH})的变量打开$\mathcal X$和$\mathcal Y$，则我们最终得到热核的迹为
+\begin{equation}\Tr K(s,x,x)=\frac{e^2ab}{8\pi^2}\frac{\cosh(eas)\cos(ebs)}{\sinh(eas)\sin(ebs)}\exp(ism^2).\end{equation}
+读者可以参考\cite{L6.-*}\S$4.3.3$对于纯电场的结论，证明上式。关于这里涉及到的一些$\gamma$矩阵的计算和代数结构，请参考附录\ref{CfvFH22G}，这里不过多赘述。\\
+\\
+当然，我们也可以用路径积分，来计算自旋部分的迹。考虑到$\sigma^{\gamma\rho}$是反对称的，因此我们不妨考虑，一个反对易态$\ket{\A}$。
 
 
 
@@ -16324,7 +16353,7 @@ $$\varPi^{}_3\qty(S^3)\cong\varPi^{}_3\qty(S^2)\cong\Z,$$
 
 \subsection{标架丛和主丛}\label{CadFHHG}
 \subsubsection{流形上的标架丛}
-\subsubsection{Lie群回顾}
+\subsubsection{Lie群回顾}\label{CfvFH22G}
 \subsubsection{内禀对称性的主丛}
 \subsubsection{截面和规范变换}
 
@@ -16674,7 +16703,11 @@ $$I=\oint y^{}_i\dd x^i,$$
 \section{非平衡态统计}\label{haergong}
 
 \section{随机微分几何概论}\label{ha205ng}
-
+\subsection{信息几何基础}
+\subsection{随机微分方程}
+\subsection{流形上的随机纤维丛}
+\subsection{随机统计的路径积分}
+\subsection{几何化非平衡统计}
 \section{相变的动态理论}\label{haert123ng}
 
 \section{连续介质力学补充}\label{Y6TY.,.,''}
@@ -16685,7 +16718,7 @@ $$I=\oint y^{}_i\dd x^i,$$
 \subsection{Kolmogrov-Zakharov波湍流}
 \subsection{湍流的重整化理论}
 \subsection{可压湍流的有效场}
-
+\clearpage
 \section{拓扑量子场论引入}\label{Y6fghn.--,mh}
 \subsection{Chern-Simons理论}
 \subsubsection{联络的Chern-Simons作用量}
