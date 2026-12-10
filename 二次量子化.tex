@@ -2887,13 +2887,13 @@ $$\mathscr{TC}^{}_{Dirac}=\qty{\qty(\bm{\psi},\overline{\bm{\psi}},\partial_A\bm
 不难看到其\textsl{EL}方程一定是\textsl{FKG}方程，这并不会带给我们新的关于费米子的信息，因此我们这里重点考虑其线性形式。\\
 \\
 对于线性\textsl{Dirac}方程(\ref{congcty})，其\textit{Lagrangian}中必然不存在偏导\textsl{Laplace}核。通过观察场方程(\ref{congcty})我们发现，其中两个质量项$m\psi,m\overline{\bm{\psi}}$中质量$m$关于两个位形是对等的，这必然对应了一个\textsl{Laplace}核，而两个运动项$\slashed{\partial}\bm{\psi},\overline{\bm{\psi}}\slashed{\partial}$中一阶\textsl{Feynman}偏导处于两位形之间。为此我们补充一个数学背景：\textbf{\textsl{Weyl}核 \textit{Weyl Kernel}}。在实数域$\R^n$内定义 位形空间$\mathscr{C}=\qty{\qty(\vb{y}(x^i),\overline{\vb{y}}(x^i))}$，其上的\textsl{Weyl}核为
-\begin{equation}\mathfrak W(\mathscr{TC})=\overline{\vb{y}}\slashed{\partial}\vb{y}=\delta^{}_{\tilde{a}\tilde{b}}\overline{\vb{y}}^{\tilde{a}}\bm{\gamma}^A\partial_A\vb{y}^{\tilde{b}},\end{equation}
-其中$\vb{y}^{\tilde{a}}=\pmqty{y^1\\y^2\\y^3\\y^4}\in \TT^1_{\ 0}(\R^4)$是一个任意的四维实列矢量，其和四维时空矢量无关，${\tilde{a}}$是其抽象指标，$\overline{\vb{y}}^{\tilde{a}}=(y^3,y^4,y^1,y^2)$是它的\textsl{Dirac}共轭，$A$是时空张量指标。容易验证\textsl{Weyl}核是一个标量
+\begin{equation}\mathfrak W(\mathscr{TC})=\overline{\vb{y}}\slashed{\partial}\vb{y}=\delta^{}_{\tilde{a}\tilde{b}}\overline{\vb{y}}^{\tilde{a}}\bm{\gamma}^A\partial_A\vb{y}^{\tilde{b}}.\end{equation}
+其中$\vb{y}^{\tilde{a}}=\pmqty{y^1\\y^2\\y^3\\y^4}\in \TT^1_{\ 0}(\R^4)$是一个任意的实列四分量，其和四维时空矢量无关，${\tilde{a}}$是其抽象指标，它的\textsl{Dirac}共轭为$\overline{\vb{y}}^{\tilde{a}}=(y^3,y^4,y^1,y^2)$，$A$是时空张量指标。容易验证\textsl{Weyl}核是一个标量
 $$\mathfrak W\in\textit{\textbf{M}}(1\times4)\times\textit{\textbf{M}}(4\times4)\times\textit{\textbf{M}}(4\times1)=\textit{\textbf{M}}(1\times1)=\TT^0_{\ 0}(\R^4),$$
 并且在坐标变换下不变号，因而其存在积分
 \begin{equation}S=\int_{\R^n}\mathfrak W\dd{V},\end{equation}
 我们称为\textbf{\textsl{Weyl}积分}。不难发现\textsl{Weyl}核关于偏导数是线性的，于是我们有
-\begin{equation}\pdv{\mathfrak W}{l\overline{\vb{y}}}=\slashed{\partial}\vb{y},\quad \pdv{\mathfrak W}{\qty(\partial_A\overline{\vb{y}})}=0=\pdv{\mathfrak W}{\vb{y}},\quad \pdv{\mathfrak W}{\qty(\partial_A\vb{y})}=\overline{\vb{y}}\bm{\gamma}^A.\label{SacB6}\end{equation}
+\begin{equation}\pdv{\mathfrak W}{\overline{\vb{y}}}=\slashed{\partial}\vb{y},\quad \pdv{\mathfrak W}{\qty(\partial_A\overline{\vb{y}})}=0=\pdv{\mathfrak W}{\vb{y}},\quad \pdv{\mathfrak W}{\qty(\partial_A\vb{y})}=\overline{\vb{y}}\bm{\gamma}^A.\label{SacB6}\end{equation}
 不难看到关于列向量的偏导给出行向量，这和矢量内积的性质是相同的，只不过一般矢量的内积我们偏向于使用列向量来表述而已。于是我们看到，关于位形$\overline{\vb{y}}$的\textsl{EL}方程给出
 \begin{equation}-\delta^{}_{\overline{\vb{y}}}\mathfrak W=\pdv{\mathfrak W}{\overline{\vb{y}}}-\partial_A\qty(\pdv{\mathfrak W}{\qty(\partial_A\overline{\vb{y}})})=\slashed{\partial}\vb{y}=0,\end{equation}
 这里用到了式(\ref{ABGF00})这一事实，不再赘述。另一方面，关于位形$\vb{y}$的\textsl{EL}方程给出
@@ -14170,25 +14170,25 @@ $$\det(1-\frac{2ieA^\mu\partial^{}_\mu+e^2A^2}{\square+m^2})=\exp(\tr\ln(1-\frac
 当然这是\textsl{Dirac}算子，其行列式已经按式(\ref{Vf3rtg4g0})取迹，或者将作用量显式写出
 \begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)].\end{equation}
 现在的目标就是要计算这个迹，为此我们引入\textbf{\textsl{Schwinger}参数化}
-\begin{equation}\frac{i}{A}=\int_0^\infty \dd s\exp(-isA),\end{equation}
+\begin{equation}\frac{i}{A}=-\int_0^\infty \dd s\exp(-isA),\end{equation}
 这是容易证明的，只需要用$\Gamma$函数的复变形式即可。再对$A$积分，我们就得到对数函数的指数积分表达式
-\begin{equation}i\ln(A)=\int \frac{i}{A}\dd A=\int\int_0^\infty \dd s\exp(-isA)\dd A=\int_0^\infty \frac{\dd s}{s}\exp(-isA).\end{equation}
+\begin{equation}-i\ln(A)=\int \frac{i}{A}\dd A=\int\int_0^\infty \dd s\exp(-isA)\dd A=\int_0^\infty \frac{\dd s}{s}\exp(-isA).\end{equation}
 这个结论对算符也适用，我们令$A=\hat{\slashed{\DD}}-m$，则给出
-$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\otimes\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}\Tr\otimes\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
+$$-\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\otimes\tr\int_0^\infty \frac{\dd s}{s}\exp{-is\qty(\hat{\slashed{\DD}}-m)}=\int_0^\infty \frac{\dd s}{s}\Tr\otimes\tr\exp{-is\qty(\hat{\slashed{\DD}}-m)}.$$
 其中迹$\Tr\otimes\tr$和积分的对易性请读者自证，从而在坐标表象下，我们打开函数算符的迹$\tr$得到
-$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=\Tr\int_0^\infty \frac{\dd s}{s}\int\mel**{x}{\exp{-is\qty(\hat{\slashed{\DD}}-m)}}{x}\dd\Omega^{}_x.$$
+$$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=-\Tr\int_0^\infty \frac{\dd s}{s}\int\mel**{x}{\exp{-is\qty(\hat{\slashed{\DD}}-m)}}{x}\dd\Omega^{}_x.$$
 由于$\gamma$矩阵作用在偏导上，不方便计算它的迹$\Tr$，因此我们选择对其平方将两者分开，也就是恢复到波动形式，其由式(\ref{C34f804})确定。这样耦合作用量给出
-\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp{-is\qty(\hat{\DD}^A\hat{\DD}^{}_A-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB})}}{x}\dd\Omega^{}_x.\end{equation}
+\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]+\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp{-is\qty(\hat{\DD}^A\hat{\DD}^{}_A-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB})}}{x}\dd\Omega^{}_x.\end{equation}
 如果我们将括号里的算符定义为\textit{Hamiltonian}算符，称为\textbf{\textsl{Schwinger} \textit{Hamiltonian}}，定义为
 \begin{equation}\hat{\mathcal H}=\hat{\DD}^2-m^2-\frac{ie}{2}\bm{\sigma}\cdot\vb{F}=-\square-2ieA^\mu\partial^{}_\mu+e^2A^2-m^2-\frac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{equation}
 则我们得到一个更为熟悉的形式
-\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]-\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp(-is\hat{H})}{y}\delta^{}_{xy}\dd\Omega^{}_x\dd\Omega^{}_y.\end{equation}
+\begin{equation}S^{}_{\textit{eff}}\qty[\vb{A}^A]=S^{}_f\qty[\vb{A}^A]+\Tr\bigintsss\int_0^\infty \frac{\dd s}{s}\mel**{x}{\exp(-is\hat{H})}{y}\delta^{}_{xy}\dd\Omega^{}_x\dd\Omega^{}_y.\end{equation}
 若将$s$看作时间参数，根据式(\ref{liyouyyb})可知，$\mel**{x}{\exp(-is\hat{\mathcal H})}{y}$就是$x$到$y$的传播子，不妨仍以核记为
 \begin{equation}K(s,x,y)=\mel**{x}{\exp(-is\hat{\mathcal H})}{y}.\end{equation}
 注意这是一个矩阵。我们知道，传播子是\textsl{Schrödinger}方程的\textsl{Green}函数，此处时间为$s$，因此它满足方程
 \begin{equation}\pdv{s}K(s,x,y)=\hat{\mathcal H}^{}_xK(s,x,y)=-\square^{}_x K(s,x,y)+\cdots,\quad K(0,x,y)=\delta^{}_{xy}.\end{equation}
 若我们只保留到\textsl{d'Alembertian}，则这就是一个标准的热方程，其解$K(s,x,y)$称为\textbf{热核 \textit{Heat Kernel}}。于是去掉体积分，耦合\textit{Lagrangian}用热核可以写为
-\begin{equation}\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)-\int_0^\infty \frac{\dd s}{s}\Tr K(s,x,x).\end{equation}
+\begin{equation}\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)+\int_0^\infty \frac{\dd s}{s}\Tr K(s,x,x).\label{XDfcertg00}\end{equation}
 我们知道传播子确定了沿运动轨迹的概率振幅，对于相对论性粒子此运动轨迹就是世界线，则$s$可以认为是间隔，或者是固有时。因此\textsl{Schwinger}参数化也称为\textbf{\textsl{Fock-Schwinger}固有时法}(\textsl{\rusa{В.А.Фок}}，1937，\textsl{J.S.Schwinger}，1951)，$K(s,x,y)$是其热核。对于固有时的基本介绍和框架构建，请读者参考\cite{L6.-*}\S$2.5.4$，这里就不具体介绍了。\\
 \\
 下面我们在\emph{恒定外场下}计算此热核，当然重点要强调的是，恒定外场指的是$F^{\mu\nu}=const$，绝非$A^{}_\mu=const$。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
@@ -14240,10 +14240,44 @@ $$\Tr(-is\hat{\mathcal H}^{}_{\text{spin}})^{2k+1}\propto\Tr(\sigma^{\mu\nu}\vb{
 由于$\vb{M}$本身是对角的，因此上式的计算是初等的，这里直接给出结果
 \begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=2\qty(\cosh\lambda^{}_+(s)+\cosh\lambda^{}_-(s)),\quad \lambda^{}_{\pm}(s)=\sqrt{-\mathcal X(s)\pm\sqrt{\mathcal X^2(s)-\mathcal Y^2(s)}}.\end{equation}
 若我们用式(\ref{Ccg757**DGH})的变量打开$\mathcal X$和$\mathcal Y$，则我们最终得到热核的迹为
-\begin{equation}\Tr K(s,x,x)=\frac{e^2ab}{8\pi^2}\frac{\cosh(eas)\cos(ebs)}{\sinh(eas)\sin(ebs)}\exp(ism^2).\end{equation}
+\begin{equation}\Tr K(s,x,x)=\frac{e^2ab}{8\pi^2}\frac{\cosh(eas)\cos(ebs)}{\sinh(eas)\sin(ebs)}\exp(ism^2).\label{Vwrf3t--}\end{equation}
 读者可以参考\cite{L6.-*}\S$4.3.3$对于纯电场的结论，证明上式。关于这里涉及到的一些$\gamma$矩阵的计算和代数结构，请参考附录\ref{CfvFH22G}，这里不过多赘述。\\
 \\
-当然，我们也可以用路径积分，来计算自旋部分的迹。考虑到$\sigma^{\gamma\rho}$是反对称的，因此我们不妨考虑，一个反对易态$\ket{\A}$。
+当然我们也可以用路径积分，来计算自旋部分的迹。考虑到算符的迹可以用回路积分表示，我们不妨将$\sigma^{\mu\nu}F^{}_{\mu\nu}$看作一个算符，现在需要确定其作用空间。虽然$\sigma^{\mu\nu}$是旋量矩阵，但明显它对于旋量并没有动力学含义，因此我们不妨引入一个四维\textsl{Grassmann}场
+\begin{equation}\vb{c}^A(x)=\pmqty{c^0\\ c^1\\ c^2\\ c^3}\in\mathscr H(\text{Gr}),\quad \comm{c^\mu}{c^\nu}^{}_+=\eta^{\mu\nu}\implies \mathscr H(\text{Gr})=\qty{\ket{0},\hat{a}^\dagger\ket{0}}.\end{equation}
+其中$\qty{\hat{a},\hat{a}^\dagger}$是费米反对易占有数算符，注意这是一个时空四维量，不是一秩双旋量的四分量。在量子化下，该场位形算符若在$\gamma$矩阵空间中表示，不难看到可以写为
+\begin{equation}\hat{c}^\mu=\frac{1}{\sqrt{2}}\gamma^\mu\implies \comm{\hat{c}^\mu}{\hat{c}^\nu}^{}_+=\frac{1}{2}\comm{\gamma^\mu}{\gamma^\nu}^{}_+=\eta^{\mu\nu}.\end{equation}
+因此若我们将$\sigma^{\mu\nu}$看作$\mathscr H(\text{Gr})$上某一算符的$\gamma$矩阵表示，则$\sigma^{\mu\nu}c^{}_\mu c^{}_\nu$是一个矩阵。并且我们知道，对于反对称部分有$F^{\mu\nu}\sigma^{}_{\mu\nu}=F^{\mu\nu}\gamma^{}_\mu\gamma^{}_\nu$，因此在算符上自旋部分给出
+\begin{equation}\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{2}\sigma^{\mu\nu}F^{}_{\mu\nu}=-\dfrac{ie}{2}F^{}_{\mu\nu}\hat{c}^\mu\hat{c}^\nu.\end{equation}
+这样我们就得到关于\textsl{Grassmann}场$\vb{c}^A$的自旋\textit{Hamiltonian}
+$$\mathcal H^{}_{\text{spin}}\qty[c^\mu]=-\dfrac{ie}{2}F^{}_{\mu\nu}c^\mu c^\nu,$$
+为了得到作用量，我们还需要一个动能项，对于玻色场$\psi$是$p^{}_\mu\dt{\psi}^\mu$，也就是前文中动能部分的坐标$\xi$。而对于\textsl{Grassmann}场，其动能项应当对应\textsl{Dirac}场动能$i\overline{\bm{\psi}}\slashed{\partial}\bm{\psi}$，其正则动量为
+$$\bm{\varpi}=\pdv{\Lambda}{\qty(\partial^{}_0\bm{\psi})}=i\overline{\bm{\psi}}\gamma^0=i\bm{\psi}^\dagger.$$
+对于目前的\textsl{Grassmann}场$c^\mu$，由于其不是四分量，因此对于转置共轭$\bm{\psi}^\dagger$，我们只需要协变分量$c^{}_\mu$即可。同样的，我们引入取值在区间$[0,s]$内的时间参数$u$，令其为场$\vb{c}$的固有时$c^\mu(u)$，从而自旋能量作为一个守恒量，由\textsl{HJ}方程可以得到作用量
+\begin{equation}S^{}_{\text{spin}}\qty[c^\mu(u)]=\int_0^s\dd u\qty(ic^{}_\mu\dt{c}^\mu)-s\mathcal H^{}_{\text{spin}}=i\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu).\end{equation}
+于是，自旋部分$\exp(-is\hat{\mathcal H}^{}_{\text{spin}})$关于$\gamma$矩阵的迹可以写为对场$\vb{c}$的回路积分，请读者自行验证
+\begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=\bigointsss\D c^\mu(u)e^{iS^{}_{\text{spin}}\qty[c^\mu(u)]}=\bigointsss\D c^\mu(u)\exp[-\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu)].\end{equation}
+注意这里的相位变为指数衰减，因为自旋作用量本身带有系数$i$，这是\textsl{Grassmann}场自身的反对易代数性质导致的。值得说明的是，上述结果成立的前提是恒定外场，即$F^{}_{\mu\nu}(u)=const$。若其非常数，则结果应当变为积分形式，我们不加证明的给出
+\begin{equation}\bigointsss\D c^\mu(u)\exp[-\int_0^s\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}(u)c^\mu c^\nu)]=\Tr\mathbb P\qty{\exp(-\frac{e}{2}\sigma^{\mu\nu}\int_0^s F^{}_{\mu\nu}(u)\dd u)}.\end{equation}
+其中$\mathbb P$就是第\ref{afGFMn,n,mn}节中引入的路径乘积，这是由于$F^{}_{\mu\nu}(u)$沿曲线$\gamma(u)$的非对易性，因此需要路径乘积控制展开顺序。关于这一点，请参考附录\ref{WgfbFGf}的\textsl{Wilson}环，这两者本质上是完全一样的。\\
+\\
+现在我们总结上面的结论，在恒定外场下，热核$K(s,x,x)$的迹可以用路径积分写为
+\begin{equation}\frac{\Tr K(s,x,x)}{\exp(ism^2)}=\bigointsss\D \xi^\mu\bigointsss\D c^\mu\exp{i\int_0^s\dd u\qty[\qty(eF^{}_{\mu\nu}\xi^\mu\dt{\xi}^\nu-\frac{1}{4}\ddt{\xi}^{}_\mu\xi^\mu)+i\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu)]}.\end{equation}
+其结果由式(\ref{Vwrf3t--})确定，因此我们从式(\ref{XDfcertg00})得到耦合\textit{Lagrangian}为
+$$\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)+\frac{e^2ab}{8\pi^2}\int_0^\infty \frac{\dd s}{s}\coth(eas)\cot(ebs)\exp(ism^2).$$
+定义耦合项和自由项的差为\textbf{\textsl{Euler-Heisenberg} \textit{Lagrangian}}，根据上述得到
+\begin{equation}\Lambda^{}_{EH}\qty(\vb{A}^A)=\Lambda^{}_{\textit{eff}}-\Lambda^{}_f=\frac{e^2ab}{8\pi^2}\int_0^\infty \frac{\dd s}{s}\coth(eas)\cot(ebs)\exp(ism^2),\end{equation}
+其中$a$和$b$由式(\ref{Ccg757**DGH})确定，这里再次写出，并给出恒定电场的情形
+$$a^2-b^2=\vb{E}^2-\vb{H}^2,\quad ab=\vb{E}\cdot\vb{H}\,\xrightarrow{H=0}\,\begin{cases}a^2-b^2=\vb{E}^2&\\ab=0\end{cases}\implies\begin{cases}a=\abs{\vb{E}},&\\ b\to 0.\end{cases}$$
+因而此时，\textsl{EH} \textit{Lagrangian}为
+\begin{equation}\Lambda^{}_{EH}\qty(\vb{A}^A;\abs{\vb{H}}=0)=\lim_{b\to0}\Lambda^{}_{EH}=\frac{e\abs{\vb{E}}}{8\pi^2}\int_0^\infty \frac{\dd s}{s^2}\coth(e\abs{\vb{E}}s)\exp(ism^2).\end{equation}
+由$\Lambda^{}_{EH}\qty(\vb{A}^A)$确定的电磁理论称为\textbf{\textsl{Euler-Heisenberg}有效理论}(\textsl{W.Heisenberg}，\textsl{H.H.Euler}，1936)，其中\textsl{H.H.Euler}是\textsl{Leonhard Euler}的直系后代。下面，我们来详细分析这一有效理论，不失一般性的下面记$\abs{\vb{E}}=E$，$\abs{\vb{H}}=H$，且令费米子质量$m=0$。\\
+\\
+不妨先从恒定电场出发，现在要计算的积分是
+$$\Lambda^{}_{EH}\qty(H=0)\propto\int_0^\infty \frac{\dd s}{s^2}\coth(eEs),\quad m=0.$$
+
+
+
 
 
 
@@ -14252,7 +14286,6 @@ $$\Tr(-is\hat{\mathcal H}^{}_{\text{spin}})^{2k+1}\propto\Tr(\sigma^{\mu\nu}\vb{
 
 
 利用\cite{NVBV234}中的技术，我们来计算\textsl{EH}有效理论的弱场修正。
-
 
 
 \subsubsection{热平衡场中的耦合}\label{Cqwr3g}
@@ -16364,12 +16397,13 @@ $$\varPi^{}_3\qty(S^3)\cong\varPi^{}_3\qty(S^2)\cong\Z,$$
 \subsubsection{Clifford丛和旋量模}
 \subsubsection{旋量—张量伴丛}
 \subsection{规范场的联络和曲率}
-\subsubsection{联络1-形式和规范势}
+\subsubsection{联络1-形式和规范势}\label{WgfbFGf}
 \subsubsection{曲率和规范场强}
 \subsubsection{矢量丛上的联络}\label{Wd2fpo}
 \subsubsection{广义Riemann流形上的联络}
 \subsubsection{基本粒子的标准模型}
 \subsubsection{规范引力场}
+\subsubsection{联络n-形式和高维场论}
 \subsection{鬼场和BRST上同调}\label{QRTp56}
 \subsubsection{规范场的动力学和规范冗余}
 \subsubsection{规范固定的Faddeev-Popov鬼场}
