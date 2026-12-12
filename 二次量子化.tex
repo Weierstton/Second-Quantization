@@ -14191,7 +14191,7 @@ $$\Tr\otimes\tr\qty[i\ln(\hat{\slashed{\DD}}-m)]=-\Tr\int_0^\infty \frac{\dd s}{
 \begin{equation}\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)+\int_0^\infty \frac{\dd s}{s}\Tr K(s,x,x).\label{XDfcertg00}\end{equation}
 我们知道传播子确定了沿运动轨迹的概率振幅，对于相对论性粒子此运动轨迹就是世界线，则$s$可以认为是间隔，或者是固有时。因此\textsl{Schwinger}参数化也称为\textbf{\textsl{Fock-Schwinger}固有时法}(\textsl{\rusa{В.А.Фок}}，1937，\textsl{J.S.Schwinger}，1951)，$K(s,x,y)$是其热核。对于固有时的基本介绍和框架构建，请读者参考\cite{L6.-*}\S$2.5.4$，这里就不具体介绍了。\\
 \\
-下面我们在\emph{恒定外场下}计算此热核，当然重点要强调的是，恒定外场指的是$F^{\mu\nu}=const$，绝非$A^{}_\mu=const$。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
+下面我们在\emph{恒定外场下}计算此热核，当然重点要强调的是，恒定外场指的是电磁场为常数场，数学上为$F^{\mu\nu}=const$，绝非四维势$A^{}_\mu=const$。首先注意到，此\textit{Hamiltonian}是针对粒子的，因为它没有场位形，因此相应的\textit{Lagrangian}由式(\ref{nklll})确定。现在将\textit{Hamiltonian}算符分为三个部分
 \begin{equation}\hat{\mathcal H}=\hat{\mathcal E}^{}_k\qty(\hat{P}^{}_\mu=i\partial^{}_\mu)-m^2+\hat{\mathcal H}^{}_{\text{spin}},\quad\begin{cases}\text{动能}: \hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A)=\hat{\DD}^2=\qty(\hat{\vb{P}}^A-e\vb{A}^A)^2,&\\ \text{自旋耦合}:\hat{\mathcal H}^{}_{\text{spin}}=-\dfrac{ie}{2}\bm{\sigma}^{AB}\vb{F}^{}_{AB},\end{cases}\end{equation}
 其中$\vb{P}^A$是四维正则动量。这样对于恒定外场，我们将质量和自旋耦合都提出，得到热核
 $$K(s,x,y)=\exp(ism^2-is\hat{\mathcal H}^{}_{\text{spin}})\mel**{x}{\exp(-is\hat{\mathcal E}^{}_k\qty(\hat{\vb{P}}^A))}{y}.$$
@@ -14290,33 +14290,46 @@ $$\Lambda^{}_{EH}\qty(H=0)=\frac{eEm^2}{8\pi^2}\int_0^\infty \frac{\dd r}{r^2}\c
 注意根据定义(\ref{X3rg44})，$\Lambda^{}_{EH}$已经是修正部分，因此其最低近似是一级修正，使用复变积分的已知结果
 $$\int_0^\infty x\exp(ix-\epsilon x)\dd x=\frac{1}{(\epsilon-i)^2}=-1,\quad \epsilon\to 0,$$
 我们得到
-\begin{equation}\Lambda^{(1)}_{EH}\qty(H=0)=-\frac{1}{8\pi^2m^2}\int_0^\infty\dd r\frac{(eE)^4r}{45m^2}\exp(ir-r\epsilon)=\frac{(eE)^4}{360\pi^2m^4}.\end{equation}
+\begin{equation}\Lambda^{(1)}_{EH}\qty(H=0)=-\frac{1}{8\pi^2m^2}\int_0^\infty\dd r\frac{(eE)^4r}{45m^2}\exp(ir-r\epsilon)=\frac{(eE)^4}{360\pi^2m^4}.\label{Dd2r4f0}\end{equation}
 这称为\textbf{\textsl{Euler-Kockel}系数}，其物理含义在后面介绍。同时我们知道复变函数$\coth x$有复极点$x=i\pi n$，这是\textsl{Laurant}级数无法提取的，在极点附近，可以按照式(\ref{Msd-GFGT})展开为\textsl{MF}级数，在重整化后直接写出结果
 $$\coth x-\frac{1}{x}-\frac{x}{3}=-\frac{2x^3}{\pi^4}\sum_{v=1}^\infty\frac{1}{v^2\qty(v^2+x^2/\pi^2)}.$$
 做替换$x=eEs$，我们得到收敛积分，需要强调的是这是复函数
-$$\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6}\sum_{v=1}^\infty\bigintsss_0^\infty\frac{\dd s}{v^4}\frac{s\exp(ism^2-s\epsilon)}{1+(eEs/(v\pi))^2}.$$
+$$\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6}\sum_{v=1}^\infty\bigintsss_0^\infty\frac{\dd s}{v^2}\frac{s\exp(ism^2-s\epsilon)}{v^2+(eEs/\pi)^2}.$$
+同样的做替换$r=sm^2$和弱场近似$eE\ll m^2$，我们就得到其实部，因为沿实轴没有极点，是纯解析的
+\begin{equation}\Re\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6m^4}\sum_{v=1}^\infty\bigintsss_0^\infty\frac{\dd r}{v^4}r\exp(ir-r\epsilon)\qty[\sum_n(-1)^n\qty(\frac{eEr}{vm^2\pi})^{2n}].\end{equation}
+注意目前的近似阶数以$(eE)$为准，因此其修正阶数取决于$n$，比如一级修正考虑$\sum 1/v^4=1/90$取$n=0$得到
+$$\Re\Lambda^{(1)}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6m^4}\sum_{v=1}^\infty\frac{1}{v^4}\int_0^\infty r\exp(ir-r\epsilon)\dd r=\frac{(eE)^4}{360\pi^6m^4}=\Lambda^{(1)}_{EH}\qty(H=0).$$
+这样我们就回到\textsl{Laurant}级数结果。同时不难看到，该积分在对换$s\to -s$下不变，因此我们延拓至整个实数轴
+\begin{equation}\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{8\pi^6}\sum_{v=1}^\infty\bigintsss_\R\frac{\dd s}{v^4}\frac{s\exp(ism^2-s\epsilon)}{1+(eEs/(v\pi))^2}.\end{equation}
+用留数不难计算此积分，取上半圆围道，极点在$z=v\pi i/eE$，我们自然得到虚部
+\begin{equation}\Im\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^2}{8\pi^3}\sum_{v=1}^\infty\frac{1}{v^2}\exp(-\frac{v\pi m^2}{eE}).\end{equation}
+这称为\textbf{\textsl{Schwinger}系数}，是\textsl{EH}有效理论的一个重要物理特性。读者可以自行验证，对于标量\textsl{QED}其有效理论的一级修正是费米子的一半，$\Lambda^{(1)}_{EH}\qty(\varphi,H=0)=\Lambda^{}_{EH}\qty(H=0)/2$，这里就不再计算了。\\
+\\
+回到任意的恒定电磁场(\ref{X3rg44})，再次用\textsl{Laurant}级数打开$\cot$
+$$\cot(x)=\coth(ix)=\frac{1}{x}-\frac{x}{3}-\frac{x^3}{45}-\frac{2x^5}{945}+\cdots,$$
+于是$\coth(x)\cot(y)$的展开为
+$$\begin{aligned}\coth(x)\cot(y)&=\qty(\frac{1}{x}+\frac{x}{3}-\frac{x^3}{45}+\cdots)\qty(\frac{1}{y}-\frac{y}{3}-\frac{y^3}{45}+\cdots)\\&=\frac{1}{xy}-\frac{y}{3x}+\frac{x}{3y}-\frac{y^3}{45x}-\frac{x^3}{45y}-\frac{xy}{9}-\frac{xy^3-yx^3}{135}+\frac{x^3y^3}{45^2}+\cdots.\end{aligned}$$
+对于\textsl{EH}有效理论，变量为$x=eas$和$y=ebs$，并且$a$和$b$有约束，不妨暂时令约束为
+\begin{equation}x^2-y^2=p=(es)^2\qty(a^2-b^2),\quad xy=q=(es)^2(ab).\end{equation}
+对于纯电场，我们已知在重整化后$\Lambda^{}_{EH}$的一级修正$\sim E^4=a^4$，若我们推广到约束(\ref{Ccg757**DGH})，可以预见到这里应该有$\sim \qty(a^2-b^2)\sim p^2$。所以我们对上述展开近似到一阶的$p^2$项，对主要部分做重整化，并计算可能的额外项。前三项为不难得到为$1/q+p/3q$，后三项为
+$$-\frac{y^3}{45x}-\frac{x^3}{45y}-\frac{xy}{9}=-\frac{x^4+y^4+5(xy)^2}{45xy}=-\frac{p^2}{45q}-\frac{7q}{45},$$
+再后四项分别给出
+$$yx^3-xy^3=pq,\quad x^3y^3=q^3,\quad \frac{x^5}{y}-\frac{y^5}{x}\sim \frac{p^3}{q}.$$
+由于积分还有一个因子$1/s\sim\sqrt{p}$，因此主要部分只有$1/q+p/3q$，固有时重整化只需要减去这一部分，我们得到
+\begin{equation}\qty[\coth(x)\cot(y)]^{}_{FS}=\coth(x)\cot(y)-\frac{1}{p}-\frac{p}{3q}=-\frac{p^2}{45q}-\frac{7q}{45}+\frac{pq}{135}+\frac{q^3}{45^2}+\cdots.\end{equation}
+用$a$和$b$替换$p$和$q$后，式(\ref{X3rg44})的积分给出
+$$\Lambda^{}_{EH}=-\frac{e^4}{8\pi^2}\int_0^\infty \qty[\frac{s}{45}\qty(a^2-b^2)^2+\frac{7s}{45}(ab)^2+\frac{e^2s^3}{135}(ab)^2\qty(a^2-b^2)^2+\cdots]\exp(ism^2-s\epsilon)\dd s.$$
+对于弱场的一级修正，我们只取前两项，从而积分回到$\displaystyle\int_0^\infty x\exp(ix-\epsilon x)\dd x=-1$，回代电场和磁场得到
+\begin{equation}\Lambda^{(1)}_{EH}(\vb{E},\vb{H})=\frac{e^4}{360\pi^2m^4}\qty[\qty(E^2-H^2)^2+(\vb{E}\cdot\vb{H})^2].\end{equation}
+对于$H=0$的情况，我们回到\textsl{EK}系数(\ref{Dd2r4f0})，同时我们不加推导的给出虚部
+\begin{equation}\Im\Lambda^{}_{EH}\qty(\vb{E},\vb{H};\mathbb C)=-\frac{(ea)^4}{8\pi^6}\coth(\frac{\pi a}{b})\sum_{v=1}^\infty\frac{1}{v^2}\exp(-\frac{v\pi m^2}{ea}).\end{equation}
+注意到对于纯磁场$E=0$，我们有$a\to0$，这样虚部$\Im\Lambda^{}_{EH}\qty(E=0;\mathbb C)=0$，因此不难看到只有在电场主导下虚部非零，也就是$a>0$。\\
+\\
+现在我们考察上述结果的物理含义。先计算被减去的主要部分$1/q+p/3q$，我们得到积分
+$$\delta\Lambda^{}_{EH}\qty(\vb{E},\vb{H})=\frac{1}{8\pi^2}\int_0^\infty \dd s\qty(\frac{1}{s^3}+\frac{a^2-b^2}{3s})\exp(ism^2-s\epsilon).$$
 
 
 
-
-%同样的做替换$r=sm^2$和弱场近似$eE\ll m^2$，我们得到
-%$$\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6m^4}\sum_{v=1}^\infty\bigintsss_0^\infty\frac{\dd r}{v^4}r\exp(ir-r\epsilon)\qty[\sum_n(-1)^n\qty(\frac{eEr}{vm^2\pi})^{2n}].$$
-%注意目前的近似阶数以$(eE)$为准，因此其修正阶数取决于$n$，比如一级修正取$n=0$得到
-%\begin{equation}\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6m^4}\sum_{v=1}^\infty\frac{1}{v^4}\int_0^\infty r\exp(ir-r\epsilon)\dd r.\end{equation}
-
-
-
-
-
-
-
-
-%$$\bigintsss_0^\infty\dd s\frac{s\exp(ism^2-s\epsilon)}{1+(eEs/\pi)^2}=\frac{\pi i}{2eEm^2}\bigintsss_0^\infty\dd r\qty(\frac{1}{1+ieEr/(\pi m^2)}-\frac{1}{1-ieEr/(\pi m^2)})\exp(ir-r\epsilon).$$
-%弱场近似下，打开分数$\qty[1\pm ieEr/(\pi m^2)]^{-1}=1\mp ieEr/(\pi m^2)$，并使用复变积分的已知结果
-%\begin{equation}\int_0^\infty\exp(ix-\epsilon x)\dd x=\frac{1}{\epsilon-i}=i,\quad \epsilon\to 0,\end{equation}
-
-%我们直接得到实部和虚部
-%\begin{equation}\Re\Lambda^{(MF:1)}_{EH}\qty(H=0)=\frac{(eE)^4}{4\pi^6m^4}\end{equation}
 
 
 
@@ -16441,6 +16454,7 @@ $$\Lambda^{}_{EH}\qty(H=0;\mathbb C)=-\frac{(eE)^4}{4\pi^6}\sum_{v=1}^\infty\big
 %\subsubsection{基本粒子的标准模型}
 %\subsubsection{规范引力场}
 %\subsubsection{联络n-形式和高维场论}
+%\clearpage
 %\subsection{鬼场和BRST上同调}\label{QRTp56}
 %\subsubsection{规范场的动力学和规范冗余}
 %\subsubsection{规范固定的Faddeev-Popov鬼场}
