@@ -14272,11 +14272,11 @@ $$\mathcal H^{}_{\text{spin}}\qty[c^\mu]=-\dfrac{ie}{2}F^{}_{\mu\nu}c^\mu c^\nu,
 为了得到作用量，我们还需要一个动能项，对于玻色场$\psi$是$p^{}_\mu\dt{\psi}^\mu$，也就是前文中动能部分的坐标$\xi$。而对于\textsl{Grassmann}场，其动能项应当对应\textsl{Dirac}场动能$i\overline{\bm{\psi}}\slashed{\partial}\bm{\psi}$，其正则动量为
 $$\bm{\varpi}=\pdv{\Lambda}{\qty(\partial^{}_0\bm{\psi})}=i\overline{\bm{\psi}}\gamma^0=i\bm{\psi}^\dagger.$$
 对于目前的\textsl{Grassmann}场$c^\mu$，由于其不是四分量，因此对于转置共轭$\bm{\psi}^\dagger$，我们只需要协变分量$c^{}_\mu$即可。同样的，我们引入取值在区间$[0,s]$内的时间参数$u$，令其为场$\vb{c}$的固有时$c^\mu(u)$，从而自旋能量作为一个守恒量，由\textsl{HJ}方程可以得到作用量
-\begin{equation}S^{}_{\text{spin}}\qty[c^\mu(u)]=\int_0^s\dd u\qty(ic^{}_\mu\dt{c}^\mu)-s\mathcal H^{}_{\text{spin}}=i\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu).\end{equation}
+\begin{equation}S^{}_{\text{spin}}\qty[\vb{c}(u)]=\int_0^s\dd u\qty(ic^{}_\mu\dt{c}^\mu)-s\mathcal H^{}_{\text{spin}}=i\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu).\end{equation}
 于是，自旋部分$\exp(-is\hat{\mathcal H}^{}_{\text{spin}})$关于$\gamma$矩阵的迹可以写为对场$\vb{c}$的回路积分，请读者自行验证
-\begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=\bigointsss\D c^\mu(u)e^{iS^{}_{\text{spin}}\qty[c^\mu(u)]}=\bigointsss\D c^\mu(u)\exp[-\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu)].\end{equation}
+\begin{equation}\Tr\exp(-is\hat{\mathcal H}^{}_{\text{spin}})=\bigointsss\D \vb{c}(u)e^{iS^{}_{\text{spin}}\qty[\vb{c}(u)]}=\bigointsss\D c^\mu(u)\exp[-\int\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}c^\mu c^\nu)].\end{equation}
 注意这里的相位变为指数衰减，因为自旋作用量本身带有系数$i$，这是\textsl{Grassmann}场自身的反对易代数性质导致的。值得说明的是，上述结果成立的前提是恒定外场，即$F^{}_{\mu\nu}(u)=const$。若其非常数，则结果应当变为积分形式，我们不加证明的给出
-\begin{equation}\bigointsss\D c^\mu(u)\exp[-\int_0^s\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}(u)c^\mu c^\nu)]=\Tr\mathbb P\qty{\exp(-\frac{e}{2}\sigma^{\mu\nu}\int_0^s F^{}_{\mu\nu}(u)\dd u)}.\end{equation}
+\begin{equation}\bigointsss\D \vb{c}(u)\exp[-\int_0^s\dd u\qty(c^{}_\mu\dt{c}^\mu+\dfrac{e}{2}F^{}_{\mu\nu}(u)c^\mu c^\nu)]=\Tr\mathbb P\qty{\exp(-\frac{e}{2}\sigma^{\mu\nu}\int_0^s F^{}_{\mu\nu}(u)\dd u)}.\end{equation}
 其中$\mathbb P$就是第\ref{afGFMn,n,mn}节中引入的路径乘积，这是由于$F^{}_{\mu\nu}(u)$沿曲线$\gamma(u)$的非对易性，因此需要路径乘积控制展开顺序。关于这一点，请参考附录\ref{WgfbFGf}的\textsl{Wilson}环，这两者本质上是完全一样的。\\
 \\
 现在我们总结上面的结论，在恒定外场下，热核$K(s,x,x)$的迹可以用路径积分写为
@@ -14284,14 +14284,14 @@ $$\bm{\varpi}=\pdv{\Lambda}{\qty(\partial^{}_0\bm{\psi})}=i\overline{\bm{\psi}}\
 其结果由式(\ref{Vwrf3t--})确定，因此我们从式(\ref{XDfcertg00})得到耦合\textit{Lagrangian}为
 $$\Lambda^{}_{\textit{eff}}\qty(\vb{A}^A)=\Lambda^{}_f\qty(\vb{A}^A)+\frac{e^2ab}{8\pi^2}\int_0^\infty \frac{\dd s}{s}\coth(eas)\cot(ebs)\exp(ism^2).$$
 定义耦合项和自由项的差为\textbf{\textsl{Euler-Heisenberg} \textit{Lagrangian}}，为了让\textsl{FS}固有时法(\ref{xasFQR052vt})对算符有合理定义，需要对相位加上一个微虚的“编时项”$-i\epsilon$，写为
-\begin{equation}-i\ln(\hat{A})=\int_0^\infty \frac{\dd s}{s}\exp(-is(\hat{A}-i\epsilon))=\int_0^\infty \frac{\dd s}{s}\exp(-is\hat{A}-s\epsilon).\end{equation}
+\begin{equation}-i\ln(\hat{A})=\int_0^\infty \frac{\dd s}{s}\exp(-is\qty(\hat{A}-i\epsilon))=\int_0^\infty \frac{\dd s}{s}\exp(-is\hat{A}-s\epsilon).\end{equation}
 这给出一个微衰减项$\exp(-s\epsilon)$，虽然这不是传播子，但对于固有时$s$我们依旧需要满足因果律，于是根据上述得到
 \begin{equation}\Lambda^{}_{EH}\qty(\vb{A}^A)=\Lambda^{}_{\textit{eff}}-\Lambda^{}_f=\frac{e^2ab}{8\pi^2}\int_0^\infty \frac{\dd s}{s}\coth(eas)\cot(ebs)\exp(ism^2-s\epsilon),\label{X3rg44}\end{equation}
 其中$a$和$b$由式(\ref{Ccg757**DGH})确定，这里再次写出，并给出恒定电场的情形
 $$a^2-b^2=\vb{E}^2-\vb{H}^2,\quad ab=\vb{E}\cdot\vb{H}\,\xrightarrow{H=0}\,\begin{cases}a^2-b^2=\vb{E}^2&\\ab=0\end{cases}\implies\begin{cases}a=\abs{\vb{E}},&\\ b\to 0.\end{cases}$$
 因而此时，\textsl{EH} \textit{Lagrangian}为
 \begin{equation}\Lambda^{}_{EH}\qty(\vb{A}^A;\abs{\vb{H}}=0)=\lim_{b\to0}\Lambda^{}_{EH}=\frac{e\abs{\vb{E}}}{8\pi^2}\int_0^\infty \frac{\dd s}{s^2}\coth(e\abs{\vb{E}}s)\exp(ism^2-s\epsilon).\end{equation}
-由$\Lambda^{}_{EH}\qty(\vb{A}^A)$确定的电磁理论称为\textbf{\textsl{Euler-Heisenberg}有效理论}(\textsl{W.Heisenberg}，\textsl{H.H.Euler}，1936)，其中\textsl{H.H.Euler}是\textsl{Leonhard Euler}的直系后代。下面，我们来详细分析这一有效理论，不失一般性的下面记$\abs{\vb{E}}=E$，$\abs{\vb{H}}=H$。\\
+由$\Lambda^{}_{EH}\qty(\vb{A}^A)$确定的电磁理论就是\textsl{Euler-Heisenberg}有效理论，其中\textsl{H.H.Euler}是\textsl{Leonhard Euler}的直系后代。下面，我们来详细分析这一有效理论，不失一般性的下面记$\abs{\vb{E}}=E$，$\abs{\vb{H}}=H$。\\
 \\
 不妨从恒定电场出发，现在要计算的积分是
 \begin{equation}\Lambda^{}_{EH}\qty(H=0)=\frac{eE}{8\pi^2}\int_0^\infty \frac{\dd s}{s^2}\coth(eEs)\exp(ism^2-s\epsilon).\end{equation}
@@ -14385,6 +14385,7 @@ $$\mathcal H^{}_{EH}=-\int\Lambda^{(1)}_{EH}(\mathbb C)\dd\Omega=-\int\qty(\Re\L
 关于更多的细节和具体计算，请参考第\ref{..3G.4G=-0}节，这里就不再赘述了。还是需要强调，上述结论只针对恒定外场成立，且量子化只考虑低频光子$\omega\ll m$。若我们需要完整的有效电磁场理论，则应当严格计算热核(\ref{CVr0..983--})的解析解，一并放在第\ref{..3G.4G=-0}节中说明。
 
 \subsubsection{热平衡场中的耦合}\label{Cqwr3g}
+\noindent 前文中，我们介绍了零温场的耦合理论。
 
 
 
@@ -14605,7 +14606,7 @@ $$\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m}{
 \\
 我们进一步的考察双态。不妨将自由热态空间记为$\mathscr H(\beta)$，其中包含真空热态$\ket{0,\beta}\in\mathscr H(\beta)$，从而按双态的张量定义我们得到
 \begin{equation}\mathscr H(\beta)\cong\qty{\ket{m,\tilde{n}}}=\mathscr H\otimes \tilde{\mathscr H}.\label{Zxdg32df}\end{equation}
-若在形式上，将飘号看作两个子空间之间的映射
+在形式上，我们可以将飘号看作两个子空间之间的映射
 $$\widetilde{(\cdot)}\,:\mathscr H\to\tilde{\mathscr H},\quad \widetilde{\ket{n}}=\ket{\tilde{n}},$$
 则它诱导了$\mathscr H(\beta)$上的自同构
 \begin{equation}\widetilde{(\cdot)}\,:\mathscr H(\beta)\to\mathscr H(\beta),\quad \widetilde{\ket{m,\tilde{n}}}=\ket{\tilde{m},n}=\ket{n,\tilde{m}}\in\mathscr H(\beta).\end{equation}
@@ -14617,19 +14618,27 @@ $$\widetilde{(\cdot)}\,:\mathscr H\to\tilde{\mathscr H},\quad \widetilde{\ket{n}
 $$\mel**{0,\beta}{\hat{H}}{0,\beta}=\sum_nf^*_n(\beta)f^{}_n(\beta)E^{}_n=\sum_nf^*_n(\beta)f^{}_n(\beta)\tilde{E}^{}_n=\mel**{0,\beta}{\hat{\tilde{H}}}{0,\beta},$$
 从而两个能量相等
 \begin{equation}\tilde{E}^{}_n=E^{}_n\implies Z=\tilde{Z},\quad f^{}_n=\tilde{f}^{}_n\implies \widetilde{\ket{0,\beta}}=\ket{0,\beta}.\end{equation}
-也就是说热真空态在此变换下不变，这实际上是符合$\mathscr H(\beta)$的自同构的。类似的，飘号也可诱导了可观测算符间的映射，定义为
-\begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H)\to\hat{\mathcal O}\qty(\tilde{\mathscr H}),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\end{equation}
-再回到热态关系，考虑转置共轭$\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}$，取变换给出
+也就是说热真空态在此变换下不变，这实际上是符合$\mathscr H(\beta)$的自同构的。当然对于一般的态，系数的变换是值得细致讨论的，比如考察$\mathscr H$中的态$\ket{\psi}=a\ket{m}$，这里$\widetilde{(\cdot)}$有两种选择：
+$$\text{线性：}\mathcal L\ket{\psi}=a\ket{\tilde{m}}\in\tilde{\mathscr H}\implies \tilde{a}=a;\quad \text{反线性：}\mathcal A\ket{\psi}=a^*\ket{\tilde{m}}\in\tilde{\mathscr H}\implies \tilde{a}=a^*.$$
+反之$\tilde{\mathscr H}\to\mathscr H$亦然。由于\textit{Hamiltonian}的本征值是实数，因此对于热态$\ket{\phi}=ab\ket{m,\tilde{n}}\in\mathscr H(\beta)$我们有
+\begin{equation}\mathcal L\hat{H}\ket{\phi}=abm\ket{\tilde{m},n}=\hat{\tilde{H}}\mathcal L\ket{\phi},\quad \mathcal A\hat{H}\ket{\phi}=a^*b^*m\ket{\tilde{m},n}=\hat{\tilde{H}}\mathcal A\ket{\phi}.\end{equation}
+同时考虑到$\tilde{E}^{}_n=E^{}_n$，这就意味着在能量表象下，线性和反线性在代数上没有区别。但若我们考虑本征能级相位$a=\exp(i\varphi^{}_n)$，则对于热态$\ket{n,\tilde{n}}$线性变换给出
+$$\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\mathcal L\qty{\exp(i\varphi^{}_n)\ket{n}}=\exp(2i\varphi^{}_n)\ket{n,\tilde{n}},$$
+其相位加倍，但反线性变换给出
+$$\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\mathcal A\qty{\exp(i\varphi^{}_n)\ket{n}}=\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\qty{\exp(-i\varphi^{}_n)\ket{\tilde{n}}}=\ket{n,\tilde{n}}.$$
+可见在反线性下相位相消，因此一般而言，我们将飘号定义为一个反线性变换
+\begin{equation}\widetilde{(\cdot)}=\mathcal A:\mathscr H\to\tilde{\mathscr H},\quad \widetilde{a\ket{n}}=a^*\ket{\tilde{n}}.\label{Sswwe23rg88**}\end{equation}
+这样飘号空间$\tilde{\mathscr H}$就是$\mathscr H$的共轭，我们将会在二次量子化表述下，通过\textsl{Bogoliubov}变换从算符层面验证这一结论。\\
+\\
+类似的，飘号也可诱导了空间$\mathscr H$和空间$\tilde{\mathscr H}$上算符之间的映射，考虑到式(\ref{Sswwe23rg88**})给出的反线性变换约束，我们必然有
+\begin{equation}\widetilde{(\cdot)}\,:\text{End}(\mathscr H)\to\text{End}(\tilde{\mathscr H}),\quad \tilde{\hat{A}}=\hat{\tilde{A}}^\dagger.\end{equation}
+这是容易验证的，假设$\hat{A}$的本征态为$\ket{a}$，则反线性要求$a^*\to \hat{A}^\dagger$。一般对于非\textit{Hermitian}算符，我们暂时无法将其推广到热态空间中，但对于可观测算符，由于$\hat{\tilde{A}}^\dagger=\hat{\tilde{A}}$，其线性性使得我们可以简单的放到热态上，定义为
+\begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H(\beta))\to\hat{\mathcal O}\qty(\tilde{\mathscr H}(\beta)),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\end{equation}
+再回到热态关系(\ref{CVfwrgb})，考虑转置共轭$\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}$，取变换给出
 $$\widetilde{\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}}=\mel**{0,\beta}{\widetilde{\hat{A}^\dagger}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}.$$
 它们都作用在$\tilde{\mathscr H}$上，也就是说，我们得到它和转置共轭对易
 \begin{equation}\widetilde{\hat{A}^\dagger}=\hat{\tilde{A}}^\dagger\iff \comm{\widetilde{(\cdot)}}{(\cdot)^\dagger}=0.\end{equation}
-这样，对于任意双态和$\mathscr H$上的单个可观测量算符，飘号变换由上述所有条件完全确定，当然具体的依赖结构还需要具体系统给出。\\
-\\
-对于$\mathscr H$上的任意算符$\hat{A}:\mathscr H\to\mathscr H$，热态条件(\ref{CVfwrgb})自然不再成立，我们需要重新考察。仍然考虑作用到自由热真空，我们在左侧插入一组完备态得到
-$$\hat{A}\ket{0,\beta}=\sum_nf^{}_n\qty(\sum_m\dyad{m}{m})\hat{A}\ket{n}\otimes\ket{\tilde{n}}=\sum_{m,n}f^{}_n\mel**{m}{\hat{A}}{n}\ket{m,\tilde{n}}.$$
-
-
-
+这样，对于任意双态和$\mathscr H$上的单个可观测量算符，飘号变换由上述所有条件完全确定，当然具体的依赖结构还需要具体系统给出。类似的，我们可以对任意算符建立热态条件，
 
 
 
@@ -14641,11 +14650,9 @@ $$\hat{A}\ket{0,\beta}=\sum_nf^{}_n\qty(\sum_m\dyad{m}{m})\hat{A}\ket{n}\otimes\
 
 
 
-
 自由热态空间的算符$\hat{\mathcal O}\qty(\mathscr H(\beta))$开始，按照张量定义我们写出
 \begin{equation}\hat{\mathcal O}\qty(\mathscr H(\beta))=\hat{\mathcal O}(\mathscr H)\otimes\hat{\mathcal O}\qty(\tilde{\mathscr H}),\end{equation}
 其中的算符可以写为$\hat{A}\otimes\hat{\tilde{B}}$。对于乘积算符的变换，作为一个整体它应当满足单个可观测量算符的变换，
-
 
 
 
@@ -14842,7 +14849,7 @@ $$\overline{\bm{\psi}}^{}_L\hat{\mathscr P}^{}_R\gamma^\mu\hat{\DD}^{}_\mu\hat{\
 \begin{equation}\begin{aligned}\Lambda\qty(\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha)=&\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L]\hat{\slashed{\DD}}\qty[\exp(-i\alpha)\bm{\psi}^{}_L]+\qty[\exp(-i\alpha)\overline{\bm{\psi}}^{}_R]\hat{\slashed{\DD}}\qty[\exp(i\alpha)\bm{\psi}^{}_R]\\&-m\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L\exp(i\alpha)\bm{\psi}^{}_R+\exp(-i\alpha)\overline{\bm{\psi}}^{}_R\exp(i\alpha)\bm{\psi}^{}_L]\\=&\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R+\overline{\bm{\psi}}^{}_L\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_R\\&-m\qty[\exp(2i\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\exp(-2i\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L].\end{aligned}\end{equation}
 可以看到，对于函数$\alpha(x)$变换和$m\neq 0$的场，\textit{Lagrangian}并不是不变的，因此若想要得到\textbf{手征规范变换}，则需要零质量场$m=0$和整体规范$\alpha(x)=const$
 $$\Lambda\qty(\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha;m=0,\alpha=const)=\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R=\Lambda\qty(\overline{\bm{\psi}},\bm{\psi};m=0).$$
-该变换也有流密度，其体现在动量的$\slashed{\partial}\alpha$项中，引入单参族$\qty{\alpha(\lambda)}$并将偏导用变分$\delta\alpha$写出，按照一般的处理方法提取出全微分部分
+该变换也有流密度，其体现在动量的$\slashed{\partial}\alpha$项中。引入单参族$\qty{\alpha(\lambda)}$并将偏导用变分$\delta\alpha$写出，按照一般的处理方法提取出全微分部分
 $$\qty(\overline{\bm{\psi}}^{}_L\slashed{\partial}\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\slashed{\partial}\bm{\psi}^{}_R)\delta\alpha=\partial^{}_\mu\qty(\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R)\delta\alpha-\cdots,$$
 于是最小作用量原理给出
 $$0=\delta\Lambda=\partial^{}_\mu\qty(\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R)\delta\alpha.$$
@@ -14854,7 +14861,12 @@ $$\hat{\mathscr P}^{}_R\gamma^\mu\hat{\mathscr P}^{}_L-\hat{\mathscr P}^{}_L\gam
 \begin{equation}J^\mu_A=\overline{\bm{\psi}}\gamma^5\gamma^\mu\bm{\psi}.\end{equation}
 注意到其和电荷\textsl{Noether}流(\ref{WoIh6})相差一个$\gamma^5$，而可以证明这导致了$J^\mu_A$为轴矢量，比如可以参考\cite{L5}第十一章。并且由于$\slashed{\partial}\alpha$不涉及电磁场，因此流$J^\mu_A$一般并不和电磁场耦合，这是合理的，因为电磁场是矢量场，而\textit{Lagrangian}的标量性要求其不能和轴矢量耦合。\\
 \\
+而对于非零质量的\textsl{Dirac}场，我们可以计算其散度。还是从上文的变分出发，
+
+
 现在我们来计算相应的路径积分。
+
+
 
 
 \subsubsection{混合反常}
