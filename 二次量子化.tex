@@ -14832,7 +14832,7 @@ $$\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_L=\sum_n\frac{1}{n!}\qty(i\alpha\gamm
 对于$\hat{\mathscr P}^{}_R$没有$(-1)^n$，于是我们得到
 \begin{equation}\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_L=\exp(-i\alpha)\hat{\mathscr P}^{}_L,\quad\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_R=\exp(i\alpha)\hat{\mathscr P}^{}_R,\end{equation}
 也就是说手征投影是其本征算符，因此称为\textbf{手征变换}，并且本征值的相位对于两个手征是相反的。这样，我们得到双旋量$\bm{\psi}$在此作用下的变换
-\begin{equation}\bm{\psi}^{}_\alpha=\exp(i\alpha\gamma^5)\bm{\psi}=\exp(i\alpha\gamma^5)\qty(\hat{\mathscr P}^{}_L\bm{\psi}^{}_L+\hat{\mathscr P}^{}_R\bm{\psi}^{}_R)=\exp(-i\alpha)\bm{\psi}^{}_L+\exp(i\alpha)\bm{\psi}^{}_R.\end{equation}
+\begin{equation}\bm{\psi}^{}_\alpha=\exp(i\alpha\gamma^5)\bm{\psi}=\exp(i\alpha\gamma^5)\qty(\hat{\mathscr P}^{}_L\bm{\psi}^{}_L+\hat{\mathscr P}^{}_R\bm{\psi}^{}_R)=\exp(-i\alpha)\bm{\psi}^{}_L+\exp(i\alpha)\bm{\psi}^{}_R.\label{C23dfFT}\end{equation}
 如果我们用态矢量表示\textsl{Weyl}旋量$\bm{\psi}^{}_L=\ket{L}$和$\bm{\psi}^{}_R=\ket{R}$，则上式给出
 \begin{equation}\ket{L^{}_\alpha}=\exp(i\alpha\gamma^5)\ket{L}=\exp(-i\alpha)\ket{L},\quad \ket{R^{}_\alpha}=\exp(i\alpha\gamma^5)\ket{R}=\exp(i\alpha)\ket{R}.\end{equation}
 可见这两个\textsl{Weyl}旋量是手征变换的本征态，称为\textbf{手征态}，它和\textsl{Dirac}场的极化密切相关。对于共轭旋量，只需要注意到$\hat{\mathscr P}^{}_L$提取出$\overline{\bm{\psi}}^{}_R$，$\hat{\mathscr P}^{}_R$提取出$\overline{\bm{\psi}}^{}_L$并对指标做调整即可，这里就不写了。\\
@@ -14846,13 +14846,13 @@ $$\overline{\bm{\psi}}^{}_L\hat{\mathscr P}^{}_R\gamma^\mu\hat{\DD}^{}_\mu\hat{\
 其中用到了投影的正交性$\hat{\mathscr P}^{}_L\hat{\mathscr P}^{}_R=0$。类似的另一个动能的交叉手征项也归零，质量项则是相同的手征乘积归零$\overline{\bm{\psi}}^{}_L\hat{\mathscr P}^{}_R\hat{\mathscr P}^{}_L\bm{\psi}^{}_L=0$，再由式(\ref{Z2d2d5})消去投影算符得到
 \begin{equation}\Lambda\qty(\overline{\bm{\psi}}^{}_L,\bm{\psi}^{}_L,\overline{\bm{\psi}}^{}_R,\bm{\psi}^{}_R)=\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R-m\qty(\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L).\end{equation}
 现在对它取手征变换，假设$\alpha=\alpha(x)$是一个函数，我们展开
-\begin{equation}\begin{aligned}\Lambda\qty(\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha)=&\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L]\hat{\slashed{\DD}}\qty[\exp(-i\alpha)\bm{\psi}^{}_L]+\qty[\exp(-i\alpha)\overline{\bm{\psi}}^{}_R]\hat{\slashed{\DD}}\qty[\exp(i\alpha)\bm{\psi}^{}_R]\\&-m\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L\exp(i\alpha)\bm{\psi}^{}_R+\exp(-i\alpha)\overline{\bm{\psi}}^{}_R\exp(i\alpha)\bm{\psi}^{}_L]\\=&\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R+\overline{\bm{\psi}}^{}_L\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_R\\&-m\qty[\exp(2i\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\exp(-2i\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L].\end{aligned}\end{equation}
+\begin{equation}\begin{aligned}\Lambda\qty(\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha)=&\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L]\hat{\slashed{\DD}}\qty[\exp(-i\alpha)\bm{\psi}^{}_L]+\qty[\exp(-i\alpha)\overline{\bm{\psi}}^{}_R]\hat{\slashed{\DD}}\qty[\exp(i\alpha)\bm{\psi}^{}_R]\\&-m\qty[\exp(i\alpha)\overline{\bm{\psi}}^{}_L\exp(i\alpha)\bm{\psi}^{}_R+\exp(-i\alpha)\overline{\bm{\psi}}^{}_R\exp(-i\alpha)\bm{\psi}^{}_L]\\=&\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R+\overline{\bm{\psi}}^{}_L\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\qty(\slashed{\partial}\alpha)\bm{\psi}^{}_R\\&-m\qty[\exp(2i\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\exp(-2i\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L].\end{aligned}\end{equation}
 可以看到，对于函数$\alpha(x)$变换和$m\neq 0$的场，\textit{Lagrangian}并不是不变的，因此若想要得到\textbf{手征规范变换}，则需要零质量场$m=0$和整体规范$\alpha(x)=const$
 $$\Lambda\qty(\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha;m=0,\alpha=const)=\overline{\bm{\psi}}^{}_L\hat{\slashed{\DD}}\bm{\psi}^{}_L+\overline{\bm{\psi}}^{}_R\hat{\slashed{\DD}}\bm{\psi}^{}_R=\Lambda\qty(\overline{\bm{\psi}},\bm{\psi};m=0).$$
 该变换也有流密度，其体现在动量的$\slashed{\partial}\alpha$项中。引入单参族$\qty{\alpha(\lambda)}$并将偏导用变分$\delta\alpha$写出，按照一般的处理方法提取出全微分部分
 $$\qty(\overline{\bm{\psi}}^{}_L\slashed{\partial}\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\slashed{\partial}\bm{\psi}^{}_R)\delta\alpha=\partial^{}_\mu\qty(\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R)\delta\alpha-\cdots,$$
 于是最小作用量原理给出
-$$0=\delta\Lambda=\partial^{}_\mu\qty(\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R)\delta\alpha.$$
+\begin{equation}0=\delta\Lambda=\partial^{}_\mu\qty(\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R)\delta\alpha.\label{VBryrjR76II}\end{equation}
 这样我们就得到手征规范的\textsl{Noether}流
 \begin{equation}J^\mu_A=\overline{\bm{\psi}}^{}_L\gamma^\mu\bm{\psi}^{}_L-\overline{\bm{\psi}}^{}_R\gamma^\mu\bm{\psi}^{}_R=\overline{\bm{\psi}}\qty(\hat{\mathscr P}^{}_R\gamma^\mu\hat{\mathscr P}^{}_L-\hat{\mathscr P}^{}_L\gamma^\mu\hat{\mathscr P}^{}_R)\bm{\psi},\quad \partial^{}_\mu J^\mu_A=0,\end{equation}
 并考虑到
@@ -14861,10 +14861,25 @@ $$\hat{\mathscr P}^{}_R\gamma^\mu\hat{\mathscr P}^{}_L-\hat{\mathscr P}^{}_L\gam
 \begin{equation}J^\mu_A=\overline{\bm{\psi}}\gamma^5\gamma^\mu\bm{\psi}.\end{equation}
 注意到其和电荷\textsl{Noether}流(\ref{WoIh6})相差一个$\gamma^5$，而可以证明这导致了$J^\mu_A$为轴矢量，比如可以参考\cite{L5}第十一章。并且由于$\slashed{\partial}\alpha$不涉及电磁场，因此流$J^\mu_A$一般并不和电磁场耦合，这是合理的，因为电磁场是矢量场，而\textit{Lagrangian}的标量性要求其不能和轴矢量耦合。\\
 \\
-而对于非零质量的\textsl{Dirac}场，我们可以计算其散度。还是从上文的变分出发，
-
-
-现在我们来计算相应的路径积分。
+而对于非零质量的\textsl{Dirac}场，我们可以计算其散度。还是从上文的单参族$\qty{\alpha(\lambda)}$出发，现在我们需要指数的无穷小变化
+$$\exp(2i\delta\alpha)=1+2i\delta\alpha,$$
+因此质量项的无穷变换给出
+$$m\qty[\exp(2i\delta\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\exp(-2i\delta\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L]=m\qty[\qty(1+2i\delta\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\qty(1-2i\delta\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L].$$
+用投影算符(\ref{Z2d2d5})打开\textsl{Weyl}旋量，不难得到$\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R=\overline{\bm{\psi}}\bm{\psi}^{}_R$，另一个是$\overline{\bm{\psi}}\bm{\psi}^{}_L$，于是上式给出
+$$m\qty[\exp(2i\delta\alpha)\overline{\bm{\psi}}^{}_L\bm{\psi}^{}_R+\exp(-2i\delta\alpha)\overline{\bm{\psi}}^{}_R\bm{\psi}^{}_L]=m\overline{\bm{\psi}}\qty[\bm{\psi}^{}_L+\bm{\psi}^{}_R+2i\delta\alpha\qty(\bm{\psi}^{}_R-\bm{\psi}^{}_L)].$$
+再考虑到$\bm{\psi}^{}_L+\bm{\psi}^{}_R=\bm{\psi}$，以及$\gamma^5$的作用
+$$\bm{\psi}^{}_R-\bm{\psi}^{}_L=\gamma^5\bm{\psi}^{}_R+\gamma^5\bm{\psi}^{}_L=\gamma^5\bm{\psi},$$
+我们最终得到质量项的变分
+\begin{equation}m\delta\cdots=m\cdots-m\overline{\bm{\psi}}\bm{\psi}=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}\delta\alpha.\end{equation}
+带入式(\ref{VBryrjR76II})中，我们得到质量项对于守恒律的修正
+\begin{equation}\partial^{}_\mu J^\mu_A=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}.\end{equation}
+也就是说，非零质量会多出一个源$\overline{\bm{\psi}}\gamma^5\bm{\psi}$，这就是第\ref{VVNnvcgoP}节中，中微子和普通粒子的极化张量的区别的来源。\\
+\\
+上面介绍的是经典\textsl{Dirac}场的手征理论，现在我们来计算相应的路径积分量子化。对于一般的\textsl{Dirac}场，我们写出
+$$Z=\int \D\bm{\psi}\D\overline{\bm{\psi}}\exp(iS[\bm{\psi},\overline{\bm{\psi}}]).$$
+我们已经分析了作用量的手征变换，现在重点考察测度变换。不妨直接考察局部变换$\alpha(x)$，从式(\ref{C23dfFT})写出变换后的测度
+\begin{equation}\D\bm{\psi}^{}_\alpha\D\overline{\bm{\psi}}^{}_\alpha=\D\qty[\exp(i\alpha(x)\gamma^5)\bm{\psi}]\D[\overline{\bm{\psi}}\exp(-i\alpha(x)\gamma^5)]=\abs{\mathcal J}\D\bm{\psi}\D\overline{\bm{\psi}}.\end{equation}
+现在需要计算转换行列式$\abs{\mathcal J}$。需要强调的是，我们不能按照通常的多元方程组理论，将此行列式等价为\textsl{Jacobien}，因为$\alpha(x)$也是一个函数，它也需要微分但并不出现在最后的泛函积分中。于是，我们
 
 
 
@@ -16862,6 +16877,7 @@ $$I=\oint y^{}_i\dd x^i,$$
 \subsection{Kolmogrov-Zakharov波湍流}
 \subsection{湍流的重整化理论}
 \subsection{可压湍流的有效场}
+\subsection{宇宙学有效场论}
 \clearpage
 \section{拓扑量子场论引入}\label{Y6fghn.--,mh}
 \subsection{Chern-Simons理论}

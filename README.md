@@ -1,4 +1,4 @@
-# Second-Quantization
+OB# Second-Quantization
 
 ***All about the method of Second Quantization and its applications in fields.***
 
@@ -86,7 +86,7 @@ Chapters of the appendix stays the same, with slight changes into the main text,
 2. Algebraic topology basics and Feynman diagram analysis.
 3. Geometric structure of matrix perturbation theory.
 4. Non-equilibrum statistics.
-5. Brief introduction on stochastic differential geometry.
+5. Introduction on stochastic differential geometry.
 6. Dynamic phase transition.
 7. Supplementary on continuum mechanics.
 8. Effective field theory of turbulence.
@@ -97,16 +97,14 @@ Chapters of the appendix stays the same, with slight changes into the main text,
 
 ## Latest update
 
-Effective QED theory and Euler-Heisenberg effective photonic theory.
+Euler-Heisenberg effective theory in constant external electro-magnetic field, and associated low energtic photon theory.
 
-Arrangements of the renormalization group theory. 
-
-Introduction to Thermo Field Dynamics with application on fermionic systemes.
+Introduction to equilibrum thermo field dynamics in energy picture, with application on fermionic systemes under second quantization formalism.
 
 Appendix for time-dependent perturbation theory and adiabatic approximation, within the frame of parameter space-time fiber and horizontal lift. 
 
 
-Interacting thermal field dynamics and the linear response theory coming next.
+Non equilibrum thermal field dynamics and the external thermo field coupling coming next.
 
 
 
