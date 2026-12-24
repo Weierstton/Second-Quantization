@@ -8194,7 +8194,7 @@ $$\int\D\psi\D\psi^*\exp(iS)\qty{i\int\qty[\partial^{}_{\mu}\qty(j^{\mu}\alpha)-
 利用上面的思路，我们不难推广至任意的场上。规范(\ref{guiff65})展开到一阶给出$\tilde{\psi}=\psi+i\alpha\psi$，因此对于任意张量位形$\mathscr C=\qty{\bm{\psi}^w\in\TT^r_{\ s}(\M)}$，我们可以定义局部规范变换为
 \begin{equation}\tilde{\bm{\psi}}^w(x)=\bm{\psi}^w(x)+i\epsilon(x)\delta\bm{\psi}^w(x),\end{equation}
 这里假设对于位形空间中的任意位形，局部规范函数都是$\epsilon(x)$，这不影响规范结果。代入\textit{Lagrangian}后取变分，再通过式(\ref{nuoteliu})引入\textsl{Noether}流，做和开头中对称性一样的计算，我们最终会得到
-\begin{equation}i\partial^{}_{\mu}\mel**{0}{\T\qty{j^{\mu}(x)\hat{\bm{\psi}}^{w\dagger}_1\hat{\bm{\psi}}^{v}_2}}{0}=\mel**{0}{\T\qty{\delta^{}_{x2}\hat{\bm{\psi}}^{w\dagger}_1\delta\hat{\bm{\psi}}^{v}_2-\delta^{}_{x1}\delta\hat{\bm{\psi}}^{w\dagger}_1\hat{\bm{\psi}}^{v}_2 }}{0}.\label{uhyg5862}\end{equation}
+\begin{equation}i\partial^{}_{\mu}\mel**{0}{\T\qty{j^{\mu}(x)\hat{\bm{\psi}}^{w\dagger}_1\hat{\bm{\psi}}^{v}_2}}{0}=\mel**{0}{\T\qty{\delta^{}_{x2}\hat{\bm{\psi}}^{w\dagger}_1\delta\hat{\bm{\psi}}^{v}_2-\delta^{}_{x1}\delta\hat{\bm{\psi}}^{w\dagger}_1\hat{\bm{\psi}}^{v}_2}}{0}.\label{uhyg5862}\end{equation}
 同样的读者可以自行推导多点关联函数的形式，这里就不展开计算了，具体结果可以参考\cite{L3p} \S 9.6中的内容。值得一提的是，这里我们已经涉及到不同的张量位形，在湍流场中我们会看到速度关联函数是不同点处的速度作为位形。
 \subsubsection{光子的多点关联函数}\label{F34e/,--}
 \noindent 上文中所处理的，是内禀局部对称性，现在我们来谈论外部对称性，也就是场本身的规范对关联函数的影响。我们知道，场规范性研究的起源是电磁场，而一个不涉及任何相互作用的电磁场是光子场，因此我们不妨来计算光子的多点关联函数。\\
@@ -10895,10 +10895,10 @@ $$\int \DD(1,2,3,i)\CC^{-1}(i,n)\dd\Omega^{}_i-i\int\CC(i,1)\CC(j,2)\CC(k,3)\eva
 \begin{equation}\hat{\psi}^M_I(\tau,\vb{r})=\exp(\tau\hat{H}^{}_0)\hat{\psi}(\vb{r})\exp(-\tau\hat{H}^{}_0),\end{equation}
 其中$\hat{H}^{}_0$是自由的\textit{Hamiltonian}。这里我们从路径积分的角度考察，因为其不涉及任何算符的顺序问题，所以这是一个自然的选择。根据第\ref{ma*+7bav22d}节的理论，我们参照式(\ref{'dgh'[]''][L})写出热路径积分
 $$Z=\oint_{\mathcal C}\exp{-S^{}_E[\psi(\tau)]}\D\psi(\tau),\quad S^{}_E[\psi(\tau)]=\oint^{}_{S^1_\tau}\Lambda[\psi(\tau),\grad\psi]\dd\tau.$$
-方便起见这里只列出时间隐宗量，其中作用量的积分限已经用虚时圆$S^1_\tau$确定。对作用量应用式(\ref{dgU[[''hui/67})，我们得到
-$$S=S^{}_{KG}+\int^\beta_0\Lambda^{}_{\text{int}}[\psi(\tau)]\dd\tau,\quad \beta=P\qty(S^1_\tau),$$
+方便起见这里只列出时间隐宗量，其中作用量的积分限已经用虚时圆$S^1_\tau$确定。对作用量应用式(\ref{dgU[[''hui/67})，我们得到其\textsl{Euclidean}形式
+$$S^{}_E=S^E_{KG}+\int^\beta_0\Lambda^E_{\text{int}}[\psi(\tau)]\dd\tau,\quad \beta=P\qty(S^1_\tau),$$
 于是热路径积分写作
-\begin{equation}Z=\bigointsss_{\mathcal C}\exp(-S^E_{KG}-\int^\beta_0\Lambda^E_{\text{int}}[\psi(\tau)]\dd\tau)\D\psi(\tau)=\bigointsss_{\mathcal C}e^{-S^{}_{KG}}\exp(-\int^\beta_0\Lambda^E_{\text{int}}[\psi(\tau)]\dd\tau)\D\psi(\tau).\label{nFi+.+54]h}\end{equation}
+\begin{equation}Z=\bigointsss_{\mathcal C}\exp(-S^E_{KG}-\int^\beta_0\Lambda^E_{\text{int}}[\psi(\tau)]\dd\tau)\D\psi(\tau)=\bigointsss_{\mathcal C}e^{-S^{E}_{KG}}\exp(-\int^\beta_0\Lambda^E_{\text{int}}[\psi(\tau)]\dd\tau)\D\psi(\tau).\label{nFi+.+54]h}\end{equation}
 现在按照标准流程计算相互作用温度\textsl{Green}函数，按式(\ref{yf][]]=-=bUV})引入生成函数
 \begin{equation}Z(J;\beta)=\bigointsss_{\mathcal C}\D\psi(\tau)\exp(-S^{E}_{KG}-\int_0^\beta\dd\tau\qty{\Lambda^E_{\text{int}}[\psi(\tau)]-J(\tau)\psi(\tau)}),\label{YI[][/=-TJHUvf}\end{equation}
 于是温度\textsl{Green}函数为其关于外场在$J=0$附近的二阶导，按照式(\ref{XINBUG7})，我们写出路径积分形式
@@ -14303,6 +14303,8 @@ $$\Lambda^{}_{EH}\qty(H=0)=\frac{1}{8\pi^2}\int_0^\infty \dd s\qty(\frac{1}{s^3}
 $$\text{Principle}:\lim_{s\to0}\qty(\frac{1}{s^3}+\frac{(eE)^2}{3s})\exp(-s\epsilon)=\infty,\quad \text{Analytical}:\lim_{s\to\infty}\qty(\frac{(eE)^4s}{45}+\cdots)\exp(-s\epsilon)=0,$$
 因此必然需要对主要部分重整化。这里我们引入\textbf{\textsl{FS}固有时重整化}，它直接从双曲余切函数中减去主要部分，记为$\coth^{}_{FS}(x)$，这样我们就剩下指数收敛积分
 \begin{equation}\Lambda^{}_{EH}\qty(H=0)=\frac{eE}{8\pi^2}\int_0^\infty \frac{\dd s}{s^2}\qty[\coth(eEs)-\frac{1}{eEs}-\frac{eEs}{3}]\exp(ism^2)\exp(-s\epsilon).\end{equation}
+这相当于引入了一个\textit{Langrangian}抵消项
+\begin{equation}\delta\Lambda^{}_{EH}\qty(H=0)=\frac{eE}{8\pi^2}\int_0^\infty \frac{\dd s}{s^2}\qty[\frac{1}{eEs}+\frac{eEs}{3}]\exp(ism^2).\end{equation}
 为了能继续在$s=0$处展开，下面考察弱场近似$eE\ll m^2$，其量纲的正确性由式(\ref{XcYujg40})保证，做变量替换$r=sm^2$，我们得到积分
 $$\Lambda^{}_{EH}\qty(H=0)=\frac{eEm^2}{8\pi^2}\int_0^\infty \frac{\dd r}{r^2}\coth^{}_{FS}(eEr/m^2)\exp(ir-r\epsilon),$$
 注意根据定义(\ref{X3rg44})，$\Lambda^{}_{EH}$已经是修正部分，因此其最低近似是一级修正，使用复变积分的已知结果
@@ -14385,7 +14387,24 @@ $$\mathcal H^{}_{EH}=-\int\Lambda^{(1)}_{EH}(\mathbb C)\dd\Omega=-\int\qty(\Re\L
 关于更多的细节和具体计算，请参考第\ref{..3G.4G=-0}节，这里就不再赘述了。还是需要强调，上述结论只针对恒定外场成立，且量子化只考虑低频光子$\omega\ll m$。若我们需要完整的有效电磁场理论，则应当严格计算热核(\ref{CVr0..983--})的解析解，一并放在第\ref{..3G.4G=-0}节中说明。
 
 \subsubsection{热平衡场中的耦合}\label{Cqwr3g}
-\noindent 前文中，我们介绍了零温场的耦合理论。
+\noindent 前文中，我们介绍了零温场的耦合理论，并详细分析了\textsl{QED}理论。值得说明的是，零温场的相互作用只涉及若干粒子，它们都只是单独的场激发态，没有内部作用。现在我们来考察大量粒子下不同场之间的耦合，具体分析统计产生的额外效应。关于标量场的自耦合理论，可以参考第\ref{ty78/**/y99r}节，这里就不再重复了。\\
+\\
+先研究热平衡场，不失一般性的，我们从标量场之间的耦合开始。回到\textit{Lagrangian}(\ref{ewr6=''})，不妨仍令复场为目标场，实场为外场。此时它们可以看作两个系统，根据热力学第零定律，两个接触的平衡系统的温度相同，因此这和标量场的自耦合一样，在虚时下我们写出热\textsl{Euclidean}作用量
+\begin{equation}S\qty[\psi,\psi^*,\varphi]=S^E_{KG}\qty[\psi,\psi^*]+S^E_{KG}\qty[\varphi]+\lambda\int_0^\beta\varphi(\tau)\abs{\psi}^2(\tau)\dd\tau.\end{equation}
+注意相互作用不含导数，因此不变号，这样我们从式(\ref{nFi+.+54]h})得到热路径积分
+$$Z=\bigointsss_{\mathcal C}\exp(-S^E_{KG}\qty[\psi,\psi^*]-S^E_{KG}\qty[\varphi])\exp(-\lambda\int_0^\beta\varphi(\tau)\abs{\psi}^2(\tau)\dd\tau)\D\varphi(\tau).$$
+其中我们忽略了空间积分，只考虑了虚时圆。
+
+
+\begin{equation}\Lambda^{}_{2,1}\qty(\psi,\psi^*,\varphi)=\qty(\partial^{}_\mu\varphi)^2-m^2_\varphi\varphi^2+\abs{\partial^{}_\mu\psi}^2-m^2\abs{\psi}^2+\lambda\varphi\abs{\psi}^2,\label{ewr6=''}\end{equation}
+
+
+
+回到标量\textsl{QED}。回到\textit{Lagrangian}(\ref{Vwrg667})，依旧对$\vb{A}$积分得到耦合作用量，但此时由于热浴存在破坏了\textsl{Lorentz}对称性，因此
+
+
+
+
 
 
 
@@ -14780,6 +14799,7 @@ $$\mel**{0,\beta}{\hat{N}(\beta)}{0,\beta}=n(\beta)\cos^2\theta(\beta)+\qty(1-n(
 \subsubsection{分形和临界几何}
 \subsubsection{{Gau\ss}模型的重整化}
 \subsubsection{各向同性湍流的重整化}
+\subsubsection{Seeley-DeWitt正规化}
 \subsection{圈图修正与动量重整化}\label{0cbcx778dy550r8}
 \subsubsection{Schwinger-Feynman参数化的证明}\label{0cb66++-r8}
 \subsubsection{Casimir效应和正规化}\label{M+-+00.RG}
@@ -14813,7 +14833,7 @@ $$\mel**{0,\beta}{\hat{N}(\beta)}{0,\beta}=n(\beta)\cos^2\theta(\beta)+\qty(1-n(
 
 \subsubsection{量子相变和经典相变的普适对应}
 \subsection{量子反常初步}
-\subsubsection{反常的来源}
+\subsubsection{反常的定义}
 \subsubsection{手征变换和手征反常}\label{35fV][--}
 \noindent 前面我们分析了\textsl{Dirac}场的各种重整化模型，并得到了许多重要结论，但目前仍有一个方面我们从未真正的讨论过。在第\ref{VVNnvcgoP}节中，我们引入了矩阵$\gamma^5$以及算符$\dfrac{1}{2}\qty(\hat{\vb{I}}\pm\gamma^5)$，来提取一秩双旋量的上下四维旋量，以便于理解无质量的中微子动力学。但我们也指出，四维旋量可以重新扩充为一秩双旋量，从而将此理论应用到非零质量的\textsl{Dirac}场上，下面我们来讨论此扩充在多大程度上是合理的。\\
 \\
@@ -14833,7 +14853,7 @@ $$\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_L=\sum_n\frac{1}{n!}\qty(i\alpha\gamm
 \begin{equation}\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_L=\exp(-i\alpha)\hat{\mathscr P}^{}_L,\quad\exp(i\alpha\gamma^5)\hat{\mathscr P}^{}_R=\exp(i\alpha)\hat{\mathscr P}^{}_R,\end{equation}
 也就是说手征投影是其本征算符，因此称为\textbf{手征变换}，并且本征值的相位对于两个手征是相反的。这样，我们得到双旋量$\bm{\psi}$在此作用下的变换
 \begin{equation}\bm{\psi}^{}_\alpha=\exp(i\alpha\gamma^5)\bm{\psi}=\exp(i\alpha\gamma^5)\qty(\hat{\mathscr P}^{}_L\bm{\psi}^{}_L+\hat{\mathscr P}^{}_R\bm{\psi}^{}_R)=\exp(-i\alpha)\bm{\psi}^{}_L+\exp(i\alpha)\bm{\psi}^{}_R.\label{C23dfFT}\end{equation}
-如果我们用态矢量表示\textsl{Weyl}旋量$\bm{\psi}^{}_L=\ket{L}$和$\bm{\psi}^{}_R=\ket{R}$，则上式给出
+对于$\overline{\bm{\psi}}$也一样$\overline{\bm{\psi}}^{}_\alpha=\overline{\bm{\psi}}\exp(i\alpha\gamma^5)$。如果我们用态矢量表示\textsl{Weyl}旋量$\bm{\psi}^{}_L=\ket{L}$和$\bm{\psi}^{}_R=\ket{R}$，则上式给出
 \begin{equation}\ket{L^{}_\alpha}=\exp(i\alpha\gamma^5)\ket{L}=\exp(-i\alpha)\ket{L},\quad \ket{R^{}_\alpha}=\exp(i\alpha\gamma^5)\ket{R}=\exp(i\alpha)\ket{R}.\end{equation}
 可见这两个\textsl{Weyl}旋量是手征变换的本征态，称为\textbf{手征态}，它和\textsl{Dirac}场的极化密切相关。对于共轭旋量，只需要注意到$\hat{\mathscr P}^{}_L$提取出$\overline{\bm{\psi}}^{}_R$，$\hat{\mathscr P}^{}_R$提取出$\overline{\bm{\psi}}^{}_L$并对指标做调整即可，这里就不写了。\\
 \\
@@ -14872,15 +14892,52 @@ $$\bm{\psi}^{}_R-\bm{\psi}^{}_L=\gamma^5\bm{\psi}^{}_R+\gamma^5\bm{\psi}^{}_L=\g
 我们最终得到质量项的变分
 \begin{equation}m\delta\cdots=m\cdots-m\overline{\bm{\psi}}\bm{\psi}=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}\delta\alpha.\end{equation}
 带入式(\ref{VBryrjR76II})中，我们得到质量项对于守恒律的修正
-\begin{equation}\partial^{}_\mu J^\mu_A=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}.\end{equation}
+\begin{equation}\partial^{}_\mu J^\mu_A=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}.\label{WEDF77}\end{equation}
 也就是说，非零质量会多出一个源$\overline{\bm{\psi}}\gamma^5\bm{\psi}$，这就是第\ref{VVNnvcgoP}节中，中微子和普通粒子的极化张量的区别的来源。\\
 \\
 上面介绍的是经典\textsl{Dirac}场的手征理论，现在我们来计算相应的路径积分量子化。对于一般的\textsl{Dirac}场，我们写出
 $$Z=\int \D\bm{\psi}\D\overline{\bm{\psi}}\exp(iS[\bm{\psi},\overline{\bm{\psi}}]).$$
 我们已经分析了作用量的手征变换，现在重点考察测度变换。不妨直接考察局部变换$\alpha(x)$，从式(\ref{C23dfFT})写出变换后的测度
-\begin{equation}\D\bm{\psi}^{}_\alpha\D\overline{\bm{\psi}}^{}_\alpha=\D\qty[\exp(i\alpha(x)\gamma^5)\bm{\psi}]\D[\overline{\bm{\psi}}\exp(-i\alpha(x)\gamma^5)]=\abs{\mathcal J}\D\bm{\psi}\D\overline{\bm{\psi}}.\end{equation}
-现在需要计算转换行列式$\abs{\mathcal J}$。需要强调的是，我们不能按照通常的多元方程组理论，将此行列式等价为\textsl{Jacobien}，因为$\alpha(x)$也是一个函数，它也需要微分但并不出现在最后的泛函积分中。于是，我们
+\begin{equation}\D\overline{\bm{\psi}}^{}_\alpha\D\bm{\psi}^{}_\alpha=\D[\overline{\bm{\psi}}\exp(i\alpha(x)\gamma^5)]\D\qty[\exp(i\alpha(x)\gamma^5)\bm{\psi}]=\abs{\mathcal J}\D\overline{\bm{\psi}}\D\bm{\psi}.\end{equation}
+现在需要计算转换行列式$\abs{\mathcal J}$，这是泛函框架下的\textsl{Jacobi}矩阵，方便起见用普通导数写出
+$$\mathcal J\qty(\frac{\overline{\bm{\psi}}^{}_\alpha,\bm{\psi}^{}_\alpha}{\overline{\bm{\psi}},\bm{\psi}})=\mqty(\pdv*{\overline{\bm{\psi}}^{}_\alpha}{\overline{\bm{\psi}}}&\pdv*{\overline{\bm{\psi}}^{}_\alpha}{\bm{\psi}}\\ \pdv*{\bm{\psi}^{}_\alpha}{\overline{\bm{\psi}}}&\pdv*{\bm{\psi}^{}_\alpha}{\bm{\psi}})=\mqty(\exp(i\alpha(x)\gamma^5)&0\\0&\exp(i\alpha(x)\gamma^5)).$$
+在计算行列式的时候，由于矩阵元是算符，因此行列式应当同时顾及算符和矩阵，类似第\ref{XwefPOO}节中的算符行列式$\det(F^{}_{\mu\nu}\partial^{}_u-\eta^{}_{\mu\nu}\partial^2_u/4)$。这样我们就得到
+\begin{equation}\abs{\mathcal J}=\det(\exp(2i\alpha(x)\gamma^5))=\exp{\Tr\otimes\tr\qty(2i\alpha(x)\gamma^5)}.\end{equation}
+类似的对$\tr$插入完备态$\ket{x}$求和，得到
+$$\ln \abs{\mathcal J}=2i\int\alpha(x)\Tr\mel**{x}{\gamma^5}{x}\dd\Omega.$$
+虽然在双旋量表象下$\gamma^5$是一个矩阵，但在坐标表象下，这是一个无限维算符，因此$\mel**{x}{\gamma^5}{x}$是发散的。为此我们参考第\ref{..3G.4G=-0}节的理论，用\textsl{SdW}展开在极小固有时下得到热核
+\begin{equation}\Tr\mel**{x}{\gamma^5}{x}=\lim_{t\to0}\Tr[\gamma^5\exp(-t\hat{\slashed{D}}^2)]=\frac{1}{(4\pi t)^2}\sum_nt^n\Tr(\gamma^5a^{}_n).\end{equation}
+这样对于电磁场，我们得到\textsl{SdW}系数，精确到一阶
+$$\Tr(\gamma^5a^{}_0)=\Tr(\gamma^5)=0,\quad \Tr(\gamma^5a^{}_1)=\Tr(m^2\gamma^5+\frac{ie}{2}\sigma^{\mu\nu}F^{}_{\mu\nu}\gamma^5)=0,$$
+因此第一项非零的是二级修正，其中非零部分给出
+$$\Tr(\gamma^5a^{}_2)=\frac{1}{12}\Tr(\gamma^5a^{}_2)=\frac{1}{12}\Tr(\frac{e^2}{4}\gamma^5\sigma^{\mu\nu}\sigma^{\rho\delta}F^{}_{\mu\nu}F^{}_{\rho\delta}).$$
+最终，我们得到热核对$\gamma$矩阵的迹
+\begin{equation}\Tr\mel**{x}{\gamma^5}{x}=-\frac{ie^2}{8\pi^2}\vb{F}\cdot\qty(\star\vb{F}).\end{equation}
+这称为\textbf{藤川正规化}(藤川和男，铃木博，2004)，是手征反常计算的一个里程碑，类似的我们可以推广到任意维空间，这里就不介绍了。\\
+\\
+回到转换行列式$\abs{\mathcal J}$，我们代入藤川正规化得到
+\begin{equation}\abs{\mathcal J}=\frac{e^2}{4\pi^2}\int\alpha(x)\vb{F}\cdot\qty(\star\vb{F})\dd\Omega.\end{equation}
+特别的，若考虑全局规范$\alpha(x)=const$，则我们得到
+\begin{equation}\abs{\mathcal J}=\frac{\alpha e^2}{4\pi^2}\int\vb{F}\cdot\qty(\star\vb{F})\dd\Omega=\alpha e^2 c^{}_2(\vb{F}).\end{equation}
+其中$c^{}_2(\vb{F})$是电磁场的\textbf{第二陈数}，具体请参考附录\ref{Dfer/-*}，其密度称为\textbf{陈特征}。这是一个非常重要的结论，它指出手征变换在量子化下，由系统的拓扑决定，并且是全局性的改变。这样对于守恒律(\ref{WEDF77})，量子化修正为
+\begin{equation}\partial^{}_\mu J^\mu_A=2im\overline{\bm{\psi}}\gamma^5\bm{\psi}+\frac{e^2}{4\pi^2}\alpha(x)\vb{F}\cdot\qty(\star\vb{F}).\end{equation}
+也就是说，若考虑零质量费米场，其手征\textsl{Noether}流在量子化下有一个拓扑源$c^{}_2(\vb{F})$，它不再守恒。这就是\textbf{手征反常 \textit{Chiral Anomaly}}(\textsl{S.L.Adler}，\textsl{R.Jackiw}，\textsl{J.S.Bell}，1969)，它可以从\textsl{WT}恒等式(\ref{uhyg5862})得到。先写出相互作用\textsl{Dirac}场下的方程
+\begin{equation}i\partial^{}_{\mu}\mel**{\Omega}{\T\qty{J^{\mu}_5(x)\hat{\overline{\bm{\psi}}}^{}_1\hat{\bm{\psi}}^{}_2}}{\Omega}=\mel**{\Omega}{\T\qty{\delta^{}_{x2}\hat{\overline{\bm{\psi}}}^{}_1\delta\hat{\bm{\psi}}^{}_2-\delta^{}_{x1}\delta\hat{\overline{\bm{\psi}}}^{}_1\hat{\bm{\psi}}^{}_2}}{\Omega}.\end{equation}
+对于手征变换，我们写出变分
+$$\exp(i\alpha\gamma^5)\bm{\psi}=\bm{\psi}+i\alpha\gamma^5\bm{\psi}\implies\delta\hat{\bm{\psi}}=i\alpha\gamma^5\hat{\bm{\psi}},\quad \delta\hat{\overline{\bm{\psi}}}=i\alpha\hat{\overline{\bm{\psi}}}\gamma^5.$$
+于是，我们得到
+$$\partial^{}_{\mu}\mel**{\Omega}{\T\qty{J^{\mu}_5(x)\hat{\overline{\bm{\psi}}}^{}_1\hat{\bm{\psi}}^{}_2}}{\Omega}=\alpha\mel**{\Omega}{\T\qty{\delta^{}_{x2}\hat{\overline{\bm{\psi}}}^{}_1\gamma^5\hat{\bm{\psi}}^{}_2-\delta^{}_{x1}\hat{\overline{\bm{\psi}}}^{}_1\gamma^5\hat{\bm{\psi}}^{}_2}}{\Omega}.$$
+展开
 
+
+
+
+
+
+
+其起源来自中性$\pi$子的反常衰变计算，可以从全图计算得到，下面我们简单介绍一下。\\
+\\
+对于手征\textsl{Noether}流
 
 
 
@@ -16504,12 +16561,74 @@ $$\varPi^{}_3\qty(S^3)\cong\varPi^{}_3\qty(S^2)\cong\Z,$$
 
 
 
-
-
-
-
 \subsection{标架丛和主丛}\label{CadFHHG}
+\noindent 前面我们详细分析了覆叠空间这一拓扑结构，由于对底流形的满射性，使得我们可以详细的讨论涉及重叠的理论。但这仍然是离散情形，在物理上系统默认是连续的，因此我们需要一个连续理论。参考群的商作用下的纤维丛定义，我们下面考察连续群的作用。
 \subsubsection{流形上的标架丛}
+\noindent 先从一个简单的例子出发。假设一个$n$维光滑流形$\M$，对于其上每一点$p\in\M$，我们可以指定一组切基$\qty{\vb{e}^1_p,\vb{e}^2_p,\cdots,\vb{e}^n_p}$，它张成一个切空间$T^{}_p(\M)$。当然切空间的基有很多选择，我们将所有可能的基和点的偶对的集合记为
+\begin{equation}\mathscr{FM}=\qty{\qty(p,\qty{\vb{e}^1_p,\vb{e}^2_p,\cdots,\vb{e}^n_p})\vert p\in\M}.\end{equation}
+称这样的一个偶对为$\M$上的一个\textbf{标架 \textit{Frame}}，可以看到，同一个点$p$对应$\mathscr{FM}$中的若干标架，不妨引入一个连续映射
+\begin{equation}\pi:\mathscr{FM}\to\M,\quad \pi(a)=p,\quad \forall a=\qty(p,\qty{\vb{e}^1_p,\vb{e}^2_p,\cdots,\vb{e}^n_p})\in\mathscr{FM}.\end{equation}
+这样我们就得到一个覆叠空间，其纤维是
+\begin{equation}F(p)=\pi^{-1}(p)=\qty{\qty(p,\qty{\vb{e}^1_p,\vb{e}^2_p,\cdots,\vb{e}^n_p})},\end{equation}
+构成的四元组
+\begin{equation}\mathscr{FM}=(\mathscr{FM},\M,\pi,F)\end{equation}
+称为光滑流形$\M$的\textbf{标架丛 \textit{Frame Bundle}}，用映射写为
+\begin{equation}F\hookrightarrow \mathscr{FM}\xrightarrow{\pi}\M.\end{equation}
+类似的称$\mathscr{FM}$为全空间，$\M$为底流形，$\pi$为\textbf{丛映射}。下面我们具体讨论其性质。\\
+\\
+首先应当注意到，每个基矢都是一组$n$元数组，因此一组切基$\qty{\vb{e}^1_p,\vb{e}^2_p,\cdots,\vb{e}^n_p}$的自由度是$n^2$。切勿将其和切空间$T^{}_p(\M)$等价，一个切空间中可以定义无数组切基，它们之间的变换由群$GL(n,\R)$确定，也就是
+$$\qty(p,\qty{\vb{e}^1_{1,p},\vb{e}^2_{1,p},\cdots,\vb{e}^n_{1,p}})=\qty(p,\qty{g\,\vb{e}^1_{2,p},g\,\vb{e}^2_{2,p},\cdots,g\,\vb{e}^n_{2,p}}),\quad \forall g\in GL(n,\R).$$
+在矩阵表示下就是$\vb{e}^i_{1,p}=g^i_j\,\vb{e}^j_{2,p}$，$\forall g^i_j\in GL(n,\R)$。对于一组固定的基，可以通过$GL(n,\R)$得到所有的基，因此可以说纤维同构于此线性群
+\begin{equation}F(p)\cong GL(n,\R).\end{equation}
+当然和覆叠空间一样，此同构需要额外的限制，比如自由作用性(\ref{ADVNw539})，同时需要在纤维上选定一个单位元，也就是一组固定基。进一步的从商空间的角度，我们定义标架的等价关系为，在同一切空间中的两个标架等价
+\begin{equation}\forall a,b\in \mathscr{FM},\quad a\sim b\iff a,b\in T^{}_p(\M)\iff a=gb,\quad g\in GL(n,\R).\end{equation}
+则它们构成一个等价类$\expval{a\in\mathscr{FM}}$，且该等价类可以用群$GL(n,\R)$唯一表示，因此标架丛可以用群的商作用定义为
+\begin{equation}GL(n,\R)\hookrightarrow \mathscr{FM}\xrightarrow{\pi}\M=\mathscr{FM}/GL(n,\R).\end{equation}
+这样，我们就得到了一个纤维丛，由于群$GL(n,\R)$是连续群，因此在形式上，这是一个连续的覆叠空间。\\
+\\
+其次来讨论其拓扑性质，完全可以参照第\ref{twtg40][]}节的表述。根据覆叠空间，取$\forall p\in\M$的一个邻域$U\in\mathscr N(p)$，它必然满足局部平凡性
+\begin{equation}\pi^{-1}(U)\cong U\times F(p)\cong U\times GL(n,\R).\end{equation}
+这是容易验证的，取$U$上所有可能的标架，其中任意一点$q\in U$的标架集合构成纤维$F(q)=F(p)$，因此得到
+$$\qty{\qty(q,\qty{\vb{e}^1_q,\vb{e}^2_q,\cdots,\vb{e}^n_q})\middle\vert \forall q\in U}=U\times F(p).$$
+作为一个乘积空间，其上赋有乘积拓扑。同时取一组局部系$\qty(x^i)$，则得到自然基$\qty{\partial^{}_i(U)}$，一个任意的标架$\vb{e}^i_U=\vb{e}^i(U)$关于自然基可以写作
+\begin{equation}\vb{e}^i_U=R^{ij}\partial^{}_j(U),\quad R^{ij}_U\in\R.\end{equation}
+根据定义$R^{ij}\in GL(n,\R)$，因此我们得到
+\begin{equation}U\times F(p)=\qty{\qty(U,\qty{\vb{e}^1_U,\vb{e}^2_U,\cdots,\vb{e}^n_U})\middle\vert\vb{e}^{}_U=\vb{R}^{}_U\partial^{}_i(U),\quad \vb{R}^{}_U\in GL(n,\R)}.\end{equation}
+容易看到$U\times F(p)\cong U\times GL(n,\R)$，因为两个空间是完全相等的。现在取$\M$上一个图册$\qty{\qty(U^{}_\alpha,\varphi^{}_\alpha)}$，它在标架丛上诱导了图册
+\begin{equation}\qty{\qty(\pi^{-1}\qty(U^{}_\alpha),T^{}_\alpha)},\quad T^{}_\alpha:\pi^{-1}\qty(U^{}_\alpha)\to\varphi^{}_\alpha\qty(U^{}_\alpha)\times GL(n,\R),\label{Vvef35678}\end{equation}
+定义映射$T^{}_\alpha$的局部坐标系为
+\begin{equation}T^{}_\alpha\qty[\pi^{-1}\qty(U^{}_\alpha)]=\qty{\qty(\qty(x^i_\alpha),\vb{R}^{}_\alpha)}.\end{equation}
+按照式$\vb{e}^{}_U=\vb{R}\partial^{}_i(U)$计算基矢，在此坐标系下其和矩阵$\vb{R}$一一对应，因此映射$T^{}_\alpha$可逆
+$$T^{-1}_\alpha(p,\vb{R})=\qty{\qty(R^{1i}_\alpha\partial^{}_{i,p},R^{2i}_\alpha\partial^{}_{i,p},\cdots,R^{ni}_\alpha\partial^{}_{i,p})}.$$
+在开集层面，由于$GL(n)$本身就是开集，因此$T^{}_\alpha$是连续映射。反之考虑$T^{-1}_\alpha$，上述基矢的集合只局部的定义在$\mathscr{FM}$的开集上，因此它也连续。所以映射$T^{}_\alpha$是一个同胚映射，和流形的局部同胚映射在概念上是相同的，局部平凡性得证。\\
+\\
+由局部平凡性，我们可以证明$\mathscr{FM}$是一个拓扑流形。从参数角度，群$GL(n,\R)\cong \R^{n^2}$，因此我么们必然有
+\begin{equation}U\times GL(n,\R)\cong R^{n(n+1)}.\end{equation}
+考虑标架丛中两个不同的点$a^{}_1\neq a^{}_2\in\mathscr{FM}$，
+\begin{itemize}\item 若$\pi\qty(a^{}_1)\neq\pi\qty(a^{}_2)\in\M$，则利用$\M$的$T^{}_2$以及$\pi$的连续性，我们就得到$\mathscr{FM}$的$T^{}_2$性。\item 若$\pi\qty(a^{}_1)=\pi\qty(a^{}_2)=p$，则根据局部平凡性，它们同属于一个乘积空间$U\times F(p)$，其乘积拓扑的$T^{}_2$性保证$\mathscr{FM}$也是$T^{}_2$的。\end{itemize}
+同时我们知道$\M$是$C^{}_2$的，再考虑到$C^{}_2$的乘积性，自然就得到$\mathscr{FM}$的$C^{}_2$性。因此广义的来讲，\textbf{$\mathscr{FM}$是一个$n+n^2$维的拓扑流形}。\\
+\\
+上述只考察了作为点集的拓扑，由于$\M$是光滑的，我们也必须要考虑标架丛的光滑性。按式(\ref{Vvef35678})引入$\mathscr{FM}$的图册，简记$\pi^{-1}\qty(U^{}_\alpha)=\bar{U}^{}_\alpha$，取两个相交的邻域记为
+$$\bar{U}^{}_\alpha\cap\bar{U}^{}_\beta=\bar{U}^{}_{\alpha\beta}.$$
+在局部平凡化下，我们计算转移函数$\psi^{}_\alpha\circ\psi^{-1}_\beta$，
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 \subsubsection{Lie群回顾}\label{CfvFH22G}
 \subsubsection{内禀对称性的主丛}
 \subsubsection{截面和规范变换}
@@ -16786,7 +16905,7 @@ $$\TT\text{Sp}\qty(\vb{A}(t),\V(t))=\bigcup_{\lambda(t)\in\text{Sp}(t)}\V^{}_{\l
 为此我们需要转换视角，从更底层的角度建立理论。取一个光滑流形$\M$，含时演化要求时间也作为变量，因此我们考虑乘积空间
 \begin{equation}\bar{\M}=\R\times \M=\qty{(t,x)\vert t\in\R,x\in\M}.\end{equation}
 这也是一个光滑流形，记它的切丛为$\TT\bar{\M}$，相应的联络为$\bm{\omega}$。对于演化，最简单的就是考察$\bar{\M}$上的一条曲线$\gamma(l)\subset\bar{\M}$，记其切向量为$\gamma'=\vb{T}$，注意$l$是曲线参数。于是根据第\ref{Wd2fpo}节中的协变导数公式，我们写出截面$\vb{u}:\gamma\to \TT\bar{\M}$关于$\vb{T}$的协变导数
-\begin{equation}\grad^{}_{\vb{T}}\vb{u}(l)=\eval{\dv{\vb{u}}{l}}_{\gamma}+\rho(\bm{\omega}(\vb{T}))\vb{u}(l),\quad \rho:\mathfrak{g}\to GL(n).\end{equation}
+\begin{equation}\grad^{}_{\vb{T}}\vb{u}(l)=\eval{\dv{\vb{u}}{l}}_{\gamma}+\rho(\bm{\omega}(\vb{T}))\vb{u}(l),\quad \rho:\mathfrak{g}\to GL(n,\R).\end{equation}
 现在令$l=t$，则联络的表示矩阵和时间有关，记为$\vb{G}(t)=\rho(\bm{\omega}(\vb{T}))$。同时展开$\dv*{l}=\dv*{t}$，并令$\vb{u}$在\emph{切丛上平移}，则我们得到
 \begin{equation}\pdv{\vb{u}}{t}+\dt{x}\cdot\pdv{\vb{u}}{x}+\vb{G}(t)\vb{u}(t)=0.\label{hanbsoq1}\end{equation}
 假设$\pdv*{\vb{u}}{x}=\vb{0}$，也就是只看时间变化，则我们就得到含时系统的演化方程。进一步的，我们要求截面满足归一化$\abs{\vb{u}(t)}^2=1$，并暂时令$\vb{G}$不含时，则$\vb{u}$可以精确到一个相位

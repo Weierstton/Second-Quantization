@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.9.1)  19 DEC 2026 17:12
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2025.9.1)  24 DEC 2026 18:37
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1917,7 +1917,11 @@ File: UTF8.chr 2021/10/16 4.8.5
 )
 Package translations Info: No language package found. I am going to use `englis
 h' as default language. on input line 8.
- (./二次量子化.aux)
+ (./二次量子化.aux
+
+LaTeX Warning: Label `ewr6=''' multiply defined.
+
+)
 \openout1 = `二次量子化.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 8.
@@ -1937,8 +1941,7 @@ LaTeX Font Info:    ... okay on input line 8.
 LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 8.
 LaTeX Font Info:    Trying to load font information for T2A+cmr on input line 8
 .
-
-(d:/Program Files (x86)/texlive/2025/texmf-dist/tex/latex/cyrillic/t2acmr.fd
+ (d:/Program Files (x86)/texlive/2025/texmf-dist/tex/latex/cyrillic/t2acmr.fd
 File: t2acmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 )
 LaTeX Font Info:    ... okay on input line 8.
@@ -2011,7 +2014,6 @@ LaTeX Font Info:    ... okay on input line 8.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 8.
 LaTeX Font Info:    ... okay on input line 8.
 Package hyperref Info: Link coloring OFF on input line 8.
-
 (./二次量子化.out) (./二次量子化.out)
 \@outlinefile=\write4
 \openout4 = `二次量子化.out'.
@@ -18206,54 +18208,59 @@ Underfull \hbox (badness 10000) in paragraph at lines 14293--14297
 
 
 [709]
-Underfull \hbox (badness 10000) in paragraph at lines 14323--14327
+Underfull \hbox (badness 10000) in paragraph at lines 14325--14329
 
  []
 
 
 
 [710]
-Underfull \hbox (badness 10000) in paragraph at lines 14343--14347
+Underfull \hbox (badness 10000) in paragraph at lines 14345--14349
 
  []
 
 
 
 [711]
-Underfull \hbox (badness 10000) in paragraph at lines 14367--14371
+Underfull \hbox (badness 10000) in paragraph at lines 14369--14373
 
  []
 
 
 
 [712]
-Underfull \hbox (badness 10000) in paragraph at lines 14382--14386
+Underfull \hbox (badness 10000) in paragraph at lines 14384--14388
 
  []
 
 
 
 [713]
+Underfull \hbox (badness 10000) in paragraph at lines 14390--14393
+
+ []
+
+
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
 [714]
-Underfull \hbox (badness 10000) in paragraph at lines 14427--14431
+
+[715]
+Underfull \hbox (badness 10000) in paragraph at lines 14446--14450
 
  []
 
 
-
-[715]
-Underfull \hbox (badness 10000) in paragraph at lines 14443--14447
+Underfull \hbox (badness 10000) in paragraph at lines 14462--14466
 
  []
 
 
 
 [716]
-Overfull \hbox (1.1308pt too wide) in paragraph at lines 14463--14465
+Overfull \hbox (1.1308pt too wide) in paragraph at lines 14482--14484
 \C70/rm/m/n/10/6c � \C70/rm/m/n/10/61 ^^O$\OML/cmm/m/it/10 B[]$\C70/rm/m/n/10/6
 6 /$\OML/cmm/m/it/10 B$\C70/rm/m/n/10/76 � \C70/rm/m/n/10/7e � \C70/rm/m/n/10/5
 1 x \C70/rm/m/n/10/91 �|\C70/rm/m/n/10/ff ^^L| \C70/rm/m/n/10/8f � \C70/rm/m/n/
@@ -18268,38 +18275,40 @@ m/n/10/57 :$[]$\C70/rm/m/n/10/5b � \C70/rm/m/n/10/4e I \C70/rm/m/n/10/76 � \C70
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14465--14471
+Underfull \hbox (badness 10000) in paragraph at lines 14484--14490
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14465--14471
+Underfull \hbox (badness 10000) in paragraph at lines 14484--14490
 
  []
 
 
 
 [717]
-Underfull \hbox (badness 10000) in paragraph at lines 14486--14489
+
+[718]
+Underfull \hbox (badness 10000) in paragraph at lines 14505--14508
 
  []
 
 
 
-[718
+[719
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14508--14512
+Underfull \hbox (badness 10000) in paragraph at lines 14527--14531
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14518--14522
+Underfull \hbox (badness 10000) in paragraph at lines 14537--14541
 
  []
 
 
-Overfull \hbox (3.9203pt too wide) in paragraph at lines 14529--14530
+Overfull \hbox (3.9203pt too wide) in paragraph at lines 14548--14549
 \C70/rm/m/n/10/75 1 \C70/rm/m/n/10/4e �\T1/lmr/m/sl/10 (-20) Green \C70/rm/m/n/
 10/51 � \C70/rm/m/n/10/65 p \C70/rm/m/n/10/89 � \C70/rm/m/n/10/66 / \C70/rm/m/n
 /10/4e � \C70/rm/m/n/10/53 w \C70/rm/m/n/10/79 � \C70/rm/m/n/10/76 � \C70/rm/m/
@@ -18316,46 +18325,46 @@ rm/m/n/10/53 � \C70/rm/m/n/10/63 b|\C70/rm/m/n/10/ff ^^L| $\OML/cmm/m/it/10 ^^R
 
 
 
-[719]
-Underfull \hbox (badness 10000) in paragraph at lines 14552--14555
-
- []
-
-
-
 [720]
-Underfull \hbox (badness 10000) in paragraph at lines 14564--14568
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 14578--14582
+Underfull \hbox (badness 10000) in paragraph at lines 14571--14574
 
  []
 
 
 
 [721]
-Underfull \hbox (badness 10000) in paragraph at lines 14602--14608
+Underfull \hbox (badness 10000) in paragraph at lines 14583--14587
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14602--14608
+Underfull \hbox (badness 10000) in paragraph at lines 14597--14601
 
  []
 
 
 
 [722]
-Underfull \hbox (badness 10000) in paragraph at lines 14630--14634
+Underfull \hbox (badness 10000) in paragraph at lines 14621--14627
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14621--14627
 
  []
 
 
 
 [723]
-Overfull \hbox (6.36874pt too wide) in paragraph at lines 14645--14646
+Underfull \hbox (badness 10000) in paragraph at lines 14649--14653
+
+ []
+
+
+
+[724]
+Overfull \hbox (6.36874pt too wide) in paragraph at lines 14664--14665
 \C70/rm/m/n/10/56 � \C70/rm/m/n/10/6b d \C70/rm/m/n/10/5b � \C70/rm/m/n/10/4f \
  \C70/rm/m/n/10/4e : ^^@ * \C70/rm/m/n/10/65 t \C70/rm/m/n/10/4f S|\C70/rm/m/n/
 10/ff ^^L| \C70/rm/m/n/10/4e ^^M ^^@ \C70/rm/m/n/10/5b � \C70/rm/m/n/10/7b & \C
@@ -18372,128 +18381,128 @@ rm/m/n/10/ff ^^L|
 
 
 
-[724]
-Underfull \hbox (badness 10000) in paragraph at lines 14671--14674
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 14688--14692
-
- []
-
-
-
 [725]
-Underfull \hbox (badness 10000) in paragraph at lines 14712--14716
+Underfull \hbox (badness 10000) in paragraph at lines 14690--14693
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14707--14711
 
  []
 
 
 
 [726]
-\matrixtoks=\toks55
-
-
-LaTeX Warning: Reference `Cfertg4g5' on page 727 undefined on input line 14735.
-
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 14738--14742
+Underfull \hbox (badness 10000) in paragraph at lines 14731--14735
 
  []
 
 
 
 [727]
-Underfull \hbox (badness 10000) in paragraph at lines 14764--14768
+\matrixtoks=\toks55
+
+
+LaTeX Warning: Reference `Cfertg4g5' on page 728 undefined on input line 14754.
+
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14757--14761
 
  []
 
 
 
 [728]
+Underfull \hbox (badness 10000) in paragraph at lines 14783--14787
+
+ []
+
+
 
 [729]
 
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14787.
-
+[730]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\psi' on input line 14787.
+(hyperref)                removing `math shift' on input line 14807.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 14787.
+(hyperref)                removing `\psi' on input line 14807.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14787.
+(hyperref)                removing `superscript' on input line 14807.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14788.
+(hyperref)                removing `math shift' on input line 14807.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\psi' on input line 14788.
+(hyperref)                removing `math shift' on input line 14808.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `superscript' on input line 14788.
+(hyperref)                removing `\psi' on input line 14808.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14788.
-
-
-
-[730
-
-]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14809.
+(hyperref)                removing `superscript' on input line 14808.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\sigma' on input line 14809.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 14809.
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 14818--14821
-
- []
+(hyperref)                removing `math shift' on input line 14808.
 
 
 
 [731
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14837--14841
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 14829.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 14829.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 14829.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14838--14841
 
  []
 
 
 
-[732]
-Underfull \hbox (badness 10000) in paragraph at lines 14861--14865
+[732
 
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 14875--14879
+]
+Underfull \hbox (badness 10000) in paragraph at lines 14857--14861
 
  []
 
 
 
 [733]
-Overfull \hbox (4.34964pt too wide) in paragraph at lines 14879--14881
+Underfull \hbox (badness 10000) in paragraph at lines 14881--14885
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 14895--14899
+
+ []
+
+
+
+[734]
+Overfull \hbox (4.34964pt too wide) in paragraph at lines 14899--14901
 \C70/rm/m/n/10/62 ^^Q \C70/rm/m/n/10/4e � \C70/rm/m/n/10/5d � \C70/rm/m/n/10/7e
  � \C70/rm/m/n/10/52 ^^F \C70/rm/m/n/10/67 � \C70/rm/m/n/10/4e � \C70/rm/m/n/10
 /4f \ \C70/rm/m/n/10/75 ( \C70/rm/m/n/10/91 � \C70/rm/m/n/10/76 � \C70/rm/m/n/1
@@ -18509,17 +18518,34 @@ C70/rm/m/n/10/4e ^^M \C70/rm/m/n/10/59 � \C70/rm/m/n/10/76 � \C70/rm/m/n/10/63
  []
 
 
+Underfull \hbox (badness 10000) in paragraph at lines 14915--14919
 
-[734]
+ []
 
-[735
+
+
+[735]
+Underfull \hbox (badness 10000) in paragraph at lines 14938--14941
+
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+[736]
+
+[737]
+
+[738
 
 ]
 
-[736
+[739
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14941--14942
+Underfull \hbox (badness 10000) in paragraph at lines 14998--14999
 
  []
 
@@ -18530,11 +18556,11 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.14943 ...��复推导，需要注意。\clearpage
+l.15000 ...��复推导，需要注意。\clearpage
                                                    [1
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14948--14951
+Underfull \hbox (badness 10000) in paragraph at lines 15005--15008
 
  []
 
@@ -18545,46 +18571,46 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.14964 ...\beta}a^{\dt{\gamma}}_{\alpha\sigma},$$
+l.15021 ...\beta}a^{\dt{\gamma}}_{\alpha\sigma},$$
                                                    [2
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 14965--14969
+Underfull \hbox (badness 10000) in paragraph at lines 15022--15026
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14969--14975
+Underfull \hbox (badness 10000) in paragraph at lines 15026--15032
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14969--14975
+Underfull \hbox (badness 10000) in paragraph at lines 15026--15032
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14975--14987
+Underfull \hbox (badness 10000) in paragraph at lines 15032--15044
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14975--14987
+Underfull \hbox (badness 10000) in paragraph at lines 15032--15044
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14975--14987
+Underfull \hbox (badness 10000) in paragraph at lines 15032--15044
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14975--14987
+Underfull \hbox (badness 10000) in paragraph at lines 15032--15044
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14975--14987
+Underfull \hbox (badness 10000) in paragraph at lines 15032--15044
 
  []
 
@@ -18595,24 +18621,24 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.3}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.14987 \subsection
+l.15044 \subsection
                    {自旋 s=2 的粒子} [3]
-Underfull \hbox (badness 10000) in paragraph at lines 14989--14992
+Underfull \hbox (badness 10000) in paragraph at lines 15046--15049
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14989--14992
+Underfull \hbox (badness 10000) in paragraph at lines 15046--15049
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 14994--14998
+Underfull \hbox (badness 10000) in paragraph at lines 15051--15055
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15000--15004
+Underfull \hbox (badness 10000) in paragraph at lines 15057--15061
 
  []
 
@@ -18623,15 +18649,15 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.4}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15004 \begin{equation}
+l.15061 \begin{equation}
                         L\qty(A^{}_{ik},C)=\kappa^2A^{}_{ik}A^{}_{ik}+\pdv{A...
 [4]
-Underfull \hbox (badness 10000) in paragraph at lines 15012--15016
+Underfull \hbox (badness 10000) in paragraph at lines 15069--15073
 
  []
 
 
-Overfull \hbox (11.02467pt too wide) in paragraph at lines 15016--15020
+Overfull \hbox (11.02467pt too wide) in paragraph at lines 15073--15077
 \C70/rm/m/n/10/8f � \C70/rm/m/n/10/66 / \C70/rm/m/n/10/51 s \C70/rm/m/n/10/4e �
 $\OML/cmm/m/it/10 A$\C70/rm/m/n/10/54 �$\OML/cmm/m/it/10 C$\C70/rm/m/n/10/76 � 
 \C70/rm/m/n/10/7e � \C70/rm/m/n/10/60 ' \C70/rm/m/n/10/9f P \C70/rm/m/n/10/6b !
@@ -18647,22 +18673,22 @@ OML/cmm/m/it/10 A$\C70/rm/m/n/10/54 �$\OML/cmm/m/it/10 C$\C70/rm/m/n/10/5c 1
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15016--15020
+Underfull \hbox (badness 10000) in paragraph at lines 15073--15077
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15026--15035
+Underfull \hbox (badness 10000) in paragraph at lines 15083--15092
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15026--15035
+Underfull \hbox (badness 10000) in paragraph at lines 15083--15092
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15026--15035
+Underfull \hbox (badness 10000) in paragraph at lines 15083--15092
 
  []
 
@@ -18673,10 +18699,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.5}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15035 \begin{equation}
+l.15092 \begin{equation}
                         C=0,\label{13.1}\end{equation}\begin{equation}\pdv{C...
 [5]
-Underfull \hbox (badness 10000) in paragraph at lines 15046--15049
+Underfull \hbox (badness 10000) in paragraph at lines 15103--15106
 
  []
 
@@ -18687,7 +18713,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.6}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15049 $$
+l.15106 $$
           i\varPi^{}_k=\pdv{x^{}_k}-\frac{ie}{hc}\phi^{}_k,$$ [6]
 
 
@@ -18695,14 +18721,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.7}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15068 ...v{f^{}_{lk}}{x^{}_l}C=0.\end{aligned}$$
+l.15125 ...v{f^{}_{lk}}{x^{}_l}C=0.\end{aligned}$$
                                                    [7]
-Underfull \hbox (badness 10000) in paragraph at lines 15070--15074
+Underfull \hbox (badness 10000) in paragraph at lines 15127--15131
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15085--15090
+Underfull \hbox (badness 10000) in paragraph at lines 15142--15147
 
  []
 
@@ -18713,7 +18739,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.8}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15090 \begin{equation}
+l.15147 \begin{equation}
                         \begin{aligned}L=&\kappa\qty{a^{*\gamma}_{\ \dt{\alp...
 [8]
 
@@ -18722,14 +18748,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.9}) has
 been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15109 ...{\beta}}-3\varPi^2 d^{\dt{\alpha}}=0,$$
+l.15166 ...{\beta}}-3\varPi^2 d^{\dt{\alpha}}=0,$$
                                                    [9]
-Underfull \hbox (badness 10000) in paragraph at lines 15113--15117
+Underfull \hbox (badness 10000) in paragraph at lines 15170--15174
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15131--15135
+Underfull \hbox (badness 10000) in paragraph at lines 15188--15192
 
  []
 
@@ -18740,19 +18766,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.10}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15137 \subsection
+l.15194 \subsection
                    {无静质量的粒子} [10]
-Underfull \hbox (badness 10000) in paragraph at lines 15147--15151
+Underfull \hbox (badness 10000) in paragraph at lines 15204--15208
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15151--15155
+Underfull \hbox (badness 10000) in paragraph at lines 15208--15212
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15157--15161
+Underfull \hbox (badness 10000) in paragraph at lines 15214--15218
 
  []
 
@@ -18763,14 +18789,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.11}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15161 \subsubsection
+l.15218 \subsubsection
                       {自旋 s=3/2} [11]
-Underfull \hbox (badness 10000) in paragraph at lines 15168--15172
+Underfull \hbox (badness 10000) in paragraph at lines 15225--15229
 
  []
 
 
-Overfull \hbox (4.40987pt too wide) in paragraph at lines 15173--15176
+Overfull \hbox (4.40987pt too wide) in paragraph at lines 15230--15233
 \C70/rm/m/n/10/76 � \C70/rm/m/n/10/65 � \C70/rm/m/n/10/7a |\C70/rm/m/n/10/30 ^
 ^B| \C70/rm/m/n/10/71 6 \C70/rm/m/n/10/54 ^^N \C70/rm/m/n/10/53 � \C70/rm/m/n/1
 0/4e � \C70/rm/m/n/10/90 ^^Z \C70/rm/m/n/10/8f � \C70/rm/m/n/10/90 ^^B \C70/rm/
@@ -18786,7 +18812,7 @@ msy/m/n/10 ^^@\OML/cmm/m/it/10 i []$
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15173--15176
+Underfull \hbox (badness 10000) in paragraph at lines 15230--15233
 
  []
 
@@ -18797,19 +18823,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.12}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15176 ...m}}\Biggr]&,\end{aligned}\end{equation}
+l.15233 ...m}}\Biggr]&,\end{aligned}\end{equation}
                                                    [12]
-Underfull \hbox (badness 10000) in paragraph at lines 15179--15182
+Underfull \hbox (badness 10000) in paragraph at lines 15236--15239
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15184--15187
+Underfull \hbox (badness 10000) in paragraph at lines 15241--15244
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15191--15195
+Underfull \hbox (badness 10000) in paragraph at lines 15248--15252
 
  []
 
@@ -18820,10 +18846,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.13}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15195 \begin{equation}
+l.15252 \begin{equation}
                         \pdv[2]{A^{}_k}{x_4}-\delta^{}_{k4}\pdv[2]{A^{}_k}{x...
 [13]
-Underfull \hbox (badness 10000) in paragraph at lines 15213--15217
+Underfull \hbox (badness 10000) in paragraph at lines 15270--15274
 
  []
 
@@ -18834,9 +18860,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.14}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15223 ...ight\}\label{tur--+an5**}\end{equation}
+l.15280 ...ight\}\label{tur--+an5**}\end{equation}
                                                    [14]
-Underfull \hbox (badness 10000) in paragraph at lines 15253--15256
+Underfull \hbox (badness 10000) in paragraph at lines 15310--15313
 
  []
 
@@ -18847,7 +18873,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.15}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15256 
+l.15313 
          [15]
 
 
@@ -18855,67 +18881,67 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.16}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15265 ...ography}\makeatother\endgroup\clearpage
+l.15322 ...ography}\makeatother\endgroup\clearpage
                                                    [16]
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15283.
+tance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15283.
+stance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15283.
+distance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15283.
+tance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15283.
+stance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15283.
+distance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15283.
+tance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15283.
+stance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15283.
+distance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15283.
+tance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15283.
+stance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15283.
+distance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15283.
+tance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15283.
+stance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15283.
+distance' requires LuaTeX. It will be ignored. on input line 15340.
 
 
 
@@ -18924,93 +18950,93 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.17}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15287 ...lies \phi^m\prec\Delta^n.\end{equation}
+l.15344 ...lies \phi^m\prec\Delta^n.\end{equation}
                                                    [17
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 15287--15291
+Underfull \hbox (badness 10000) in paragraph at lines 15344--15348
 
  []
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15293.
+tance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15293.
+stance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15293.
+distance' requires LuaTeX. It will be ignored. on input line 15350.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15293--15297
+Underfull \hbox (badness 10000) in paragraph at lines 15350--15354
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15301--15305
+Underfull \hbox (badness 10000) in paragraph at lines 15358--15362
 
  []
 
@@ -19021,7 +19047,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.18}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15305 $$
+l.15362 $$
           \Delta^3=(a,b,c)\implies \mathbb A=\qty{\vb{e}^{}_1=b-a,\vb{e}^{}_...
 [18]
 
@@ -19030,19 +19056,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.19}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15324 ...\vec{t};\overrightarrow{\Delta^n}]=1,$$
+l.15381 ...\vec{t};\overrightarrow{\Delta^n}]=1,$$
                                                    [19]
-Underfull \hbox (badness 10000) in paragraph at lines 15326--15332
+Underfull \hbox (badness 10000) in paragraph at lines 15383--15389
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15326--15332
+Underfull \hbox (badness 10000) in paragraph at lines 15383--15389
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15338--15342
+Underfull \hbox (badness 10000) in paragraph at lines 15395--15399
 
  []
 
@@ -19053,10 +19079,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.20}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15342 \begin{equation}
+l.15399 \begin{equation}
                         X^1=X^0\bigcup\qty(\bigcup_\alpha D^1_\alpha)/\sim\c...
 [20]
-Underfull \hbox (badness 10000) in paragraph at lines 15349--15352
+Underfull \hbox (badness 10000) in paragraph at lines 15406--15409
 
  []
 
@@ -19067,10 +19093,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.21}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15354 \begin{equation}
+l.15411 \begin{equation}
                         \sigma:\overrightarrow{\Delta^n}\to X.\end{equation}
 [21]
-Underfull \hbox (badness 10000) in paragraph at lines 15360--15364
+Underfull \hbox (badness 10000) in paragraph at lines 15417--15421
 
  []
 
@@ -19081,9 +19107,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.22}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15372 ...d{aligned}\label{B345gh.}\end{equation}
+l.15429 ...d{aligned}\label{B345gh.}\end{equation}
                                                    [22]
-Underfull \hbox (badness 10000) in paragraph at lines 15372--15376
+Underfull \hbox (badness 10000) in paragraph at lines 15429--15433
 
  []
 
@@ -19094,14 +19120,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.23}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15394 ...ta\in F^*, a\in\R,f\in F.\end{equation}
+l.15451 ...ta\in F^*, a\in\R,f\in F.\end{equation}
                                                    [23]
-Underfull \hbox (badness 10000) in paragraph at lines 15398--15402
+Underfull \hbox (badness 10000) in paragraph at lines 15455--15459
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15412--15415
+Underfull \hbox (badness 10000) in paragraph at lines 15469--15472
 
  []
 
@@ -19112,9 +19138,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.24}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15417 ...-1}(K).\label{er	46iuyey}\end{equation}
+l.15474 ...-1}(K).\label{er	46iuyey}\end{equation}
                                                    [24]
-Underfull \hbox (badness 10000) in paragraph at lines 15435--15439
+Underfull \hbox (badness 10000) in paragraph at lines 15492--15496
 
  []
 
@@ -19125,10 +19151,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.25}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15443 \begin{equation}
+l.15500 \begin{equation}
                         \partial^{}_q\circ\partial^{}_{q+1}\equiv0: C^{}_{q+...
 [25]
-Underfull \hbox (badness 10000) in paragraph at lines 15447--15451
+Underfull \hbox (badness 10000) in paragraph at lines 15504--15508
 
  []
 
@@ -19139,9 +19165,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.26}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15463 ...2,\quad \expval{S^1}\in H^{}_1(K;\Z).$$
+l.15520 ...2,\quad \expval{S^1}\in H^{}_1(K;\Z).$$
                                                    [26]
-Overfull \hbox (1.26863pt too wide) in paragraph at lines 15463--15467
+Overfull \hbox (1.26863pt too wide) in paragraph at lines 15520--15524
 \C70/rm/m/n/10/4e � \C70/rm/m/n/10/5b � \C70/rm/m/n/10/4e 
  ^^@ \C70/rm/m/n/10/7e � \C70/rm/m/n/10/53 U \C70/rm/m/n/10/7e � \C70/rm/m/n/10
 /54 ^^L \C70/rm/m/n/10/8c ^^C \C70/rm/m/n/10/7f �$\OML/cmm/m/it/10 H[]\OT1/cmr/
@@ -19157,12 +19183,12 @@ T1/cmr/m/n/10 ; \U/msb/m/n/10 Z\OT1/cmr/m/n/10 )$\C70/rm/m/n/10/63 �
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15463--15467
+Underfull \hbox (badness 10000) in paragraph at lines 15520--15524
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15477--15481
+Underfull \hbox (badness 10000) in paragraph at lines 15534--15538
 
  []
 
@@ -19173,9 +19199,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.27}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15487 ...B^{\mathrm{sin}}_q(X;\Z),\end{equation}
+l.15544 ...B^{\mathrm{sin}}_q(X;\Z),\end{equation}
                                                    [27]
-Overfull \hbox (8.0502pt too wide) in paragraph at lines 15487--15493
+Overfull \hbox (8.0502pt too wide) in paragraph at lines 15544--15550
 \C70/rm/m/n/10/7f �$\OML/cmm/m/it/10 H[]\OT1/cmr/m/n/10 (\OML/cmm/m/it/10 X\OT1
 /cmr/m/n/10 ; \U/msb/m/n/10 Z\OT1/cmr/m/n/10 )$\C70/rm/m/n/10/76 � \C70/rm/m/n/
 10/62 � Q \C70/rm/m/n/10/60 ' \C70/rm/m/n/10/8d (|\C70/rm/m/n/10/30 ^^B| \C70/r
@@ -19191,17 +19217,17 @@ C70/rm/m/n/10/7f �$\OML/cmm/m/it/10 G$\C70/rm/m/n/10/4f \
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15487--15493
+Underfull \hbox (badness 10000) in paragraph at lines 15544--15550
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15487--15493
+Underfull \hbox (badness 10000) in paragraph at lines 15544--15550
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15497--15501
+Underfull \hbox (badness 10000) in paragraph at lines 15554--15558
 
  []
 
@@ -19212,9 +19238,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.28}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15503 ...n s,\quad p=\sum_i\lambda^{}_ia^{}_i.$$
+l.15560 ...n s,\quad p=\sum_i\lambda^{}_ia^{}_i.$$
                                                    [28]
-Underfull \hbox (badness 10000) in paragraph at lines 15511--15515
+Underfull \hbox (badness 10000) in paragraph at lines 15568--15572
 
  []
 
@@ -19225,40 +19251,40 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.29}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15529 ...Z),\quad \forall s\in R.\end{aligned}$$
+l.15586 ...Z),\quad \forall s\in R.\end{aligned}$$
                                                    [29]
-Underfull \hbox (badness 10000) in paragraph at lines 15535--15539
+Underfull \hbox (badness 10000) in paragraph at lines 15592--15596
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15541--15544
+Underfull \hbox (badness 10000) in paragraph at lines 15598--15601
 
  []
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15544.
+tance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15544.
+stance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15544.
+distance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15544.
+tance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15544.
+stance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15544.
+distance' requires LuaTeX. It will be ignored. on input line 15601.
 
 
 
@@ -19267,107 +19293,107 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.30}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15546 $$
+l.15603 $$
           L=a^{}_0a^{}_1+a^{}_1a^{}_2+\cdots+a^{}_{n-1}a^{}_n,\quad a^{}_i\n...
 [30]
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15548.
+tance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15548.
+stance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15548.
+distance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15548.
+tance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15548.
+stance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15548.
+distance' requires LuaTeX. It will be ignored. on input line 15605.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 15555.
+tance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 15555.
+stance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 15555.
+distance' requires LuaTeX. It will be ignored. on input line 15612.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15560--15563
+Underfull \hbox (badness 10000) in paragraph at lines 15617--15620
 
  []
 
@@ -19378,9 +19404,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.31}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15569 ..._*(Y;\Z),\label{c234=-70}\end{equation}
+l.15626 ..._*(Y;\Z),\label{c234=-70}\end{equation}
                                                    [31]
-Underfull \hbox (badness 10000) in paragraph at lines 15577--15581
+Underfull \hbox (badness 10000) in paragraph at lines 15634--15638
 
  []
 
@@ -19391,9 +19417,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.32}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15593 ...on}\chi(\abs{K})=V-E+F=2.\end{equation}
+l.15650 ...on}\chi(\abs{K})=V-E+F=2.\end{equation}
                                                    [32]
-Underfull \hbox (badness 10000) in paragraph at lines 15603--15607
+Underfull \hbox (badness 10000) in paragraph at lines 15660--15664
 
  []
 
@@ -19404,9 +19430,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.33}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15613 ...k=\text{连通分支数}.\end{equation}
+l.15670 ...k=\text{连通分支数}.\end{equation}
                                                    [33]
-Underfull \hbox (badness 10000) in paragraph at lines 15625--15629
+Underfull \hbox (badness 10000) in paragraph at lines 15682--15686
 
  []
 
@@ -19417,9 +19443,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.34}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15635 ...expval{\M}\label{MUIB245}\end{equation}
+l.15692 ...expval{\M}\label{MUIB245}\end{equation}
                                                    [34]
-Underfull \hbox (badness 10000) in paragraph at lines 15647--15651
+Underfull \hbox (badness 10000) in paragraph at lines 15704--15708
 
  []
 
@@ -19430,14 +19456,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.35}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15657 ...ies \chi\qty(\Theta)=2-m.\end{equation}
+l.15714 ...ies \chi\qty(\Theta)=2-m.\end{equation}
                                                    [35]
-Underfull \hbox (badness 10000) in paragraph at lines 15657--15661
+Underfull \hbox (badness 10000) in paragraph at lines 15714--15718
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15661--15665
+Underfull \hbox (badness 10000) in paragraph at lines 15718--15722
 
  []
 
@@ -19448,9 +19474,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.36}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15673 ...Z^{}_{\mathrm{gcd}(m,n)}.\end{equation}
+l.15730 ...Z^{}_{\mathrm{gcd}(m,n)}.\end{equation}
                                                    [36]
-Underfull \hbox (badness 10000) in paragraph at lines 15685--15689
+Underfull \hbox (badness 10000) in paragraph at lines 15742--15746
 
  []
 
@@ -19461,9 +19487,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.37}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15691 ...S^{}_j(Y)\cong S^{}_{i+j}(X\times Y),$$
+l.15748 ...S^{}_j(Y)\cong S^{}_{i+j}(X\times Y),$$
                                                    [37]
-Underfull \hbox (badness 10000) in paragraph at lines 15703--15707
+Underfull \hbox (badness 10000) in paragraph at lines 15760--15764
 
  []
 
@@ -19474,14 +19500,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.38}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15711 ...^{}_j(Y;\R).\label{KunnF}\end{equation}
+l.15768 ...^{}_j(Y;\R).\label{KunnF}\end{equation}
                                                    [38]
-Underfull \hbox (badness 10000) in paragraph at lines 15711--15715
+Underfull \hbox (badness 10000) in paragraph at lines 15768--15772
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15731--15734
+Underfull \hbox (badness 10000) in paragraph at lines 15788--15791
 
  []
 
@@ -19492,9 +19518,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.39}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15739 ...(x,t)\mapsto H(x,t)\in Y.\end{equation}
+l.15796 ...(x,t)\mapsto H(x,t)\in Y.\end{equation}
                                                    [39]
-Overfull \hbox (0.40862pt too wide) in paragraph at lines 15749--15751
+Overfull \hbox (0.40862pt too wide) in paragraph at lines 15806--15808
 \C70/rm/m/n/10/7a z \C70/rm/m/n/10/95 � \C70/rm/m/n/10/76 � \C70/rm/m/n/10/54 ^
 ^L \C70/rm/m/n/10/4f &|\C70/rm/m/n/10/ff ^^L| \C70/rm/m/n/10/5b � \C70/rm/m/n/1
 0/4e � \C70/rm/m/n/10/54 ^^L \C70/rm/m/n/10/80 � \C70/rm/m/n/10/76 � \C70/rm/m/
@@ -19510,7 +19536,7 @@ cmm/m/it/10 f[]$\C70/rm/m/n/10/5b X
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15755--15759
+Underfull \hbox (badness 10000) in paragraph at lines 15812--15816
 
  []
 
@@ -19521,9 +19547,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.40}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15759 ...-t)id^{}_X+te\implies id^{}_X\cong e.$$
+l.15816 ...-t)id^{}_X+te\implies id^{}_X\cong e.$$
                                                    [40]
-Underfull \hbox (badness 10000) in paragraph at lines 15769--15773
+Underfull \hbox (badness 10000) in paragraph at lines 15826--15830
 
  []
 
@@ -19534,15 +19560,15 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.41}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15779 ...\cong p.\label{Yggt-958f}\end{equation}
+l.15836 ...\cong p.\label{Yggt-958f}\end{equation}
                                                    [41]
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 15791.
+(caption)                particular \caption on input line 15848.
 See the caption package documentation for explanation.
 
 
-Overfull \hbox (13.68196pt too wide) in paragraph at lines 15793--15797
+Overfull \hbox (13.68196pt too wide) in paragraph at lines 15850--15854
 \C70/rm/m/n/10/51 v \C70/rm/m/n/10/4e -$\OMS/cmsy/m/n/10 t$\C70/rm/m/n/10/66 / 
 \C70/rm/m/n/10/4e ^^M � \C70/rm/m/n/10/5e v|\C70/rm/m/n/10/ff ^^L| $\OML/cmm/m/
 it/10 p[] \OMS/cmsy/m/n/10 2 \OML/cmm/m/it/10 S[]$\C70/rm/m/n/10/66 / \C70/rm/m
@@ -19558,7 +19584,7 @@ e � \C70/rm/m/n/10/53 � \C70/rm/m/n/10/80 ^^C\T1/lmr/m/n/10 (-20) [[]]\C70/rm/m
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15793--15797
+Underfull \hbox (badness 10000) in paragraph at lines 15850--15854
 
  []
 
@@ -19569,7 +19595,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.42}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15797 ...to C^{}_q(Y;\Z) \ \text{不存在}.!!$$
+l.15854 ...to C^{}_q(Y;\Z) \ \text{不存在}.!!$$
                                                    [42]
 
 
@@ -19577,9 +19603,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.43}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15823 ..._q(Y;\Z).\label{Fv23..4v}\end{equation}
+l.15880 ..._q(Y;\Z).\label{Fv23..4v}\end{equation}
                                                    [43]
-Underfull \hbox (badness 10000) in paragraph at lines 15823--15827
+Underfull \hbox (badness 10000) in paragraph at lines 15880--15884
 
  []
 
@@ -19590,19 +19616,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.44}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15843 ...\Z)=0,\quad X\sim\qty{p}.\end{equation}
+l.15900 ...\Z)=0,\quad X\sim\qty{p}.\end{equation}
                                                    [44]
-Underfull \hbox (badness 10000) in paragraph at lines 15847--15850
+Underfull \hbox (badness 10000) in paragraph at lines 15904--15907
 
  []
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 15854.
+(caption)                particular \caption on input line 15911.
 See the caption package documentation for explanation.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15855--15858
+Underfull \hbox (badness 10000) in paragraph at lines 15912--15915
 
  []
 
@@ -19613,7 +19639,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.45}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15858 ...1)=b(0).\label{FRTryhk00}\end{equation}
+l.15915 ...1)=b(0).\label{FRTryhk00}\end{equation}
                                                    [45]
 
 
@@ -19621,10 +19647,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.46}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15878 ...x}=\alpha.\label{PPef//f}\end{equation}
+l.15935 ...x}=\alpha.\label{PPef//f}\end{equation}
                                                   此时道路类$\alpha$是...
 [46]
-Underfull \hbox (badness 10000) in paragraph at lines 15882--15886
+Underfull \hbox (badness 10000) in paragraph at lines 15939--15943
 
  []
 
@@ -19635,14 +19661,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.47}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15900 ...](-1.6,0)circle(.4);\end{tikzpicture}$$
+l.15957 ...](-1.6,0)circle(.4);\end{tikzpicture}$$
                                                    [47]
-Underfull \hbox (badness 10000) in paragraph at lines 15902--15906
+Underfull \hbox (badness 10000) in paragraph at lines 15959--15963
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15914--15918
+Underfull \hbox (badness 10000) in paragraph at lines 15971--15975
 
  []
 
@@ -19653,7 +19679,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.48}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15918 $$
+l.15975 $$
           \forall \alpha,\beta\in \varPi^{}_1(X),\quad \alpha\beta=\expval{a...
 [48]
 
@@ -19662,9 +19688,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.49}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15938 ...bigoplus_{i=1}^nG^{ab}_i.\end{equation}
+l.15995 ...bigoplus_{i=1}^nG^{ab}_i.\end{equation}
                                                    [49]
-Underfull \hbox (badness 10000) in paragraph at lines 15938--15942
+Underfull \hbox (badness 10000) in paragraph at lines 15995--15999
 
  []
 
@@ -19675,20 +19701,20 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.50}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15958 ...2}\cong\Z^{}_2=\qty{0,1}.\end{equation}
+l.16015 ...2}\cong\Z^{}_2=\qty{0,1}.\end{equation}
                                                    [50]
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 15960.
+(caption)                particular \caption on input line 16017.
 See the caption package documentation for explanation.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15961--15966
+Underfull \hbox (badness 10000) in paragraph at lines 16018--16023
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 15961--15966
+Underfull \hbox (badness 10000) in paragraph at lines 16018--16023
 
  []
 
@@ -19699,9 +19725,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.51}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15970 ...Pi^{}_1(X,p)\end{tikzcd}.\end{equation}
+l.16027 ...Pi^{}_1(X,p)\end{tikzcd}.\end{equation}
                                                    [51]
-Underfull \hbox (badness 10000) in paragraph at lines 15984--15988
+Underfull \hbox (badness 10000) in paragraph at lines 16041--16045
 
  []
 
@@ -19712,14 +19738,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.52}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.15988 ....5}{$\ast$}}\varPi^{}_1\qty(S^1_2,p).$$
+l.16045 ....5}{$\ast$}}\varPi^{}_1\qty(S^1_2,p).$$
                                                    [52]
-Underfull \hbox (badness 10000) in paragraph at lines 16002--16005
+Underfull \hbox (badness 10000) in paragraph at lines 16059--16062
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16005--16009
+Underfull \hbox (badness 10000) in paragraph at lines 16062--16066
 
  []
 
@@ -19730,14 +19756,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.53}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16011 ...m S^n-\qty{p}\subset X^n.\end{equation}
+l.16068 ...m S^n-\qty{p}\subset X^n.\end{equation}
                                                    [53]
-Underfull \hbox (badness 10000) in paragraph at lines 16015--16019
+Underfull \hbox (badness 10000) in paragraph at lines 16072--16076
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16029--16033
+Underfull \hbox (badness 10000) in paragraph at lines 16086--16090
 
  []
 
@@ -19748,9 +19774,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.54}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16033 ...uad x\sim y\iff x,y\in f(\partial I).$$
+l.16090 ...uad x\sim y\iff x,y\in f(\partial I).$$
                                                    [54]
-Underfull \hbox (badness 10000) in paragraph at lines 16049--16053
+Underfull \hbox (badness 10000) in paragraph at lines 16106--16110
 
  []
 
@@ -19761,10 +19787,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.55}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16053 \begin{equation}
+l.16110 \begin{equation}
                         \begin{tikzcd}[every label/.append style = {font=\la...
 [55]
-Underfull \hbox (badness 10000) in paragraph at lines 16057--16061
+Underfull \hbox (badness 10000) in paragraph at lines 16114--16118
 
  []
 
@@ -19775,14 +19801,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.56}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16069 ...{X\ \text{上所有的连通分支}}.$$
+l.16126 ...{X\ \text{上所有的连通分支}}.$$
                                                    [56]
-Underfull \hbox (badness 10000) in paragraph at lines 16069--16073
+Underfull \hbox (badness 10000) in paragraph at lines 16126--16130
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16085--16089
+Underfull \hbox (badness 10000) in paragraph at lines 16142--16146
 
  []
 
@@ -19793,21 +19819,21 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.57}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16093 \begin{center}
+l.16150 \begin{center}
                       \tikz{\def\R{1.5}\draw[red,decoration={markings,mark=a...
 [57]
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 16093.
+(caption)                particular \caption on input line 16150.
 See the caption package documentation for explanation.
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 16097.
+(caption)                particular \caption on input line 16154.
 See the caption package documentation for explanation.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16101--16105
+Underfull \hbox (badness 10000) in paragraph at lines 16158--16162
 
  []
 
@@ -19818,9 +19844,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.58}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16107 ...b\in\alpha}.\end{aligned}\end{equation}
+l.16164 ...b\in\alpha}.\end{aligned}\end{equation}
                                                    [58]
-Underfull \hbox (badness 10000) in paragraph at lines 16117--16120
+Underfull \hbox (badness 10000) in paragraph at lines 16174--16177
 
  []
 
@@ -19831,14 +19857,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.59}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16128 ...)\equiv0.\label{GRFveew.}\end{equation}
+l.16185 ...)\equiv0.\label{GRFveew.}\end{equation}
                                                    [59]
-Underfull \hbox (badness 10000) in paragraph at lines 16138--16142
+Underfull \hbox (badness 10000) in paragraph at lines 16195--16199
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16148--16152
+Underfull \hbox (badness 10000) in paragraph at lines 16205--16209
 
  []
 
@@ -19849,87 +19875,87 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.60}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16152 ...n,\quad \forall x\in S^n.\end{equation}
+l.16209 ...n,\quad \forall x\in S^n.\end{equation}
                                                    [60]
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/node dis
-tance' requires LuaTeX. It will be ignored. on input line 16160.
+tance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/level di
-stance' requires LuaTeX. It will be ignored. on input line 16160.
+stance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package tikz-feynman Warning: The key you tried to use '/graph drawing/sibling 
-distance' requires LuaTeX. It will be ignored. on input line 16160.
+distance' requires LuaTeX. It will be ignored. on input line 16217.
 
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 16160.
+(caption)                particular \caption on input line 16217.
 See the caption package documentation for explanation.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16168--16172
+Underfull \hbox (badness 10000) in paragraph at lines 16225--16229
 
  []
 
@@ -19940,9 +19966,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.61}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16172 ...x,\quad \forall x\in S^n.\end{equation}
+l.16229 ...x,\quad \forall x\in S^n.\end{equation}
                                                    [61]
-Underfull \hbox (badness 10000) in paragraph at lines 16186--16190
+Underfull \hbox (badness 10000) in paragraph at lines 16243--16247
 
  []
 
@@ -19953,9 +19979,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.62}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16192 ...��为$\R^n$的同一点。}\end{center}
+l.16249 ...��为$\R^n$的同一点。}\end{center}
                                                    [62]
-Underfull \hbox (badness 10000) in paragraph at lines 16204--16208
+Underfull \hbox (badness 10000) in paragraph at lines 16261--16265
 
  []
 
@@ -19966,9 +19992,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.63}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16216 ...=\mathrm{Gauss}^{}_\shortparallel(x),$$
+l.16273 ...=\mathrm{Gauss}^{}_\shortparallel(x),$$
                                                    [63]
-Underfull \hbox (badness 10000) in paragraph at lines 16218--16222
+Underfull \hbox (badness 10000) in paragraph at lines 16275--16279
 
  []
 
@@ -19979,7 +20005,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.64}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16237 \subsubsection
+l.16294 \subsubsection
                       {辫群和扭结概览} [64]
 
 
@@ -19987,9 +20013,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.65}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16257 \clearpage
+l.16314 \clearpage
                    [65]
-Underfull \hbox (badness 10000) in paragraph at lines 16269--16273
+Underfull \hbox (badness 10000) in paragraph at lines 16326--16330
 
  []
 
@@ -20000,16 +20026,16 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.66}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16277 ...{\expval{p}\vert p\in X}.\end{equation}
+l.16334 ...{\expval{p}\vert p\in X}.\end{equation}
                                                    [66
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 16279--16283
+Underfull \hbox (badness 10000) in paragraph at lines 16336--16340
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16293--16297
+Underfull \hbox (badness 10000) in paragraph at lines 16350--16354
 
  []
 
@@ -20020,9 +20046,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.67}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16301 ...ll x\in B.\label{fcw4rCV}\end{equation}
+l.16358 ...ll x\in B.\label{fcw4rCV}\end{equation}
                                                    [67]
-Underfull \hbox (badness 10000) in paragraph at lines 16313--16317
+Underfull \hbox (badness 10000) in paragraph at lines 16370--16374
 
  []
 
@@ -20033,14 +20059,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.68}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16321 ... \D(E,\pi)\implies f(a),g(a)\in F(b),$$
+l.16378 ... \D(E,\pi)\implies f(a),g(a)\in F(b),$$
                                                    [68]
-Underfull \hbox (badness 10000) in paragraph at lines 16327--16331
+Underfull \hbox (badness 10000) in paragraph at lines 16384--16388
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16341--16344
+Underfull \hbox (badness 10000) in paragraph at lines 16398--16401
 
  []
 
@@ -20051,10 +20077,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.69}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16344 \begin{equation}
+l.16401 \begin{equation}
                         T^{}_U:\pi^{-1}(U)\to U\times F(p),\quad T^{}_U(x)=\...
 [69]
-Underfull \hbox (badness 10000) in paragraph at lines 16352--16356
+Underfull \hbox (badness 10000) in paragraph at lines 16409--16413
 
  []
 
@@ -20065,15 +20091,15 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.70}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16360 ...}_\gamma;\label{xisGFTW4}\end{equation}
+l.16417 ...}_\gamma;\label{xisGFTW4}\end{equation}
                                                   \item \textbf{归一化条...
 [70]
-Underfull \hbox (badness 10000) in paragraph at lines 16366--16370
+Underfull \hbox (badness 10000) in paragraph at lines 16423--16427
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16374--16378
+Underfull \hbox (badness 10000) in paragraph at lines 16431--16435
 
  []
 
@@ -20084,7 +20110,7 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.71}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16380 ...+_0)\neq\tilde\gamma^{}_2\qty(t^+_0).$$
+l.16437 ...+_0)\neq\tilde\gamma^{}_2\qty(t^+_0).$$
                                                    [71]
 
 
@@ -20092,9 +20118,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.72}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16400 ...y(a^{}_0).\label{527++3.}\end{equation}
+l.16457 ...y(a^{}_0).\label{527++3.}\end{equation}
                                                    [72]
-Underfull \hbox (badness 10000) in paragraph at lines 16400--16404
+Underfull \hbox (badness 10000) in paragraph at lines 16457--16461
 
  []
 
@@ -20105,24 +20131,24 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.73}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16422 ...ta^{}_m(m)=a,\quad \forall m\in F(p),$$
+l.16479 ...ta^{}_m(m)=a,\quad \forall m\in F(p),$$
                                                    [73]
-Underfull \hbox (badness 10000) in paragraph at lines 16426--16432
+Underfull \hbox (badness 10000) in paragraph at lines 16483--16489
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16426--16432
+Underfull \hbox (badness 10000) in paragraph at lines 16483--16489
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16442--16445
+Underfull \hbox (badness 10000) in paragraph at lines 16499--16502
 
  []
 
 
-Overfull \hbox (18.04855pt too wide) in paragraph at lines 16442--16445
+Overfull \hbox (18.04855pt too wide) in paragraph at lines 16499--16502
 \C70/rm/m/n/10/75 1 \C70/rm/m/n/10/7b ,[]\T1/lmr/m/n/10 (-20) B.2.3[]\C70/rm/m/
 n/10/82 � \C70/rm/m/n/10/4e - \C70/rm/m/n/10/76 � \C70/rm/m/n/10/5b � \C70/rm/m
 /n/10/4e I|\C70/rm/m/n/10/ff ^^L| $\OML/cmm/m/it/10 S[] [] I[]=@l[]$\C70/rm/m/n
@@ -20143,10 +20169,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.74}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16445 $$
+l.16502 $$
           \forall \expval{\gamma}\in \varPi^{}_n(B,p)=\qty[S^n,X],\quad \gam...
 [74]
-Overfull \hbox (1.0152pt too wide) in paragraph at lines 16445--16447
+Overfull \hbox (1.0152pt too wide) in paragraph at lines 16502--16504
 \C70/rm/m/n/10/51 v \C70/rm/m/n/10/4e - \C70/rm/m/n/10/62 ^^Q \C70/rm/m/n/10/4e
  � \C70/rm/m/n/10/75 ( \C70/rm/m/n/10/52 0 \C70/rm/m/n/10/4e � \C70/rm/m/n/10/7
 b � \C70/rm/m/n/10/51 �\T1/lmr/m/n/10 (-20) ([]B.2.83[])|\C70/rm/m/n/10/ff ^^L|
@@ -20161,7 +20187,7 @@ b � \C70/rm/m/n/10/51 �\T1/lmr/m/n/10 (-20) ([]B.2.83[])|\C70/rm/m/n/10/ff ^^L|
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16451--16455
+Underfull \hbox (badness 10000) in paragraph at lines 16508--16512
 
  []
 
@@ -20172,19 +20198,19 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.75}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16467 ...arrow{\pi^{}_\tau}\cdots.\end{equation}
+l.16524 ...arrow{\pi^{}_\tau}\cdots.\end{equation}
                                                    [75]
-Underfull \hbox (badness 10000) in paragraph at lines 16467--16471
+Underfull \hbox (badness 10000) in paragraph at lines 16524--16528
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16483--16487
+Underfull \hbox (badness 10000) in paragraph at lines 16540--16544
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16487--16491
+Underfull \hbox (badness 10000) in paragraph at lines 16544--16548
 
  []
 
@@ -20195,20 +20221,17 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.76}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16491 \begin{equation}
+l.16548 \begin{equation}
                         \varPi^{}_2\qty(S^1)\xrightarrow{i^{}_\tau}\varPi^{}...
 [76]
-Underfull \hbox (badness 10000) in paragraph at lines 16495--16499
+Underfull \hbox (badness 10000) in paragraph at lines 16552--16556
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16501--16504
+Underfull \hbox (badness 10000) in paragraph at lines 16558--16561
 
  []
-
-
-Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
@@ -20217,66 +20240,73 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.77}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16531 \clearpage
-                   [77]
+l.16570 ...{e}^n_p})\in\mathscr{FM}.\end{equation}
+                                                   [77]
+Underfull \hbox (badness 10000) in paragraph at lines 16576--16580
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16586--16590
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16586--16590
+
+ []
+
+
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.78}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16531 \clearpage
-                   [78]
+l.16596 ...\vb{R}^{}_U\in GL(n,\R)}.\end{equation}
+                                                   [78]
+Underfull \hbox (badness 10000) in paragraph at lines 16602--16606
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16609--16612
+
+ []
+
+
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.79}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16551 \clearpage
-                   [79
-
-]
-Underfull \hbox (badness 10000) in paragraph at lines 16553--16558
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 16553--16558
-
- []
-
-
+l.16650 \clearpage
+                   [79]
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.80}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16575 \begin{equation}
-                        \vb{A}\qty(\expval{\vb{e}^{(i)}})=\lambda^{(0)}_i\ex...
-[80
-
-]
-Underfull \hbox (badness 10000) in paragraph at lines 16577--16581
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 16591--16595
-
- []
-
-
+l.16650 \clearpage
+                   [80]
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.81}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16595 ...da^{(0)}_i}.\label{dolla}\end{equation}
-                                                   [81]
-Underfull \hbox (badness 10000) in paragraph at lines 16607--16611
+l.16670 \clearpage
+                   [81
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 16672--16677
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16672--16677
 
  []
 
@@ -20287,9 +20317,17 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.82}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16619 ...b{f}^{(i)})=\lambda^{}_i\vb{f}^{(i)}.$$
-                                                   [82]
-Underfull \hbox (badness 10000) in paragraph at lines 16627--16631
+l.16694 \begin{equation}
+                        \vb{A}\qty(\expval{\vb{e}^{(i)}})=\lambda^{(0)}_i\ex...
+[82
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 16696--16700
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16710--16714
 
  []
 
@@ -20300,9 +20338,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.83}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16639 ...p)\equiv0,\label{wox7gr,}\end{equation}
+l.16714 ...da^{(0)}_i}.\label{dolla}\end{equation}
                                                    [83]
-Underfull \hbox (badness 10000) in paragraph at lines 16641--16645
+Underfull \hbox (badness 10000) in paragraph at lines 16726--16730
 
  []
 
@@ -20313,14 +20351,40 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.84}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16658 ...vb{e}^{(j)}=\vb{B}\qty(\vb{e}^{(i)}).$$
+l.16738 ...b{f}^{(i)})=\lambda^{}_i\vb{f}^{(i)}.$$
                                                    [84]
-Underfull \hbox (badness 10000) in paragraph at lines 16666--16670
+Underfull \hbox (badness 10000) in paragraph at lines 16746--16750
 
  []
 
 
-Overfull \hbox (2.46667pt too wide) in paragraph at lines 16672--16674
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.85}) has
+ been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.16758 ...p)\equiv0,\label{wox7gr,}\end{equation}
+                                                   [85]
+Underfull \hbox (badness 10000) in paragraph at lines 16760--16764
+
+ []
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.86}) has
+ been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.16777 ...vb{e}^{(j)}=\vb{B}\qty(\vb{e}^{(i)}).$$
+                                                   [86]
+Underfull \hbox (badness 10000) in paragraph at lines 16785--16789
+
+ []
+
+
+Overfull \hbox (2.46667pt too wide) in paragraph at lines 16791--16793
 \C70/rm/m/n/10/96 � \C70/rm/m/n/10/7e � � \C70/rm/m/n/10/51 � \C70/rm/m/n/10/53
  � \C70/rm/m/n/10/7b � \C70/rm/m/n/10/5e v \C70/rm/m/n/10/4e ^^[$\U/rsfs/m/n/10
  T[]$|\C70/rm/m/n/10/ff ^^L| \C70/rm/m/n/10/75 Y \C70/rm/m/n/10/7e � \C70/rm/m/
@@ -20337,49 +20401,13 @@ rm/m/n/10/5b � \C70/rm/m/n/10/53 U \C70/rm/m/n/10/4f M \C70/rm/m/n/10/57 � \C70
 
 
 
-pdfTeX warning (ext4): destination with the same identifier (name{page.85}) has
- been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.16678 ...^{(\xi);0}).\label{fqf21}\end{equation}
-                                                   [85]
-Underfull \hbox (badness 10000) in paragraph at lines 16692--16696
-
- []
-
-
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.86}) has
- been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.16700 ...athscr B]=\dim\qty(\V^{}_{(1)})\geq2.$$
-                                                   [86]
-Underfull \hbox (badness 10000) in paragraph at lines 16708--16712
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 16718--16722
-
- []
-
-
-
-
 pdfTeX warning (ext4): destination with the same identifier (name{page.87}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16722 \subsubsection
-                      {分裂丛的子流形理论} [87]
-Underfull \hbox (badness 10000) in paragraph at lines 16723--16726
-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 16732--16736
+l.16797 ...^{(\xi);0}).\label{fqf21}\end{equation}
+                                                   [87]
+Underfull \hbox (badness 10000) in paragraph at lines 16811--16815
 
  []
 
@@ -20390,9 +20418,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.88}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16740 ...plus\text{Span}\qty{\vb{f}^{(\eta)}}.$$
+l.16819 ...athscr B]=\dim\qty(\V^{}_{(1)})\geq2.$$
                                                    [88]
-Underfull \hbox (badness 10000) in paragraph at lines 16753--16757
+Underfull \hbox (badness 10000) in paragraph at lines 16827--16831
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16837--16841
 
  []
 
@@ -20403,14 +20436,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.89}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16765 ...c^{}_{i\eta}\vb{e}^{(i)},\end{equation}
-                                                   [89]
-Underfull \hbox (badness 10000) in paragraph at lines 16771--16775
+l.16841 \subsubsection
+                      {分裂丛的子流形理论} [89]
+Underfull \hbox (badness 10000) in paragraph at lines 16842--16845
 
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 16783--16787
+Underfull \hbox (badness 10000) in paragraph at lines 16851--16855
 
  []
 
@@ -20421,10 +20454,9 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.90}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16787 \begin{equation}
-                        \bar{\M}=\R\times \M=\qty{(t,x)\vert t\in\R,x\in\M}....
-[90]
-Underfull \hbox (badness 10000) in paragraph at lines 16797--16801
+l.16859 ...plus\text{Span}\qty{\vb{f}^{(\eta)}}.$$
+                                                   [90]
+Underfull \hbox (badness 10000) in paragraph at lines 16872--16876
 
  []
 
@@ -20435,10 +20467,14 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.91}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16805 \begin{equation}
-                        \vb{A}^{\hat{\tau}}(t)=-i\hat{\tau}^\dagger_0\bm{\om...
-[91]
-Underfull \hbox (badness 10000) in paragraph at lines 16807--16811
+l.16884 ...c^{}_{i\eta}\vb{e}^{(i)},\end{equation}
+                                                   [91]
+Underfull \hbox (badness 10000) in paragraph at lines 16890--16894
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 16902--16906
 
  []
 
@@ -20449,9 +20485,10 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.92}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16825 ...r_I\vb{M}\hat{\tau}^{}_I.\end{equation}
-                                                   [92]
-Underfull \hbox (badness 10000) in paragraph at lines 16829--16833
+l.16906 \begin{equation}
+                        \bar{\M}=\R\times \M=\qty{(t,x)\vert t\in\R,x\in\M}....
+[92]
+Underfull \hbox (badness 10000) in paragraph at lines 16916--16920
 
  []
 
@@ -20462,62 +20499,89 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.93}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16852 \subsubsection
-                      {浸渐展开和Berry相} [93]
+l.16924 \begin{equation}
+                        \vb{A}^{\hat{\tau}}(t)=-i\hat{\tau}^\dagger_0\bm{\om...
+[93]
+Underfull \hbox (badness 10000) in paragraph at lines 16926--16930
+
+ []
+
+
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.94}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16861 \clearpage
-                   [94]
+l.16944 ...r_I\vb{M}\hat{\tau}^{}_I.\end{equation}
+                                                   [94]
+Underfull \hbox (badness 10000) in paragraph at lines 16948--16952
+
+ []
+
+
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.95}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16881 \clearpage
-                   [95
-
-]
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 16896.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\sigma' on input line 16896.
-
-
-Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 16896.
-
-
+l.16971 \subsubsection
+                      {浸渐展开和Berry相} [95]
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.96}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16912 \clearpage
-                  \begingroup\makeatletter\renewcommand{\@biblabel}[1]{[#1]}...
-[96
-
-]
+l.16980 \clearpage
+                   [96]
 
 
 pdfTeX warning (ext4): destination with the same identifier (name{page.97}) has
  been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16930 \bibitem{L5}
-                     Schwartz, Matthew D. (2014). Quantum Field Theory and t...
-[97
+l.17000 \clearpage
+                   [97
 
 ]
-Underfull \hbox (badness 10000) in paragraph at lines 16937--16938
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 17015.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 17015.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 17015.
+
+
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.98}) has
+ been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.17031 \clearpage
+                  \begingroup\makeatletter\renewcommand{\@biblabel}[1]{[#1]}...
+[98
+
+]
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.99}) has
+ been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.17049 \bibitem{L5}
+                     Schwartz, Matthew D. (2014). Quantum Field Theory and t...
+[99
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 17056--17057
 []\C70/rm/m/n/10/54 h \C70/rm/m/n/10/73 �\T1/lmr/m/n/10 (+20) _pericyclic. \C70
 /rm/m/n/10/74 ^^F \C70/rm/m/n/10/8b � \C70/rm/m/n/10/52 � \C70/rm/m/n/10/5b f\T
 1/lmr/m/n/10 (+20) . \C70/rm/m/n/10/74 ^^F \C70/rm/m/n/10/8b � \C70/rm/m/n/10/7
@@ -20529,30 +20593,30 @@ aidu . com / s /
 
 
 
-pdfTeX warning (ext4): destination with the same identifier (name{page.98}) has
- been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.16944 \bibitem{CV25--}
-                         尤承业. 基础拓扑学讲义. （第一版）. ...
-[98]
-
-
-pdfTeX warning (ext4): destination with the same identifier (name{page.99}) has
- been already used, duplicate ignored
-<to be read again> 
-                   \relax 
-l.16960 \bibitem{DFfrf}
-                        Spanier, Edwin H. (1966). Algebraic Topology. (1st e...
-[99]
-
-
 pdfTeX warning (ext4): destination with the same identifier (name{page.100}) ha
 s been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.16968 \end{document}
-                       [100] (./二次量子化.aux)
+l.17063 \bibitem{CV25--}
+                         尤承业. 基础拓扑学讲义. （第一版）. ...
+[100]
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.101}) ha
+s been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.17079 \bibitem{DFfrf}
+                        Spanier, Edwin H. (1966). Algebraic Topology. (1st e...
+[101]
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.102}) ha
+s been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.17087 \end{document}
+                       [102] (./二次量子化.aux)
  ***********
 LaTeX2e <2025-06-01> patch level 1
 L3 programming layer <2022/07/14>
@@ -20564,58 +20628,61 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
 Package rerunfilecheck Info: File `二次量子化.out' has not changed.
-(rerunfilecheck)             Checksum: 2328E174B029003411D1A59115037488;67181.
+(rerunfilecheck)             Checksum: ED2D78231C94AE663E430C9D9C0A40C6;67341.
  )
 (\end occurred inside a group at level 1)
 
 ### simple group (level 1) entered at line 4794 ({)
 ### bottom level 
 Here is how much of TeX's memory you used:
- 75535 strings out of 467799
- 1685324 string characters out of 5425587
- 2476451 words of memory out of 5000000
- 96182 multiletter control sequences out of 15000+600000
- 991482 words of font info for 1060 fonts, out of 8000000 for 9000
+ 75575 strings out of 467799
+ 1685960 string characters out of 5425587
+ 2477614 words of memory out of 5000000
+ 96192 multiletter control sequences out of 15000+600000
+ 991752 words of font info for 1061 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  81i,24n,102p,5428b,4734s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/W
-indows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.t
-tf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/
-simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Window
-s/Fonts/simkai.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c
-:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsu
-n.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fon
-ts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Win
-dows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf
-><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/si
-mkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/
-Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/
-Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.
-ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts
-/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windo
-ws/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><
-c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simh
-ei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fo
-nts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Wi
-ndows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simsun.tt
-c><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/s
-imhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows
-/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:
-/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai
-.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Font
-s/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Wind
-ows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf>
-<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/sim
-kai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/F
-onts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/W
-indows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.t
+indows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.t
 tf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/
-simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Window
+simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Window
+s/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simsun.ttc><c
+:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsu
+n.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fon
+ts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Win
+dows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf
+><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/si
+mkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/
+Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/
+Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.
+ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts
+/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windo
+ws/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><
+c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simh
+ei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fo
+nts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Wi
+ndows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.tt
+f><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/s
+imhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows
+/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:
+/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei
+.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Font
+s/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Wind
+ows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf>
+<c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/sim
+hei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/F
+onts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/W
+indows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.t
+tf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/
+simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Window
 s/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c
-:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhe
-i.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fon
-ts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Win
+:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simhe
+i.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fon
+ts/simsun.ttc><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Win
 dows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf
 ><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/si
 mhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/
@@ -20628,7 +20695,7 @@ c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simh
 ei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fo
 nts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Wi
 ndows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.tt
-f><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/s
+f><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/s
 imkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows
 /Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:
 /Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai
@@ -20638,7 +20705,7 @@ ows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf>
 <c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/sim
 kai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/F
 onts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/Windows/Fonts/simkai.ttf><c:/W
-indows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.t
+indows/Fonts/simkai.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.t
 tc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/
 simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Window
 s/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c
@@ -20656,11 +20723,11 @@ ws/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><
 c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/sims
 un.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fo
 nts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Wi
-ndows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simhei.tt
-f><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/s
+ndows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.tt
+c><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/s
 imhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows
 /Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:
-/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun
+/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simhei.ttf><c:/Windows/Fonts/simsun
 .ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Font
 s/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Wind
 ows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc>
@@ -20669,75 +20736,75 @@ sun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/F
 onts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/W
 indows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.t
 tc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/
-simsun.ttc><c:/Windows/Fonts/simsun.ttc><d:/Program Files (x86)/texlive/2025/te
-xmf-dist/fonts/type1/public/amsfonts/cm/cmbsy10.pfb><d:/Program Files (x86)/tex
-live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><d:/Program File
-s (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx5.pfb><d:/Pr
-ogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx7.
-pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts
-/cm/cmex10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/publ
-ic/amsfonts/cmextra/cmex7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/f
-onts/type1/public/amsfonts/cm/cmmi10.pfb><d:/Program Files (x86)/texlive/2025/t
-exmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><d:/Program Files (x86)/tex
-live/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><d:/Program Files
- (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi7.pfb><d:/Pro
-gram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.p
-fb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/
-cm/cmmib10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/publ
-ic/amsfonts/cmextra/cmmib7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/
-fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/Program Files (x86)/texlive/2025/t
-exmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><d:/Program Files (x86)/texl
-ive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr5.pfb><d:/Program Files (
-x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><d:/Progra
-m Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb><
-d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/c
-mr8.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsf
-onts/cm/cmr9.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/pu
-blic/amsfonts/cm/cmsy10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fon
-ts/type1/public/amsfonts/cm/cmsy5.pfb><d:/Program Files (x86)/texlive/2025/texm
-f-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><d:/Program Files (x86)/texlive
-/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy7.pfb><d:/Program Files (x8
-6)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy9.pfb><d:/Program
- Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/euler/eufb10.p
-fb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/
-euler/eufm10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/pu
-blic/amsfonts/euler/eufm7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/f
-onts/type1/public/lm/lmbx10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist
-/fonts/type1/public/lm/lmbx12.pfb><d:/Program Files (x86)/texlive/2025/texmf-di
-st/fonts/type1/public/lm/lmbx7.pfb><d:/Program Files (x86)/texlive/2025/texmf-d
-ist/fonts/type1/public/lm/lmbx9.pfb><d:/Program Files (x86)/texlive/2025/texmf-
-dist/fonts/type1/public/lm/lmbxi10.pfb><d:/Program Files (x86)/texlive/2025/tex
-mf-dist/fonts/type1/public/lm/lmbxo10.pfb><d:/Program Files (x86)/texlive/2025/
-texmf-dist/fonts/type1/public/lm/lmr10.pfb><d:/Program Files (x86)/texlive/2025
-/texmf-dist/fonts/type1/public/lm/lmr12.pfb><d:/Program Files (x86)/texlive/202
-5/texmf-dist/fonts/type1/public/lm/lmr17.pfb><d:/Program Files (x86)/texlive/20
-25/texmf-dist/fonts/type1/public/lm/lmr5.pfb><d:/Program Files (x86)/texlive/20
-25/texmf-dist/fonts/type1/public/lm/lmr7.pfb><d:/Program Files (x86)/texlive/20
-25/texmf-dist/fonts/type1/public/lm/lmr8.pfb><d:/Program Files (x86)/texlive/20
-25/texmf-dist/fonts/type1/public/lm/lmri10.pfb><d:/Program Files (x86)/texlive/
-2025/texmf-dist/fonts/type1/public/lm/lmri12.pfb><d:/Program Files (x86)/texliv
-e/2025/texmf-dist/fonts/type1/public/lm/lmri7.pfb><d:/Program Files (x86)/texli
-ve/2025/texmf-dist/fonts/type1/public/lm/lmri8.pfb><d:/Program Files (x86)/texl
-ive/2025/texmf-dist/fonts/type1/public/lm/lmri9.pfb><d:/Program Files (x86)/tex
-live/2025/texmf-dist/fonts/type1/public/lm/lmro10.pfb><d:/Program Files (x86)/t
-exlive/2025/texmf-dist/fonts/type1/public/lm/lmro8.pfb><d:/Program Files (x86)/
-texlive/2025/texmf-dist/fonts/type1/public/lm/lmss10.pfb><d:/Program Files (x86
-)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmss12.pfb><d:/Program Files (x
-86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msam10.pfb><d:/
-Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols
-/msam5.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/a
-msfonts/symbols/msam7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts
-/type1/public/amsfonts/symbols/msbm10.pfb><d:/Program Files (x86)/texlive/2025/
-texmf-dist/fonts/type1/public/amsfonts/symbols/msbm7.pfb><d:/Program Files (x86
-)/texlive/2025/texmf-dist/fonts/type1/public/rsfs/rsfs10.pfb><d:/Program Files 
-(x86)/texlive/2025/texmf-dist/fonts/type1/public/rsfs/rsfs7.pfb><d:/Program Fil
-es (x86)/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><d:/P
-rogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/stmaryrd/stmary10
-.pfb>
-Output written on 二次量子化.pdf (857 pages, 7091368 bytes).
+simsun.ttc><c:/Windows/Fonts/simsun.ttc><c:/Windows/Fonts/simsun.ttc><d:/Progra
+m Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbsy10.pf
+b><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmbx10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmbx5.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/ty
+pe1/public/amsfonts/cm/cmbx7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dis
+t/fonts/type1/public/amsfonts/cm/cmex10.pfb><d:/Program Files (x86)/texlive/202
+5/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex7.pfb><d:/Program Files (x
+86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><d:/Progr
+am Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pf
+b><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/c
+m/cmmi5.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/
+amsfonts/cm/cmmi7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/typ
+e1/public/amsfonts/cm/cmmi9.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmmib10.pfb><d:/Program Files (x86)/texlive/202
+5/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmmib7.pfb><d:/Program Files (
+x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><d:/Progr
+am Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
+><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm
+/cmr5.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/am
+sfonts/cm/cmr6.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/
+public/amsfonts/cm/cmr7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fon
+ts/type1/public/amsfonts/cm/cmr8.pfb><d:/Program Files (x86)/texlive/2025/texmf
+-dist/fonts/type1/public/amsfonts/cm/cmr9.pfb><d:/Program Files (x86)/texlive/2
+025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><d:/Program Files (x86
+)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy5.pfb><d:/Program 
+Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><d
+:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cm
+sy7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsf
+onts/cm/cmsy9.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/p
+ublic/amsfonts/euler/eufb10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist
+/fonts/type1/public/amsfonts/euler/eufm10.pfb><d:/Program Files (x86)/texlive/2
+025/texmf-dist/fonts/type1/public/amsfonts/euler/eufm7.pfb><d:/Program Files (x
+86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx10.pfb><d:/Program Files 
+(x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><d:/Program File
+s (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx7.pfb><d:/Program Fil
+es (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbx9.pfb><d:/Program Fi
+les (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbxi10.pfb><d:/Program
+ Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmbxo10.pfb><d:/Prog
+ram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr10.pfb><d:/Pro
+gram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr12.pfb><d:/Pr
+ogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr17.pfb><d:/P
+rogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr5.pfb><d:/P
+rogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr7.pfb><d:/P
+rogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmr8.pfb><d:/P
+rogram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri10.pfb><d:
+/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri12.pfb><
+d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri7.pfb>
+<d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri8.pfb
+><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmri9.pf
+b><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro10.
+pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmro8
+.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lmss
+10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/lm/lm
+ss12.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/ams
+fonts/symbols/msam10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/
+type1/public/amsfonts/symbols/msam5.pfb><d:/Program Files (x86)/texlive/2025/te
+xmf-dist/fonts/type1/public/amsfonts/symbols/msam7.pfb><d:/Program Files (x86)/
+texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb><d:/Prog
+ram Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/symbols/msb
+m7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/rsfs/
+rsfs10.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/public/r
+sfs/rsfs7.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/type1/publi
+c/cm-super/sfrm1000.pfb><d:/Program Files (x86)/texlive/2025/texmf-dist/fonts/t
+ype1/public/stmaryrd/stmary10.pfb>
+Output written on 二次量子化.pdf (862 pages, 7113715 bytes).
 PDF statistics:
- 16951 PDF objects out of 18468 (max. 8388607)
- 15481 compressed objects within 155 object streams
- 5691 named destinations out of 6186 (max. 500000)
- 112771 words of extra memory for PDF output out of 128383 (max. 10000000)
+ 17021 PDF objects out of 18468 (max. 8388607)
+ 15544 compressed objects within 156 object streams
+ 5719 named destinations out of 6186 (max. 500000)
+ 112779 words of extra memory for PDF output out of 128383 (max. 10000000)
 
