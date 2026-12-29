@@ -46,7 +46,7 @@ which is hard to read, I didn't rearrange the entire codes.
    * AdS/CFT correspondence, Gravity/CMT duality
    * etc ...
    
-Highly concentrated on statistical,topological and geometrical properties of fields, and the anomalies rooted from quantum flucuation.
+Highly concentrated on statistical,topological and geometrical properties of fields, and the anomalies rooted from quantization.
 
 Generally focus on the statistical field theory, and little calculation of the scattering sections, so if more applications are needed, please refer to the real QFT textbooks.
 
@@ -99,9 +99,9 @@ Chapters of the appendix stays the same, with slight changes into the main text,
 
 Euler-Heisenberg effective theory in constant external electro-magnetic field, and associated low energtic photon theory.
 
-Introduction to equilibrum thermo field dynamics in energy picture, with application on fermionic systemes under second quantization formalism.
+Introduction to thermo field dynamics in energy picture, with application on fermionic and bosonic systemes under second quantization formalism.
 
-Appendix for time-dependent perturbation theory and adiabatic approximation, within the frame of parameter space-time fiber and horizontal lift. 
+Appendix for fiber bundles introductions, based on frame bundle analysis and the Lie Group review.
 
 
 Non equilibrum thermal field dynamics and the external thermo field coupling coming next.
