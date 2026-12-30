@@ -8727,7 +8727,7 @@ $$\hat{\vb{w}}(0)=\sum_{n^{}_0}\int \dyad{n^{}_0,\xi}{n^{}_0,\xi}\dd\xi,\quad \h
 我们也可以通过能量表象下的形式得到：
 $$\hat{\vb{w}}(t)=\sum_{n^{}_0}\int \dyad{n^{}_0,\xi,t}{n^{}_0,\xi,t}\dd\xi=\sum_{n^{}_0}\int \hat{\tau}(t)\dyad{n^{}_0,\xi}{n^{}_0,\xi}\hat{\tau}^\dagger(t)\dd\xi=\hat{\tau}(t)\hat{\vb{w}}(0)\hat{\tau}^\dagger(t).$$
 从上式可以直观的看到，实际上含时密度矩阵处于\textsl{Schrödinger}绘景，这和一般的二次量子化算符是不同的。这也就是为什么在第\ref{98ujo}节中，着重强调单粒子约化密度矩阵算符$\hat{\bm{\zeta}}^{(a)}\neq\hat{\vb{w}}$的原因，因为$\hat{\bm{\zeta}}^{(a)}$是可观测的，其在\textsl{Heisenberg}绘景中演化。因此对于初态的\textsl{Schrödinger}算符$\hat{f}$，其均值为
-\begin{equation}\expval{\hat{f}}(t)=\tr{\hat{f}(0)\hat{\vb{w}}(t)}=\tr{\hat{\vb{w}}(0)\hat{\tau}^\dagger(t)\hat{f}(0)\hat{\tau}(t)}=\tr{\hat{\vb{w}}(0)\hat{f}(t)},\end{equation}
+\begin{equation}\expval{\hat{f}}(t)=\tr{\hat{f}(0)\hat{\vb{w}}(t)}=\tr{\hat{\vb{w}}(0)\hat{\tau}^\dagger(t)\hat{f}(0)\hat{\tau}(t)}=\tr{\hat{\vb{w}}(0)\hat{f}(t)},\label{GEGyu67u}\end{equation}
 也就是说非平衡系统中，单个算符的均值在形式上，和平衡态的演化均值没有区别，只不过在平衡态中通过遍历定理将时间也平均了，因而最终的均值和时间无关。\\
 \\
 现在我们来考察\textsl{Green}函数，这是非平衡态和平衡态最主要的不同点。由于\textsl{Green}函数是在\textsl{Heisenberg}绘景中计算的，此时态不演化，因而我们依旧可以按零温场定义，比如对于实标量场有
@@ -14569,12 +14569,14 @@ $$h^{}_\omega=\varphi^{}_\omega x^{}_\omega=\varphi^{}_\omega \alpha^{}_\omega h
 \subsection{非相对论性热场动力学}
 \noindent 上面我们通过\textsl{SK}形式，分析了热场的线性响应理论，并看到其在计算时较为复杂，这是由于热态本质是混合态，我们需要同时处理量子均值和热统计均值。\\
 \\
-一个非常直接想法就是，既然零温场理论是完备的，且热\textsl{Wick}定理是\textsl{Wick}定理的热统计推广，那么不妨直接考察两个真空态之间的关系，并以此建立平衡热场理论。这就是\textbf{热场动力学 \textit{Thermo Field Dynamics}， \textit{TFD}}。(高橋康，梅澤博臣，1996)
+一个非常直接想法就是，既然零温场理论是完备的，且热\textsl{Wick}定理是\textsl{Wick}定理的热统计推广，那么不妨直接考察两个真空态之间的关系，并以此建立有限温度场理论。这就是\textbf{热场动力学 \textit{Thermo Field Dynamics}， \textit{TFD}}。(高橋康，梅澤博臣，1996)
 
 \subsubsection{粒子的热场动力学}
 \noindent 不失一般性的，我们从自由粒子开始，将热场的自由真空态记为$\ket{0,\beta}$，称为\textbf{自由热真空}。虽然这是真空态，但热统计效应依旧存在，也就是说它依旧是混合态，表现为零温能级态$\ket{n}$的线性组合
 \begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n},\quad f^{}_n(\beta)\in\mathbb C.\label{ERf45y00}\end{equation}
-其中能级态是归一化的$\braket{m}{n}=\delta^{}_{mn}$，注意$\ket{n}$也是自由态，同时我们将温度归结到系数$f^{}_n(\beta)$上。于是对于一个算符$\hat{A}$，其热真空均值为
+其中能级态是归一化的$\braket{m}{n}=\delta^{}_{mn}$，注意$\ket{n}$也是自由态，同时我们将温度归结到系数$f^{}_n(\beta)$上。对于一个算符$\hat{A}$，在零温场中可以形式化的，以对真空的内积表示其均值
+$$\expval{\hat{A}}=\mel**{0}{\hat{A}}{0},$$
+则在热场中，就可以将其\emph{定义}为热真空均值
 \begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{m,n}f^*_m(\beta)f^{}_n(\beta)\mel**{m}{\hat{A}}{n}.\end{equation}
 另一方面对于\emph{平衡热场}，按照正则系综此均值可以写为$\tr(\hat{\vb{w}}\hat{A})$，在热真空下按占有数态$\ket{n}$打开迹给出
 \begin{equation}\begin{aligned}\mel**{0,\beta}{\hat{A}}{0,\beta}&=\frac{1}{Z(\beta)}\tr(\exp(-\beta\hat{H})\hat{A})=\frac{1}{Z(\beta)}\sum_n\mel**{n}{\exp(-\beta\hat{H})\hat{A}}{n}\\&=\frac{1}{Z(\beta)}\sum_{m,n}\exp(-\beta E^{}_n)\mel**{m}{\hat{A}}{n}\delta^{}_{mn}.\end{aligned}\label{Ee31rf0}\end{equation}
@@ -14609,7 +14611,7 @@ $$C^*_{m^{}_1n}(\beta)C^{}_{m^{}_2n}(\beta)\mel**{m^{}_1,\tilde{n}}{\hat{A}}{m^{
 也就是说，在$m$和$n$交换了所属\textsl{Hilbert}空间后，矩阵元保持不变，唯一的可能性便是两个相同能级的双态$\ket{m,\tilde{m}}$。这样一来，线性叠加(\ref{Chernfg2})就写为
 \begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n,\tilde{n}},\quad f^{}_n(\beta)\in\mathbb C,\label{Cwqed840'}\end{equation}
 其中$f^{}_n(\beta)$和式(\ref{ERf45y00})中的系数是相同的，当然由于前文中的对称性，事实上它也可以看作$\ket{\tilde{n}}$的系数。于是$\mathscr H$中的算符$\hat{A}$的热真空均值为
-\begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m,\tilde{m}}{\hat{A}}{n,\tilde{n}},\label{Ebre59d}\end{equation}
+\begin{equation}\tr(\hat{\vb{w}}\hat{A})=\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m,\tilde{m}}{\hat{A}}{n,\tilde{n}},\label{Ebre59d}\end{equation}
 按照矩阵元(\ref{CVBqerf})打开得到
 $$\mel**{0,\beta}{\hat{A}}{0,\beta}=\sum_{mn}f^*_m(\beta)f^{}_n(\beta)\mel**{m}{\hat{A}}{n}\delta^{}_{mn}=\sum_nf^*_n(\beta)f^{}_n(\beta)\mel**{n}{\hat{A}}{n}.$$
 它和式(\ref{Ee31rf0})相等，从而矩阵元$\mel**{n}{\hat{A}}{n}$的系数给出
@@ -14668,7 +14670,7 @@ $$\mel**{m,\tilde{m}}{\hat{A}\otimes\hat{\tilde{B}}}{n,\tilde{n}}=\mel**{m,\tild
 \begin{equation}\hat{A}\otimes\hat{\tilde{B}}=\hat{B}^\dagger\otimes\hat{\tilde{A}}^\dagger=\widetilde{\qty(\hat{A}\otimes\hat{\tilde{B}})}.\end{equation}
 上述乘积算符是定义在$\mathscr H(\beta)$上的，因此这就是任意算符的热态条件，或者具体的写为
 \begin{equation}\mel**{0,\beta}{\hat{A}\otimes\hat{\tilde{B}}}{0,\beta}=\mel**{0,\beta}{\hat{B}^\dagger\otimes\hat{\tilde{A}}^\dagger}{0,\beta}.\label{C3ef0041}\end{equation}
-这样我们就得到任意算符在\textsl{TDF}形式下的表述，称为\textbf{高桥—梅泽构造}。在数学上，这等价于\textbf{\textsl{Tomita-Takesaki}模理论}(富田稔，1976，竹崎正道，1970)，此处简单叙述。在形式上，我们将双态写为矩阵形式$\vb{X}=\ket{m,\tilde{n}}=\dyad{m}{n}$，引入反酉映射
+这样我们就得到任意算符在\textsl{TFD}形式下的表述，称为\textbf{高桥—梅泽构造}。在数学上，这等价于\textbf{\textsl{Tomita-Takesaki}模理论}(富田稔，1976，竹崎正道，1970)，此处简单叙述。在形式上，我们将双态写为矩阵形式$\vb{X}=\ket{m,\tilde{n}}=\dyad{m}{n}$，引入反酉映射
 \begin{equation}J:\mathscr H(\beta)\to\mathscr H(\beta),\quad J(\vb{X})=\vb{X}^\dagger.\end{equation}
 对于$\text{End}(\mathscr H)$算符我们写出$A\vb{X}$，$\text{End}\qty(\tilde{\mathscr H})$算符我们写出$\vb{X}A^\dagger$，直接计算
 $$\qty(JAJ)\vb{X}=J\qty(A\vb{X}^\dagger)=\qty(A\vb{X}^\dagger)^\dagger=\vb{X}A^\dagger,$$
@@ -14684,7 +14686,7 @@ $$\qty(JAJ)\vb{X}=J\qty(A\vb{X}^\dagger)=\qty(A\vb{X}^\dagger)^\dagger=\vb{X}A^\
 $$\hat{A}\ket{n,\tilde{n}}=\frac{\tilde{f}^{}_n(\beta)}{f^{}_n(\beta)}\hat{\tilde{A}}^\dagger\ket{n,\tilde{n}}.$$
 暂时忽略式(\ref{esdsdf50})的约束，只要求$Z(\beta)=\tilde{Z}(\beta)$，在算符层面带入式(\ref{CVBergva})，上述分数给出
 $$\frac{\tilde{f}^{}_n(\beta)}{f^{}_n(\beta)}=\sqrt{\frac{\mel**{n}{\exp(-\beta\hat{\tilde{H}})}{n}}{\mel**{n}{\exp(-\beta\hat{H})}{n}}}=\mel**{n}{\exp(-\beta\qty(\hat{\tilde{H}}-\hat{H})/2)}{n}.$$
-引入两个反线性\textit{Hamiltonian}的差为
+引入两个反线性\textit{Hamiltonian}的差
 \begin{equation}\hat{H}(\beta)=\hat{H}-\hat{\tilde{H}},\label{OTH3r0}\end{equation}
 从而得到算符的作用
 \begin{equation}\hat{A}\ket{n,\tilde{n}}=\exp(\frac{\beta\hat{H}(\beta)}{2})\hat{\tilde{A}}^\dagger\ket{n,\tilde{n}}.\end{equation}
@@ -14699,34 +14701,64 @@ $$\begin{aligned}\mel**{0,\beta}{\hat{A}(t)\hat{B}\qty(t')}{0,\beta}&=\mel**{0,\
 这就是热平衡态的\textsl{KMS}条件(\ref{KNS];;GY})，其中算符均处于\textsl{Heisenberg}绘景。可以看到，在\textsl{TFD}形式下，\textsl{KMS}条件的推导是十分简单的，本质上这也是\textsl{TT}模理论的一个自然推论。因此我们强调，\textsl{TFD}形式是定义在平衡热场中的，符合模理论的算子代数。\\
 \\
 现在，我们处理非平衡\textsl{TFD}。在\textsl{CTP}形式中，非平衡的引入是因为统计矩阵的含时性导致的，而在\textsl{TFD}中，统计矩阵已被纳入系数$f^{}_n(\beta)$中。因此我们需要让该系数含时，再考虑基的含时性，叠加式(\ref{Cwqed840'})变为
-\begin{equation}\ket{0,\beta,t}=\sum_nf^{}_n(\beta,t)\ket{n(t),\tilde{n}(t)},\quad f^{}_n(\beta,t)\in\mathbb C.\end{equation}
+\begin{equation}\ket{0,\beta,t}=\sum_nf^{}_n(\beta,t)\ket{n(t),\tilde{n}(t)},\quad f^{}_n(\beta,t)\in\mathbb C.\label{WD32rf8}\end{equation}
 注意这里是实时理论，参考式(\ref{CVBergva})，一个简单的实数实现为，令温度随时间变化
 $$f^2_n(\beta,t)=\frac{1}{Z(\beta,t)}\exp(-\beta(t) E^{}_n).$$
+对于演化方程，可以引入两个含时\textit{Hamiltonian}算符$\hat{H}(t)$和$\hat{\tilde{H}}(t)$，能级基满足各自空间的\textsl{Schrödinger}方程
+$$i\pdv{t}\ket{n(t)}=\hat{H}(t)\ket{n(t)},\quad i\pdv{t}\hat{\tilde{\tau}}=\hat{\tilde{H}}(t)\hat{\tilde{\tau}}.$$
+这样，演化就可以用能量演化算符$\hat{\tau}(t)$表示，在各自空间中满足
+\begin{equation}i\pdv{t}\hat{\tau}=\hat{H}(t)\hat{\tau},\quad \ket{n(t)}=\hat{\tau}\ket{n};\quad i\pdv{t}\hat{\tilde{\tau}}=\hat{\tilde{H}}(t)\hat{\tilde{\tau}},\quad \ket{\tilde{n}(t)}=\hat{\tilde{\tau}}\ket{\tilde{n}},\end{equation}
+两个算符对易$\comm{\hat{\tau}}{\hat{\tilde{\tau}}}=0$，方程的解可以通过\textsl{Dyson}级数(\ref{Fduyg**-})表述 
+\begin{equation}\hat{\tau}(t)=\T\qty{\exp(-i\int^t_0\dd t'\hat{H}\qty(t'))},\quad \hat{\tilde{\tau}}(t)=\T\qty{\exp(-i\int^t_0\dd t'\hat{\tilde{H}}\qty(t'))}.\end{equation}
+按照定义，这两个\textit{Hamiltonian}在每一瞬时时刻满足系统的热态关系(\ref{CVfwrgb})，也就是可以按式(\ref{OTH3r0})，引入含时热\textit{Hamiltonian}算符$\hat{H}(\beta,t)$满足
+$$\mel**{0,\beta,t}{\hat{H}(t)-\hat{\tilde{H}}(t)}{0,\beta,t}=\mel**{0,\beta,t}{\hat{H}(\beta,t)}{0,\beta,t}=0.$$
+当然这不意味着$\hat{H}(\beta,t)\ket{0,\beta,t}=0$，因为真空态需要演化，具体方程请参考式(\ref{fe82DWEFG})，矩阵元为零只说明真空演化和初始态正交。\\
+\\
 为了利用\textsl{Heisenberg}绘景下的算符，我们考虑将真空热态用一个定态表示，对于平衡态可以写出
 $$\ket{0,\beta}=\sum_nf^{}_n(\beta)\qty(\vb{I}\ket{n})\otimes\qty(\tilde{\vb{I}}\ket{\tilde{n}})=\sum_{m,n}\qty{f^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}}}\delta^{}_{mn}\ket{n,\tilde{n}},$$
-不难验证必然有
-$$\ket{0,\beta}=\qty(\sum_mf^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}})\sum_n\ket{n,\tilde{n}}.$$
-于是我们可以定义一个热真空定态$\ket{\zeta}$和一个热演化算符$\hat{\varPi}(\beta,t)$
-\begin{equation}\ket{\zeta}=\sum_n\ket{n,\tilde{n}}\in\mathscr H(\beta),\quad \hat{\varPi}(\beta,t)=\sum_mf^{}_m(\beta,t)\dyad{m(t)}{m(t)}\otimes\dyad{\tilde{m}(t)}{\tilde{m}(t)}\in\text{End}\qty(\mathscr H(\beta)),\end{equation}
-基的演化可以用能量演化算符$\hat{\tau}(t)$表示，在各自空间中满足
-\begin{equation}-i\pdv{t}\hat{\tau}=\hat{H}(t)\hat{\tau},\quad \ket{n(t)}=\hat{\tau}\ket{n};\quad i\pdv{t}\hat{\tilde{\tau}}=\hat{\tilde{H}}(t)\hat{\tilde{\tau}},\quad \ket{\tilde{n}(t)}=\hat{\tilde{\tau}}\ket{\tilde{n}}.\end{equation}
-方程的解可以通过\textsl{Dyson}级数(\ref{Fduyg**-})表述，也就是 
-\begin{equation}\hat{\tau}(t)=\T\qty{\exp(-i\int^t_0\dd t'\hat{\tilde{H}}\qty(t'))},\quad \hat{\tilde{\tau}}(t)=\T\qty{\exp(-i\int^t_0\dd t'\hat{\tilde{H}}\qty(t'))}.\end{equation}
-按照定义，这两个\textit{Hamiltonian}在每一瞬时时刻系统满足热态关系(\ref{CVfwrgb})，也就是可以按式(\ref{OTH3r0})，引入含时热\textit{Hamiltonian}算符$\hat{H}(\beta,t)$满足
-$$\mel**{0,\beta,t}{\hat{H}(t)-\hat{\tilde{H}}(t)}{0,\beta,t}=\mel**{0,\beta,t}{\hat{H}(\beta,t)}{0,\beta,t}=0.$$
-但对于热真空态$\ket{0,\beta,t}$的演化方程，它依旧由\textsl{Schrödinger}方程确定，也就是
-\begin{equation}i\pdv{t}\ket{0,\beta,t}=\hat{H}(\beta,t)\ket{0,\beta,t}.\end{equation}
-这样，我们得到含时热真空态
-\begin{equation}\ket{0,\beta,t}=\hat{\varPi}(\beta,t)\ket{\zeta}.\end{equation}
-在此形式下，任意算符$\hat{A}$的变化和\textsl{Heisenberg}绘景一样，无论是否是热态均为
-\begin{equation}\hat{A}(t)=\hat{\varPi}^\dagger(\beta,t)\hat{A}\hat{\varPi}(\beta,t)\in\text{End}\qty(\mathscr H(\beta)).\end{equation}
-注意，最终的算符必然是在热态空间中的，只是对于单侧算符，另一侧的算符中不包含矩阵元。这样对于来自两侧各自的算符，我们就得到两个定义在热态空间中的演化算符，分别对应\textsl{CTP}形式中正反支上的算符，但此处时间方向是相同的。于是关联函数就可以定义为
-$$C^{++}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{A}(t)\hat{B}\qty(t')}}{\zeta},\quad C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{A}(t)\hat{\tilde{B}}\qty(t')}}{\zeta},\quad\cdots.$$
-
-
-
-
-
+不难验证我们必然有
+\begin{equation}\ket{0,\beta}=\qty(\sum_mf^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}})\sum_n\ket{n,\tilde{n}}=\hat{\varPi}(\beta)\ket{\zeta},\end{equation}
+其中的\textbf{热定态}$\ket{\zeta}$和\textbf{热变换算符}$\hat{\varPi}(\beta)$定义为
+\begin{equation}\ket{\zeta}=\sum_n\ket{n,\tilde{n}}\in\mathscr H(\beta),\quad \hat{\varPi}(\beta)=\sum_mf^{}_m(\beta)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}}\in\text{End}\qty(\mathscr H(\beta)).\end{equation}
+对于非平衡的含时情形，若我们依旧希望用热定态表示热真空，算符$\hat{\varPi}(\beta)$中除了系数要含时$f^{}_m(\beta,t)$，密度矩阵也应含时$\dyad{m(t)}{m(t)}$。但这样一来，我们就无法回到定义(\ref{WD32rf8})，读者可以自行验证
+$$\qty(\sum_mf^{}_m(\beta)\dyad{m(t)}{m(t)}\otimes\dyad{\tilde{m(t)}}{\tilde{m(t)}})\sum_n\ket{n,\tilde{n}}\neq \sum_nf^{}_n(\beta,t)\ket{n(t),\tilde{n}(t)}.$$
+这本质上是因为，密度矩阵$\dyad{m(t)}{m(t)}$不能描述态的演化，它对不同定态的矩阵元是零。为此不妨转换视角，将基态的含时性提出，将含时双态以热定态$\ket{\zeta}$表示
+\begin{equation}\sum_n\ket{n(t),\tilde{n}(t)}=\hat{\tau}(t)\hat{\tilde{\tau}}(t)\ket{\zeta}\implies \ket{0,\beta,t}=\hat{\tau}(t)\hat{\tilde{\tau}}(t)\sum_nf^{}_n(\beta,t)\ket{n,\tilde{n}}.\end{equation}
+在此定态基空间中，算符$\hat{\varPi}(\beta,t)$对时间的依赖只体现在系数上
+\begin{equation}\hat{\varPi}(\beta,t)=\sum_mf^{}_m(\beta,t)\dyad{m}{m}\otimes\dyad{\tilde{m}}{\tilde{m}}\in\text{End}\qty(\mathscr H(\beta)),\end{equation}
+基态算符作用在$\ket{\zeta}$和平衡态一样，这样我们就从平衡态直接得到含时热真空
+\begin{equation}\ket{0,\beta,t}=\hat{\varPi}(\beta,t)\hat{\tau}(t)\hat{\tilde{\tau}}(t)\ket{\zeta}.\label{YON345gdf}\end{equation}
+或者参考演化算符，我们用一个简单的符号表示该变换
+\begin{equation}\ket{0,\beta,t}=\hat{\Upsilon}(\beta,t)\ket{\zeta},\quad\hat{\Upsilon}(\beta,t)=\hat{\varPi}(\beta,t)\hat{\tau}(t)\hat{\tilde{\tau}}(t).\end{equation}
+注意到概率归一化给出$\sum \abs{f^{}_n}^2=1$，因此我们得到
+\begin{equation}\mel**{\zeta}{\hat{\varPi}^\dagger(\beta,t)\hat{\varPi}(\beta,t)}{\zeta}=1.\end{equation}
+还是需要强调，热定态的归一化为$\braket{\zeta}{\zeta}=\sum 1\to\infty$，其处理需要截断或者正规化，当然这在物理上并不重要，因为具体计算时这只会作为分母被约掉。为了将$\ket{0,\beta,t}$用\textsl{Schrödinger}绘景表示，我们写出其时间导数
+$$\pdv{t}\ket{0,\beta,t}=\qty[\pdv{t}\hat{\Upsilon}(\beta,t)]\ket{\zeta}=\qty[\pdv{t}\hat{\Upsilon}(\beta,t)]\hat{\Upsilon}^{-1}(\beta,t)\ket{0,\beta,t},$$
+从而\textsl{Schrödinger}方程为
+\begin{equation}i\pdv{t}\ket{0,\beta,t}=\hat{H}^{}_{heat}(t)\ket{0,\beta,t},\quad \hat{H}^{}_{heat}(t)=i\qty[\pdv{t}\hat{\Upsilon}(\beta,t)]\hat{\Upsilon}^{-1}(\beta,t).\label{fe82DWEFG}\end{equation}
+于是可以认为，式(\ref{YON345gdf})确定了绘景变换，但由于$\hat{\varPi}(\beta,t)$非\textit{Hermitian}
+$$\hat{\varPi}^\dagger(\beta,t)\neq	 \hat{\varPi}^{-1}(\beta,t),$$
+因此这并非严格的\textsl{Heisenberg}绘景，但在形式上我们可以使用此理解。同时不难计算，在此\textit{Hamiltonian}中有$\hat{H}^{}_{heat}(t)\sim \hat{H}(t)+\hat{\tilde{H}}(t)$，它和$\hat{H}(\beta,t)$无关。这是合理的，因为双态是线性张量积，代数层面上必然是相加而非相减。\\
+\\
+在上述形式下，任意算符$\hat{A}$的变化和\textsl{Heisenberg}绘景一样，无论是否对于热态空间均为
+\begin{equation}\hat{A}(t)=\hat{\Upsilon}^\dagger(\beta,t)\hat{A}\hat{\Upsilon}(\beta,t)\in\text{End}\qty(\mathscr H(\beta)).\end{equation}
+现在计算物理可观测量$\hat{A}\in\hat{\mathcal O}(\mathscr H)$的统计均值，此时密度矩阵为
+$$\hat{\vb{w}}(t)=\sum_nf^2_n(\beta,t)\dyad{n(t)}{n(t)},$$
+按照式(\ref{GEGyu67u})我们写出
+$$\expval{\hat{A}}(t)=\tr{\hat{\vb{w}}(t)\hat{A}(0)}=\sum_nf^2_n(\beta,t)\mel**{n(t)}{\hat{A}}{n(t)}\delta^{}_{nn}=\sum_nf^2_n(\beta,t)\mel**{n}{\hat{\tau}^\dagger\hat{A}\hat{\tau}}{n}\mel**{\tilde{n}}{\hat{\tilde{\tau}}^\dagger\hat{\tilde{\tau}}}{\tilde{n}},$$
+计算后不难得到
+\begin{equation}\expval{\hat{A}}(t)=\mel**{\zeta}{\qty[\hat{\tilde{\tau}}^\dagger\hat{\tau}^\dagger\hat{\varPi}^\dagger(\beta,t)]\hat{A}\qty[\hat{\varPi}(\beta,t)\hat{\tau}\hat{\tilde{\tau}}]}{\zeta}=\mel**{0,\beta,t}{\hat{A}\otimes\vb{I}}{0,\beta,t}.\end{equation}
+可见，这和式(\ref{Ebre59d})在结构上是一样的，它将热均值解释为关于热真空的内积。当然，上述公式也可以写为
+\begin{equation}\expval{\hat{A}}(t)=\mel**{\zeta}{\hat{\Upsilon}^\dagger(\beta,t)\hat{A}\hat{\Upsilon}(\beta,t)}{\zeta}=\mel**{\zeta}{\hat{A}(t)}{\zeta}.\label{BNeryh587}\end{equation}
+它和零温场的均值$\expval{\hat{A}}=\mel**{0}{\hat{A}}{0}$在形式上更匹配，都是关于定态的内积。这样对于来自两侧各自的算符，我们就得到两个定义在热态空间中的演化算符
+$$\hat{A}^{}_L(t)=\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat{A}\otimes\vb{I})\hat{\Upsilon}(\beta,t),\quad \hat{A}^{}_R(t)=\hat{\Upsilon}^\dagger(\beta,t)\qty(\vb{I}\otimes\hat{A})\hat{\Upsilon}(\beta,t),$$
+分别对应\textsl{CTP}形式中正反支上的算符，但此处时间方向是相同的。不妨令$\ket{\tilde{n}}$代表反向支，于是关联函数按式(\ref{BNeryh587})就可以定义为
+\begin{equation}C^{++}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{A}(t)\hat{B}\qty(t')}}{\zeta},\quad C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{A}(t)\hat{\tilde{B}}\qty(t')}}{\zeta},\quad\cdots,\end{equation}
+具体写出为
+$$C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat{A}\otimes\vb{I})\hat{\Upsilon}(\beta,t)\hat{\Upsilon}^\dagger\qty(\beta,t')\qty(\vb{I}\otimes\hat{\tilde{B}})\hat{\Upsilon}\qty(\beta,t')}}{\zeta}.$$
+注意算符$\hat{\Upsilon}(\beta,t)$是不对易的，这一点由$\hat{\varPi}(\beta,t)$的非\textit{Hermitian}导致，因此上述的时序乘积是严格定义的。这样，我们就重新得到\textsl{SK}形式，但在代数计算层面更加简单。\\
+\\
+上述就是热场动力学的基本框架，我们在能量表象下，详细的介绍了平衡态和非平衡态的情形。可以看到，它在代数层面是十分清晰的，并且将态加倍的思想使得统计性质能直接反映到系统上，而不需要经过密度矩阵$\hat{\vb{w}}$。最重要的是，它提供了一种直观的，理解\textsl{CTP}中正反分支来源的视角，为后续复杂系统的处理奠定简洁的代数基础。
 
 
 \subsubsection{费米子的热场动力学}
