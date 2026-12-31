@@ -14648,12 +14648,18 @@ $$\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\mathcal L\qty{\exp(i\varphi^{}_n)\ket{
 $$\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\mathcal A\qty{\exp(i\varphi^{}_n)\ket{n}}=\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\qty{\exp(-i\varphi^{}_n)\ket{\tilde{n}}}=\ket{n,\tilde{n}}.$$
 可见在反线性下相位相消，因此一般而言，我们将飘号定义为一个反线性变换
 \begin{equation}\widetilde{(\cdot)}=\mathcal A:\mathscr H\to\tilde{\mathscr H},\quad \widetilde{a\ket{n}}=a^*\ket{\tilde{n}}.\label{Sswwe23rg88**}\end{equation}
-这样飘号空间$\tilde{\mathscr H}$就是$\mathscr H$的共轭，我们将会在二次量子化表述下，通过\textsl{Bogoliubov}变换从算符层面验证这一结论。\\
+这样飘号空间$\tilde{\mathscr H}$就是$\mathscr H$的共轭，我们将会在二次量子化表述下，通过\textsl{Bogoliubov}变换从算符层面验证这一结论。同时对于双重映射，我们定义
+\begin{equation}\widetilde{(\cdot)}\,:\tilde{\mathscr H}\to\mathscr H,\quad \widetilde{a\ket{\tilde{n}}}=a^*\ket{n},\end{equation}
+则我们不难看到双重飘号给出恒等变换
+\begin{equation}\widetilde{\widetilde{(\cdot)}}=\text{id}^{}_{\mathscr H}:\mathscr H\to\mathscr H.\label{122RVWG}\end{equation}
+这是\emph{定义而来的}，当然也可以定义双飘号空间为原空间的反线性对偶，只是在代数层面，这是最简洁的，这也符合对偶的代数性质。\\
 \\
 类似的，飘号也可诱导了空间$\mathscr H$和空间$\tilde{\mathscr H}$上算符之间的映射，考虑到式(\ref{Sswwe23rg88**})给出的反线性变换约束，我们必然有
 \begin{equation}\widetilde{(\cdot)}\,:\text{End}(\mathscr H)\to\text{End}\qty(\tilde{\mathscr H}),\quad \tilde{\hat{A}}=\hat{\tilde{A}}^\dagger.\end{equation}
 这是容易验证的，因为反线性变换要求矩阵元共轭
 \begin{equation}\widetilde{\mel**{m}{\hat{A}}{n}}=A^*_{nm}=\mel**{\tilde{m}}{\hat{\tilde{A}}^\dagger}{\tilde{n}}.\end{equation}
+同时按照态的双重映射给出恒定的定义(\ref{122RVWG})，对于算符不难得到
+\begin{equation}\tilde{\tilde{\hat{A}}}=\hat{A}\iff \widetilde{\widetilde{(\cdot)}}=\text{id}^{}_{\text{End}(\mathscr H)}.\label{123hRVWG}\end{equation}
 一般对于非\textit{Hermitian}算符，我们暂时无法将其推广到热态空间中，但对于可观测算符，由于$\hat{\tilde{A}}^\dagger=\hat{\tilde{A}}$，其线性性使得我们可以简单的放到热态上，定义为
 \begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H(\beta))\to\hat{\mathcal O}\qty(\tilde{\mathscr H}(\beta)),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\end{equation}
 再回到热态关系(\ref{CVfwrgb})，考虑转置共轭$\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}$，取变换给出
@@ -14758,8 +14764,7 @@ $$\hat{A}^{}_L(t)=\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat{A}\otimes\vb{I})\hat{
 $$C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat{A}\otimes\vb{I})\hat{\Upsilon}(\beta,t)\hat{\Upsilon}^\dagger\qty(\beta,t')\qty(\vb{I}\otimes\hat{\tilde{B}})\hat{\Upsilon}\qty(\beta,t')}}{\zeta}.$$
 注意算符$\hat{\Upsilon}(\beta,t)$是不对易的，这一点由$\hat{\varPi}(\beta,t)$的非\textit{Hermitian}导致，因此上述的时序乘积是严格定义的。这样，我们就重新得到\textsl{SK}形式，但在代数计算层面更加简单。\\
 \\
-上述就是热场动力学的基本框架，我们在能量表象下，详细的介绍了平衡态和非平衡态的情形。可以看到，它在代数层面是十分清晰的，并且将态加倍的思想使得统计性质能直接反映到系统上，而不需要经过密度矩阵$\hat{\vb{w}}$。最重要的是，它提供了一种直观的，理解\textsl{CTP}中正反分支来源的视角，为后续复杂系统的处理奠定简洁的代数基础。
-
+上述就是热场动力学的基本框架，我们在能量表象下，详细的介绍了平衡态和非平衡态的情形。可以看到，它在代数层面是十分清晰的，并且将态加倍的思想使得统计性质能直接反映到系统上，而不需要经过密度矩阵$\hat{\vb{w}}$。最重要的是，它提供了一种直观的，理解\textsl{CTP}中正反分支来源的视角，为复杂系统的处理奠定简洁的代数基础。
 
 \subsubsection{费米子的热场动力学}
 \noindent 现在我们考察二次量子化表述，方便起见，占有数态空间依旧记为$\mathscr H$，先从自由费米子开始。\\
@@ -14803,7 +14808,7 @@ $$\begin{aligned}&\ket{0,\beta}=\cos\theta(\beta)\ket{0,\tilde{0}}+\sin\theta(\b
 则我们就得到自由热真空和零温双真空的转换
 \begin{equation}\ket{0,\beta}=\hat{U}(\beta)\ket{0,\tilde{0}},\quad \hat{U}(\beta)=\exp(-i\hat{X}(\theta)).\end{equation}
 其中$\theta(\beta)$由式(\ref{VBTYUJI40})确定，称$\hat{U}(\beta)$为\textbf{热转换算符}，这是幺正的
-$$\hat{U}^\dagger=\exp(i\hat{X}^\dagger)=\exp(i\hat{X})=\hat{U}^{-1}.$$
+$$\hat{U}^\dagger(\beta)=\exp(i\hat{X}^\dagger(\theta))=\exp(i\hat{X}(\theta))=\hat{U}^{-1}(\beta).$$
 这样，我们就确定了以自由零温双真空表示的自由热真空，它使得我们可以直接从已知的零温自由场，通过加倍真空态并作用$\hat{U}(\beta)$直接得到热场。并且由于零温自由场是时空演化的，因此\textsl{TFD}也直接给出非平衡的演化热场，这比\textsl{CTP}形式要直接的多。\\
 \\
 既然零温态可以通过$\hat{U}(\beta)$给出热态，那自然算符也可以变换。参考绘景变换，我们将$\hat{U}(\beta)$类比演化算符，对于$\mathscr H$上的任意算符$\hat{A}$做变换
