@@ -347,7 +347,7 @@ $$f^{(2)}_{ab,ijkl}=\mel**{i^{}_a,j^{}_b}{\hat{f}^{(2)}_a}{k^{}_a,l^{}_b}=f^{(2)
 \begin{equation}\mel**{N^{}_{\mu}}{\hat F^{(2)}}{N^{}_{\mu}}=f^{(2)}_{ijkl}\sqrt{N^{}_iN^{}_jN^{}_kN^{}_l},\end{equation}
 这里省略粒子号下标$a$了。总之，根据此方法可以构造任意的物理量算符$\hat F^{(n)}$，直至包含所有粒子$\hat F^{(N)}$，并且可以完全用占有数态及其矩阵元来描述。
 
-\subsection{可变占有数算符}
+\subsection{可变占有数算符}\label{13ffrFG}
 
 \noindent 现在来正式推广产生和湮灭算符。回顾到谐振子系统的这两个算符，定义玻色子系统相对应的\textbf{占有数算符 \textit{Occupation Operator}}为：
 \begin{itemize}\item\textbf{产生算符 \textit{Creation}}：$\hat{c}^{\dagger}$\begin{equation}\hat{c}^{\dagger}_i\ket{N^{}_1, N^{}_2,\ldots,N^{}_i,\ldots\ldots}=\sqrt{N^{}_i+1}\ket{N^{}_1,\ldots,N^{}_i+1,\ldots\ldots}, \label{crea}\end{equation}
@@ -14571,7 +14571,7 @@ $$h^{}_\omega=\varphi^{}_\omega x^{}_\omega=\varphi^{}_\omega \alpha^{}_\omega h
 \\
 一个非常直接想法就是，既然零温场理论是完备的，且热\textsl{Wick}定理是\textsl{Wick}定理的热统计推广，那么不妨直接考察两个真空态之间的关系，并以此建立有限温度场理论。这就是\textbf{热场动力学 \textit{Thermo Field Dynamics}， \textit{TFD}}。(高橋康，梅澤博臣，1996)
 
-\subsubsection{粒子的热场动力学}
+\subsubsection{自由粒子的热场动力学}\label{WVhV5y53}
 \noindent 不失一般性的，我们从自由粒子开始，将热场的自由真空态记为$\ket{0,\beta}$，称为\textbf{自由热真空}。虽然这是真空态，但热统计效应依旧存在，也就是说它依旧是混合态，表现为零温能级态$\ket{n}$的线性组合
 \begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n},\quad f^{}_n(\beta)\in\mathbb C.\label{ERf45y00}\end{equation}
 其中能级态是归一化的$\braket{m}{n}=\delta^{}_{mn}$，注意$\ket{n}$也是自由态，同时我们将温度归结到系数$f^{}_n(\beta)$上。对于一个算符$\hat{A}$，在零温场中可以形式化的，以对真空的内积表示其均值
@@ -14651,17 +14651,17 @@ $$\qty{\exp(i\varphi^{}_n)\ket{n}}\otimes\mathcal A\qty{\exp(i\varphi^{}_n)\ket{
 这样飘号空间$\tilde{\mathscr H}$就是$\mathscr H$的共轭，我们将会在二次量子化表述下，通过\textsl{Bogoliubov}变换从算符层面验证这一结论。同时对于双重映射，我们定义
 \begin{equation}\widetilde{(\cdot)}\,:\tilde{\mathscr H}\to\mathscr H,\quad \widetilde{a\ket{\tilde{n}}}=a^*\ket{n},\end{equation}
 则我们不难看到双重飘号给出恒等变换
-\begin{equation}\widetilde{\widetilde{(\cdot)}}=\text{id}^{}_{\mathscr H}:\mathscr H\to\mathscr H.\label{122RVWG}\end{equation}
+\begin{equation}\widetilde{\widetilde{(\cdot)}}=\text{id}^{}_{\mathscr H}:\mathscr H\to\mathscr H.\label{Cfertg4g5}\end{equation}
 这是\emph{定义而来的}，当然也可以定义双飘号空间为原空间的反线性对偶，只是在代数层面，这是最简洁的，这也符合对偶的代数性质。\\
 \\
 类似的，飘号也可诱导了空间$\mathscr H$和空间$\tilde{\mathscr H}$上算符之间的映射，考虑到式(\ref{Sswwe23rg88**})给出的反线性变换约束，我们必然有
-\begin{equation}\widetilde{(\cdot)}\,:\text{End}(\mathscr H)\to\text{End}\qty(\tilde{\mathscr H}),\quad \tilde{\hat{A}}=\hat{\tilde{A}}^\dagger.\end{equation}
+\begin{equation}\widetilde{(\cdot)}\,:\text{End}(\mathscr H)\to\text{End}\qty(\tilde{\mathscr H}),\quad \tilde{\hat{A}}=\hat{\tilde{A}}^\dagger.\label{Vv3t45th0}\end{equation}
 这是容易验证的，因为反线性变换要求矩阵元共轭
 \begin{equation}\widetilde{\mel**{m}{\hat{A}}{n}}=A^*_{nm}=\mel**{\tilde{m}}{\hat{\tilde{A}}^\dagger}{\tilde{n}}.\end{equation}
 同时按照态的双重映射给出恒定的定义(\ref{122RVWG})，对于算符不难得到
 \begin{equation}\tilde{\tilde{\hat{A}}}=\hat{A}\iff \widetilde{\widetilde{(\cdot)}}=\text{id}^{}_{\text{End}(\mathscr H)}.\label{123hRVWG}\end{equation}
 一般对于非\textit{Hermitian}算符，我们暂时无法将其推广到热态空间中，但对于可观测算符，由于$\hat{\tilde{A}}^\dagger=\hat{\tilde{A}}$，其线性性使得我们可以简单的放到热态上，定义为
-\begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H(\beta))\to\hat{\mathcal O}\qty(\tilde{\mathscr H}(\beta)),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\end{equation}
+\begin{equation}\widetilde{(\cdot)}\,:\hat{\mathcal O}(\mathscr H(\beta))\to\hat{\mathcal O}\qty(\tilde{\mathscr H}(\beta)),\quad \widetilde{\qty(\hat{A}\ket{m,\tilde{n}})}=\hat{\tilde{A}}\ket{m,\tilde{n}}.\label{WEfg34TGH}\end{equation}
 再回到热态关系(\ref{CVfwrgb})，考虑转置共轭$\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}$，取变换给出
 $$\widetilde{\mel**{0,\beta}{\hat{A}^\dagger}{0,\beta}}=\mel**{0,\beta}{\widetilde{\hat{A}^\dagger}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{A}}^\dagger}{0,\beta}.$$
 它们都作用在$\tilde{\mathscr H}$上，也就是说，我们得到它和转置共轭对易
@@ -14766,10 +14766,10 @@ $$C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat
 \\
 上述就是热场动力学的基本框架，我们在能量表象下，详细的介绍了平衡态和非平衡态的情形。可以看到，它在代数层面是十分清晰的，并且将态加倍的思想使得统计性质能直接反映到系统上，而不需要经过密度矩阵$\hat{\vb{w}}$。最重要的是，它提供了一种直观的，理解\textsl{CTP}中正反分支来源的视角，为复杂系统的处理奠定简洁的代数基础。
 
-\subsubsection{费米子的热场动力学}
-\noindent 现在我们考察二次量子化表述，方便起见，占有数态空间依旧记为$\mathscr H$，先从自由费米子开始。\\
+\subsubsection{全同粒子的平衡态系统}
+\noindent 现在我们考察全同粒子系统的，\textsl{TFD}二次量子化表述，方便起见，物理占有数态空间依旧记为$\mathscr H$，加倍态的空间为$\tilde{\mathscr H}$。不失一般性的，我们先从自由平衡费米子开始。\\
 \\
-假设系统只有一个费米子，则自由双态共有四个，我们假设它们是单位正交的，正交性按式(\ref{CVVBtrf})定义。由式(\ref{Zxdg32df})写出热态空间
+假设系统处于一个确定的能级，则对于费米占有数态而言，自由双态共有四个，我们假设它们是单位正交的，正交性按式(\ref{CVVBtrf})定义。由式(\ref{Zxdg32df})写出热态空间
 \begin{equation}\mathscr H(\beta)=\text{Span}\qty{\ket{0,\tilde{0}},\ket{0,\tilde{1}},\ket{1,\tilde{0}},\ket{1,\tilde{1}}},\quad \braket{i,\tilde{m}}{j,\tilde{n}}=\delta^{}_{ij}\delta^{}_{mn}.\label{Raf35h0}\end{equation}
 这样自由热真空由式(\ref{Cwqed840'})给出
 \begin{equation}\ket{0,\beta}=\sum_nf^{}_n(\beta)\ket{n,\tilde{n}}=f^{}_0(\beta)\ket{0,\tilde{0}}+f^{}_1(\beta)\ket{1,\tilde{1}},\quad f^{}_0(\beta),f^{}_1(\beta)\in\mathbb R.\end{equation}
@@ -14779,9 +14779,9 @@ $$C^{+-}\qty(t,t')=\mel**{\zeta}{\T\qty{\hat{\Upsilon}^\dagger(\beta,t)\qty(\hat
 \begin{equation}\hat{\tilde{a}}^\dagger\ket{m,\tilde{n}}=\sqrt{n+1}\ket{m,\widetilde{n+1}},\quad\hat{\tilde{a}}\ket{m,\tilde{n}}=\sqrt{n}\ket{m,\widetilde{n-1}},\end{equation}
 并满足
 \begin{equation}\comm{\hat{\tilde{a}}}{\hat{\tilde{a}}^\dagger}^{}_+=1,\quad \comm{\hat{\tilde{a}}}{\hat{\tilde{b}}}^{}_+=\comm{\hat{\tilde{a}}^\dagger}{\hat{\tilde{b}}^\dagger}^{}_+=0.\end{equation}
-对于自由场，我们选择最简单的谐振子模型，按式(\ref{osci})取重整化后引入，它是已对角化的，注意现在有两个\textit{Hamiltonian}算符
-\begin{equation}\hat{H}=\omega\hat{a}^\dagger\hat{a},\quad \hat{\tilde{H}}=\omega\hat{\tilde{a}}^\dagger\hat{\tilde{a}}.\end{equation}
-当然频率$\omega$是相同的，这是系统的固有特性。现在计算占有数$\hat{n}$，对于单个费米子我们希望其在真空中给出\textsl{FD}分布，无相互作用使得化学势$\mu=0$，我们写出
+对于自由场，我们选择最简单的谐振子模型，令固定能级为$\omega$。按式(\ref{osci})取重整化后引入，它是已对角化的，注意现在有两个\textit{Hamiltonian}算符
+\begin{equation}\hat{H}=\omega\hat{a}^\dagger\hat{a},\quad \hat{\tilde{H}}=\omega\hat{\tilde{a}}^\dagger\hat{\tilde{a}}.\label{QtyE23RFc}\end{equation}
+当然频率$\omega$是相同的，这是系统的固有特性。现在计算占有数$\hat{n}$，对于费米子我们希望在热真空中给出\textsl{FD}分布，无相互作用使得化学势$\mu=0$，我们写出
 $$\frac{1}{\exp(\beta\omega)+1}=\mel**{0,\beta}{\hat{a}^\dagger\hat{a}}{0,\beta}=\abs{f^{}_1(\beta)}^2\mel**{1,\tilde{1}}{\hat{n}}{1,\tilde{1}}=\abs{f^{}_1(\beta)}^2.$$
 按照热态公式，我们有$\mel**{0,\beta}{\hat{\tilde{n}}}{0,\beta}=\abs{f^{}_1(\beta)}^2=\qty{\exp(\beta\omega)+1}^{-1}$，这是合理的，因为$\mathscr H$和$\tilde{\mathscr H}$属于同一个费米系统，自然统计相同。因此，我们也不妨假设，两个\textsl{Hilbert}空间的占有数算符反对易
 \begin{equation}\comm{\hat{\tilde{a}}^\dagger}{\hat{a}^\dagger}^{}_+=\comm{\hat{\tilde{a}}^\dagger}{\hat{a}^\dagger}^{}_+=\comm{\hat{\tilde{a}}}{\hat{a}^\dagger}^{}_+=\comm{\hat{\tilde{a}}^\dagger}{\hat{a}}^{}_+=0.\label{Fcegebb}\end{equation}
@@ -14793,7 +14793,7 @@ $$\frac{1}{\exp(\beta\omega)+1}=\mel**{0,\beta}{\hat{a}^\dagger\hat{a}}{0,\beta}
 \begin{equation}\ket{0,\beta}=\frac{1}{\sqrt{\exp(\beta\omega)+1}}\qty(\exp(\beta\omega/2)\ket{0,\tilde{0}}+\ket{1,\tilde{1}}).\label{Cqed2de==f}\end{equation}
 由于归一化(\ref{qDGgtt})是三角式，因此不妨令系数为
 \begin{equation}f^{}_0(\beta)=\cos\theta(\beta)=\frac{1}{\sqrt{\exp(-\beta\omega)+1}},\quad f^{}_1(\beta)=\sin\theta(\beta)=\frac{\exp(-\beta\omega/2)}{\sqrt{\exp(-\beta\omega)+1}}\label{VBTYUJI40},\end{equation}
-其中角度$\theta(\beta)$依赖于温度。注意到$\ket{1,\tilde{1}}=\hat{a}^\dagger\hat{\tilde{a}}^\dagger\ket{0,\tilde{0}}$，以及关系
+其中角度$\theta(\beta)$依赖于温度，称为\textbf{热角度}。注意到$\ket{1,\tilde{1}}=\hat{a}^\dagger\hat{\tilde{a}}^\dagger\ket{0,\tilde{0}}$，以及关系
 $$\hat{\tilde{a}}\hat{a}\hat{a}^\dagger\hat{\tilde{a}}^\dagger\ket{0,\tilde{0}}=\hat{\tilde{a}}\hat{a}\ket{1,\tilde{1}}=-\ket{0,\tilde{0}},\quad \qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger)^{n+1}\ket{0,\tilde{0}}=0,\quad \cdots,$$
 我们可以得到以下关系
 \begin{equation}\begin{aligned}&\qty(\hat{\tilde{a}}\hat{a}-\hat{a}^\dagger\hat{\tilde{a}}^\dagger)^{2n}\ket{0,\tilde{0}}=(-1)^n\ket{0,\tilde{0}};\\&\qty(\hat{\tilde{a}}\hat{a}-\hat{a}^\dagger\hat{\tilde{a}}^\dagger)^{2n+1}\ket{0,\tilde{0}}=(-1)^{n+1}\ket{1,\tilde{1}}.\end{aligned}\label{Jiadfge}\end{equation}
@@ -14806,13 +14806,13 @@ $$\begin{aligned}&\ket{0,\beta}=\cos\theta(\beta)\ket{0,\tilde{0}}+\sin\theta(\b
 这个级数的收敛性此处不证明，读者可以参考\cite{xURFgmm}。当然目前这是指数衰减的，为了得到一个幺正算符，我们引入一个\textit{Hermitian}算符
 \begin{equation}\hat{X}(\theta)=-i\theta(\beta)\qty(\hat{\tilde{a}}\hat{a}-\hat{a}^\dagger\hat{\tilde{a}}^\dagger)=\hat{X}^\dagger(\theta),\end{equation}
 则我们就得到自由热真空和零温双真空的转换
-\begin{equation}\ket{0,\beta}=\hat{U}(\beta)\ket{0,\tilde{0}},\quad \hat{U}(\beta)=\exp(-i\hat{X}(\theta)).\end{equation}
-其中$\theta(\beta)$由式(\ref{VBTYUJI40})确定，称$\hat{U}(\beta)$为\textbf{热转换算符}，这是幺正的
+\begin{equation}\ket{0,\beta}=\hat{U}(\beta)\ket{0,\tilde{0}},\quad \hat{U}(\beta)=\exp(-i\hat{X}(\theta)):\mathscr H\otimes \tilde{\mathscr H}\to\mathscr H(\beta).\label{23tgEDg}\end{equation}
+其中$\theta(\beta)$由式(\ref{VBTYUJI40})确定，称$\hat{U}(\beta)$为\textbf{热转换算符}，这是一个幺正同构算符
 $$\hat{U}^\dagger(\beta)=\exp(i\hat{X}^\dagger(\theta))=\exp(i\hat{X}(\theta))=\hat{U}^{-1}(\beta).$$
 这样，我们就确定了以自由零温双真空表示的自由热真空，它使得我们可以直接从已知的零温自由场，通过加倍真空态并作用$\hat{U}(\beta)$直接得到热场。并且由于零温自由场是时空演化的，因此\textsl{TFD}也直接给出非平衡的演化热场，这比\textsl{CTP}形式要直接的多。\\
 \\
 既然零温态可以通过$\hat{U}(\beta)$给出热态，那自然算符也可以变换。参考绘景变换，我们将$\hat{U}(\beta)$类比演化算符，对于$\mathscr H$上的任意算符$\hat{A}$做变换
-\begin{equation}\hat{A}(\beta)=\hat{U}^\dagger(\beta)\hat{A}\hat{U}(\beta),\end{equation}
+\begin{equation}\hat{A}(\beta)=\hat{U}^\dagger(\beta)\hat{A}\hat{U}(\beta),\label{Pinsfgg}\end{equation}
 满足均值的变换
 \begin{equation}\mel**{0,\beta}{\hat{A}}{0,\beta}=\mel**{0,\tilde{0}}{\hat{A}(\beta)}{0,\tilde{0}}.\end{equation}
 不妨称之为\textbf{热动力学绘景}。对于湮灭算符$\hat{a}$，我们展开绘景变换
@@ -14829,19 +14829,21 @@ $$\hat{a}^{(2)}(\beta)\ket{0,\tilde{0}}=\qty(\hat{X}\hat{a}\hat{X}-\frac{1}{2}\h
 \begin{equation}\begin{aligned}&\hat{\tilde{a}}(\beta)=\hat{\tilde{a}}\cos\theta(\beta)+\hat{a}^\dagger\sin\theta(\beta);\\&\hat{a}^\dagger(\beta)=\hat{a}^\dagger\cos\theta(\beta)-\hat{\tilde{a}}\sin\theta(\beta);\\&\hat{\tilde{a}}^\dagger(\beta)=\hat{\tilde{a}}^\dagger\cos\theta(\beta)+\hat{a}\sin\theta(\beta).\end{aligned}\end{equation}
 这就是\textsl{TFD}的\textsl{Bogoliubov}变换，不妨称为\textbf{热\textsl{Bogoliubov}变换}，因为这些是针对占有数算符的变换，请读者自行验证它们满足费米反对易性，并且容易证明$\ket{0,\beta}$是热动力学绘景的真空
 \begin{equation}\hat{\tilde{a}}(\beta)\ket{0,\beta}=0,\quad \hat{a}(\beta)\ket{0,\beta}=0.\end{equation}
+这给出
+\begin{equation}\hat{a}=\hat{\tilde{a}}^\dagger\tan\theta(\beta)=\hat{\tilde{a}}^\dagger\exp(-\beta\omega/2),\quad \hat{\tilde{a}}=-\hat{a}^\dagger\exp(-\beta\omega/2).\label{234RFVbb}\end{equation}
 但需要强调的是，这和我们前文中的\textsl{Bogoliubov}变换均不同。因为前文是为了对角化\textit{Hermitian}算符，而此处则是态变换诱导的算符变换，两者共享一个数学结构，但物理含义不同。进一步考虑矩阵形式，参考式(\ref{namnpp1})引入\textsl{Nambu}基，这里我们将$\tilde{\mathscr H}$类比$-\vb{k}$表象算符
 \begin{equation}\bm{\Psi}=\mqty(\hat{a}\\ \hat{\tilde{a}}^\dagger),\quad \widetilde{\bm{\Psi}}=\mqty(\hat{\tilde{a}}^\dagger\\ \hat{a})\implies \widetilde{\bm{\Psi}}^\dagger=\mqty(\hat{\tilde{a}}& \hat{a}^\dagger),\quad i\hat{X}(\beta)=\theta(\beta)\widetilde{\bm{\Psi}}^\dagger\mqty(\dmat{1,-1})\bm{\Psi},\end{equation}
-其中按飘号的平方恒等有(\ref{Cfertg4g5})
-\begin{equation}\hat{\tilde{\tilde{a}}}=\hat{a},\label{Frghk}\end{equation}
+其中按飘号的平方恒等(\ref{Cfertg4g5})有
+\begin{equation}\hat{\tilde{\tilde{a}}}=\hat{a},\end{equation}
 则我们得到
-\begin{equation}\bm{\Psi}(\beta)=\mqty(\hat{a}(\beta)\\ \hat{\tilde{a}}^\dagger(\beta))=\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))\mqty(\hat{a}\\ \hat{\tilde{a}}^\dagger)=\vb{R}(\theta)\bm{\Psi},\quad \widetilde{\bm{\Psi}}(\beta)=\vb{R}^{-1}(\theta)\widetilde{\bm{\Psi}}.\end{equation}
-其中$\vb{R}(\theta)=\displaystyle\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))$就是通常的旋转矩阵，对比\textsl{Keyldsh}旋转(\ref{haRT455++64sFFG})可以看到，这是热角度$\theta(\beta)=\pi/4$的特殊情形，所以\textsl{CTP}形式形如\textsl{TFD}但不完全一致。我们也可以解释式(\ref{Frghk})的来源，双重$\tilde{\tilde{\cdot}}$可以看作从正分支到反分支再回到正分支，因而相同。\\
+\begin{equation}\bm{\Psi}(\beta)=\mqty(\hat{a}(\beta)\\ \hat{\tilde{a}}^\dagger(\beta))=\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))\mqty(\hat{a}\\ \hat{\tilde{a}}^\dagger)=\bm{\Gamma}(\theta)\bm{\Psi},\quad \widetilde{\bm{\Psi}}(\beta)=\widetilde{\bm{\Psi}}\bm{\Gamma}^{-1}(\theta).\label{FQF234gf00}\end{equation}
+其中$\bm{\Gamma}(\theta)=\displaystyle\mqty(\cos\theta(\beta)&-\sin\theta(\beta)\\ \sin\theta(\beta)&\cos\theta(\beta))$就是通常的旋转矩阵，对比\textsl{Keyldsh}旋转(\ref{haRT455++64sFFG})可以看到，这是热角度$\theta(\beta)=\pi/4$的特殊情形，所以\textsl{CTP}形式形如\textsl{TFD}但不完全一致。\\
 \\
 这样，我们就得到自由热态空间$\mathscr H(\beta)$，通过热动力学绘景的占有数算符可以构造基
 \begin{equation}\tilde{\mathscr H}(\beta)=\text{Span}\qty{\ket{0,\beta},\hat{a}^\dagger(\beta)\ket{0,\beta},\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta},\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}}.\end{equation}
 其中四个基对应四个自由真空双态(\ref{Raf35h0})，不难看到$\hat{a}^\dagger(\beta)\ket{0,\beta}$就是其中的激发态。对于双态，不难注意到我们有
 \begin{equation}\hat{a}\ket{1,\tilde{1}}=\hat{\tilde{a}}^\dagger\ket{0,\tilde{0}},\quad \hat{a}^\dagger\ket{0,\tilde{0}}=\hat{\tilde{a}}\ket{1,\tilde{1}},\end{equation}
-也就是说湮灭一个处于$\mathscr H$中的粒子，等价与产生一个在$\tilde{\mathscr H}$中的粒子，反之亦然。类似的对于热动力学绘景我们也有
+也就是说湮灭一个处于$\mathscr H$中的粒子，等价与产生一个在$\tilde{\mathscr H}$中的粒子，反之亦然，这在形式上和飘号的反线性作用(\ref{Vv3t45th0})相同，或者也可以解释为\emph{粒子—空穴对应}。类似的对于热动力学绘景我们也有
 \begin{equation}\hat{a}(\beta)\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}=\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta},\quad \hat{a}^\dagger(\beta)\ket{0,\beta}=\hat{\tilde{a}}(\beta)\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}.\end{equation}
 这是不难验证的，比如第一式
 $$\hat{a}(\beta)\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}=\qty[1-\hat{a}^\dagger(\beta)\hat{a}(\beta)]\hat{\tilde{a}}^\dagger(\beta)=\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}+\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\hat{a}(\beta)\ket{0,\beta}=\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}.$$
@@ -14853,8 +14855,8 @@ $$\hat{a}(\beta)\hat{a}^\dagger(\beta)\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta
 $$\begin{aligned}&\hat{N}(\beta)=\hat{n}\cos^2\theta(\beta)+\qty(1-\hat{\tilde{n}})\sin^2\theta(\beta)-\qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger+\hat{\tilde{a}}\hat{a})\cos\theta(\beta)\sin\theta(\beta),\\& \hat{\tilde{N}}(\beta)=\hat{\tilde{n}}\cos^2\theta(\beta)+\qty(1-\hat{n})\sin^2\theta(\beta)-\qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger+\hat{\tilde{a}}\hat{a})\cos\theta(\beta)\sin\theta(\beta).\end{aligned}$$
 两式相减，得到
 \begin{equation}\hat{N}(\beta)-\hat{\tilde{N}}(\beta)=\hat{n}-\hat{\tilde{n}},\end{equation}
-从而我们立马得到$\mel**{0,\beta}{\hat{n}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{n}}}{0,\beta}$。同时还能注意到，$\mathscr H(\beta)$中的\textit{Hamiltonian}可以写作
-\begin{equation}\hat{H}(\beta)=\omega\qty[\hat{N}(\beta)-\hat{\tilde{N}}(\beta)]=\hat{H}-\hat{\tilde{H}},\end{equation}
+从而我们立马得到$\mel**{0,\beta}{\hat{n}}{0,\beta}=\mel**{0,\beta}{\hat{\tilde{n}}}{0,\beta}$。根据式(\ref{OTH3r0})，$\mathscr H(\beta)$中的\textit{Hamiltonian}为
+$$\hat{H}(\beta)=\hat{H}-\hat{\tilde{H}}=\omega\qty[\hat{N}(\beta)-\hat{\tilde{N}}(\beta)],$$
 容易验证$\tilde{\mathscr H}(\beta)$中的热态是$\hat{H}(\beta)$的本征态，若只用$\hat{N}(\beta)$则$\hat{\tilde{a}}^\dagger(\beta)\ket{0,\beta}$不能顾及到，反之亦然。再计算额外项$\hat{a}^\dagger\hat{\tilde{a}}^\dagger+\hat{\tilde{a}}\hat{a}$的热真空均值
 $$\begin{aligned}\mel**{0,\beta}{\hat{a}^\dagger\hat{\tilde{a}}^\dagger+\hat{\tilde{a}}\hat{a}}{0,\beta}&=\mel**{0,\tilde{0}}{\hat{U}^\dagger(\theta)\qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger+\hat{\tilde{a}}\hat{a})\hat{U}(\theta)}{0,\tilde{0}}\\&=\mel**{0,\tilde{0}}{\widetilde{\bm{\Psi}}^\dagger(\beta)\bm{\Psi}(\beta)}{0,\tilde{0}}=2\cos\theta(\beta)\sin\theta(\beta),\end{aligned}$$
 简记$\mel**{0,\beta}{\hat{n}(\beta)}{0,\beta}=n(\beta)$，则$\hat{N}(\beta)$的真空均值给出
@@ -14863,10 +14865,70 @@ $$\mel**{0,\beta}{\hat{N}(\beta)}{0,\beta}=n(\beta)\cos^2\theta(\beta)+\qty(1-n(
 \begin{equation}n(\beta)=\frac{2\cos^2\theta(\beta)\sin^2\theta(\beta)-\sin^2\theta(\beta)}{\cos^2\theta(\beta)-\sin^2\theta(\beta)}=\sin^2\theta(\beta),\end{equation}
 其中正弦值由式(\ref{VBTYUJI40})确定，也就是\textsl{FD}分布。因此通过热\textsl{Bogoliubov}变换，我们可以从热态空间出发，通过真空反推场的热统计性质，并且我们看到热激发态是独立于统计出现的。\\
 \\
-下面我们考察，相互作用费米子的\textsl{TFD}表述。
+下面我们考察玻色子的\textsl{TFD}表述。引入玻色占有数算符$\qty{\hat{a},\hat{a}^\dagger}$和$\qty{\hat{\tilde{a}},\hat{\tilde{a}}^\dagger}$，同样的用能级(\ref{QtyE23RFc})，由于玻色子没有占有数限制，因此配分函数为
+$$Z=\sum_{n=0}^\infty\exp(-n\beta\omega)=\frac{1}{1-\exp(-\beta\omega)}.$$
+于是自由热真空由式(\ref{Cwqed840'})给出
+\begin{equation}\ket{0,\beta}=\sqrt{1-\exp(-\beta\omega)}\sum_{n=0}^\infty\exp(-\frac{n\beta\omega}{2})\ket{n,\tilde{n}}.\end{equation}
+不难验证，这给出正确的\textsl{BE}分布
+\begin{equation}\mel**{0,\beta}{\hat{a}^\dagger\hat{a}}{0,\beta}=\frac{1}{Z}\sum_nn\exp(-n\beta\omega)=\frac{1}{\exp(\beta\omega)-1}.\end{equation}
+为了类似费米子情形，使得系数能直接给出\textsl{BE}分布，我们需要一个分母。为此注意到系数$1-x^2$在变量代换后，能给出一个分数
+$$1-\tanh^2(\theta)=\frac{\cosh^2(\theta)-\sinh^2(\theta)}{\cosh^2(\theta)}=\frac{1}{\cosh^2(\theta)},$$
+因此我们做变量代换，令$\tanh\theta(\beta)=\exp(-\beta\omega/2)$，则我们得到由双曲函数定义的热角度
+\begin{equation}\begin{aligned}&\cosh\theta(\beta)=\frac{1}{\sqrt{1-\tanh^2(\theta)}}=\frac{1}{\sqrt{1-\exp(-\beta\omega)}},\\& \sinh\theta(\beta)=\cosh\theta(\beta)\tanh\theta(\beta)=\frac{\exp(-\beta\omega/2)}{\sqrt{1-\exp(-\beta\omega)}}=\frac{1}{\sqrt{\exp(\beta\omega)-1}}.\end{aligned}\end{equation}
+于是我们看到$\sinh^2\theta(\beta)=\expval{n}$，这和费米子的热角度(\ref{VBTYUJI40})一样。类似费米子对真空双态的变换(\ref{23tgEDg})，我们同样对玻色子在形式上写出变换
+$$\ket{0,\beta}=\hat{B}(\beta)\ket{0,\tilde{0}}=\sqrt{1-\exp(-\beta\omega)}\qty(\ket{0,\tilde{0}}+\sum_{n=1}^\infty\exp(-\frac{n\beta\omega}{2})\ket{n,\tilde{n}}).$$
+再利用产生算符将多占有数态全部归零
+\begin{equation}\ket{n,\tilde{n}}=\frac{1}{n!}\qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger)^n\ket{0,\tilde{0}},\end{equation}
+我们得到
+\begin{equation}\begin{aligned}\ket{0,\beta}&=\sqrt{1-\exp(-\beta\omega)}\sum_{n=0}^\infty\frac{1}{n!}\exp(-\frac{n\beta\omega}{2})\qty(\hat{a}^\dagger\hat{\tilde{a}}^\dagger)^n\ket{0,\tilde{0}}\\&=\sqrt{1-\exp(-\beta\omega)}\exp[\exp(-\frac{\beta\omega}{2})\hat{a}^\dagger\hat{\tilde{a}}^\dagger]\ket{0,\tilde{0}}.\end{aligned}\label{BJ;'QEG}\end{equation}
+则算符为
+$$\hat{B}(\beta)=\frac{1}{\cosh\theta(\beta)}\exp(\tanh\theta(\beta)\hat{a}^\dagger\hat{\tilde{a}}^\dagger).$$
+可以从占有数算符的对易关系中算出，玻色子双态系统的对称性是$SU(1,1)$，定义为
+\begin{equation}SU(1,1)=\qty{g=\mqty(\alpha&\beta\\ \beta^*&\alpha^*)\middle\vert\alpha,\beta\in\mathbb C,\abs{\alpha}^2-\abs{\beta}^2=1}.\end{equation}
+这一点也可以直接从第\ref{13ffrFG}节玻色子的\textsl{Bogoliubov}变换看到，它是伪幺正的。对于这个群，其\textsl{Lie}代数生成元用占有数算符写为
+\begin{equation}K^{}_+=\hat{a}^\dagger\hat{\tilde{a}}^\dagger,\quad K^{}_-=\hat{\tilde{a}}\hat{a},\quad K^{}_0=\frac{1}{2}\qty(\hat{n}+\hat{\tilde{n}}+1).\end{equation}
+我们不加证明的，引入群$SU(1,1)$对上述三个生成元的\textsl{Gau\ss}分解，具体技术细节可以参考\cite{VR2Gvdb}
+\begin{equation}\exp(-\theta(\beta)\qty(K^{}_--K^{}_+))=\exp(\tanh\theta(\beta)K^{}_+)\qty(\cosh\theta(\beta))^{-2K^{}_0}\exp(-\tanh\theta(\beta)K^{}_-).\end{equation}
+由定义(\ref{23tgEDg})，不难看到上式左侧就是热转换算符$\hat{U}(\beta)=\exp(-\theta(\beta)\qty(K^{}_--K^{}_+))$，这样作用到真空双态上得到
+$$\hat{U}(\beta)\ket{0,\tilde{0}}=\exp(\tanh\theta(\beta)K^{}_+)\qty(\cosh\theta(\beta))^{-2K^{}_0}\exp(-\tanh\theta(\beta)K^{}_-)\ket{0,\tilde{0}}.$$
+考虑到$K^{}_-\ket{0,\beta}=0$，以及$K^{}_0$中的真空粒子数均为零，我们得到
+$$\exp(-\tanh\theta(\beta)K^{}_-)\ket{0,\beta}=\ket{0,\beta},\quad \qty(\cosh\theta(\beta))^{-2K^{}_0}\ket{0,\beta}=\qty(\cosh\theta(\beta))^{-1},$$
+进而得到热转换
+$$\hat{U}(\beta)\ket{0,\tilde{0}}=\frac{1}{\cosh\theta(\beta)}\exp(\tanh\theta(\beta)\hat{a}^\dagger\hat{\tilde{a}}^\dagger)\ket{0,\tilde{0}}=\hat{B}(\beta)\ket{0,\tilde{0}}=\ket{0,\beta}.$$
+结合式(\ref{BJ;'QEG})，这就给出热真空的变换
+\begin{equation}\ket{0,\beta}=\hat{B}(\beta)\ket{0,\tilde{0}}=\hat{U}(\beta)\ket{0,\tilde{0}}.\end{equation}
+于是我们就回到费米子情形(\ref{23tgEDg})，这里简单说明，为何费米子的推导非常自然，但玻色子却需要依靠群结构得到。本质上是因为，费米反对易使得算符有界，归一化下很自然的就得到三角函数。而玻色子由于无限制使得算符无界，因此只能得到双曲函数，虽然最后的结果在形式上只是$\theta\to i\theta$，但过程是不可忽略的，因为这个代换并不显然，并且我们也看到最终$\hat{U}(\beta)$并没有改变，若强行做上述代换则会出错。\\
+\\
+进一步考察代数结构，首先就是热态空间，对于玻色子这是无穷维的
+\begin{equation}\mathscr H(\beta)=\text{Span}\qty{\frac{\qty(\hat{a}^\dagger(\beta))^n}{\sqrt{n!}}\frac{\qty(\hat{\tilde{a}}^\dagger(\beta))^{\tilde{n}}}{\sqrt{n!}}\ket{0,\beta}\middle\vert 0\leq n\leq\infty}.\end{equation}
+自然的，玻色子系统没有粒子—空穴对应，这和通常的玻色系统是相同的。可以验证玻色热占有数算符满足玻色对易关系，且可以证明
+$$\quad \hat{U}(\beta):\mathscr H\otimes \tilde{\mathscr H}\cong\mathscr H(\beta)$$
+同样是幺正同构，只是需要使用无穷维空间的算子分析，这里不展开。对于算符我们同样有绘景变换(\ref{Pinsfgg})。由于已知玻色\textsl{Bogoliubov}变换是伪幺正的，不妨取式(\ref{fenkuai})为最简单的实数矩阵，其热形式为
+\begin{equation}\bm{\Gamma}(\beta)=\mqty(\cosh\theta(\beta)&-\sinh\theta(\beta)\\ -\sinh\theta(\beta)&\cosh\theta(\beta))=\bm{\Gamma}^{-1}(\beta).\end{equation}
+按照式(\ref{FQF234gf00})，我们得到玻色子的热\textsl{Bogoliubov}变换
+\begin{equation}\bm{\Psi}(\beta)=\mqty(\hat{a}(\beta)\\ \hat{\tilde{a}}^\dagger(\beta))=\bm{\Gamma}(\beta)\bm{\Psi},\quad \widetilde{\bm{\Psi}}(\beta)=\mqty(\hat{\tilde{a}}(\beta)& \hat{a}^\dagger(\beta))=\widetilde{\bm{\Psi}}\bm{\Gamma}^{-1}(\theta).\end{equation}
+具体写出
+\begin{equation}\begin{aligned}&\hat{a}(\beta)=\hat{a}\cosh\theta(\beta)-\hat{\tilde{a}}^\dagger\sinh\theta(\beta);\\&\hat{\tilde{a}}(\beta)=\hat{\tilde{a}}\cosh\theta(\beta)-\hat{a}^\dagger\sinh\theta(\beta);\\&\hat{a}^\dagger(\beta)=\hat{a}^\dagger\cosh\theta(\beta)-\hat{\tilde{a}}\sinh\theta(\beta);\\&\hat{\tilde{a}}^\dagger(\beta)=\hat{\tilde{a}}^\dagger\cosh\theta(\beta)-\hat{a}\sinh\theta(\beta).\end{aligned}\end{equation}
+读者可以自行打开级数验证符号。同样的可以证明，在热态空间$\mathscr H(\beta)$内我们有
+$$\hat{a}(\beta)\ket{0,\beta}=0,\quad \hat{\tilde{a}}(\beta)\ket{0,\beta}=0,$$
+也就是热动力学绘景下的真空，并且热态空间同样是$\hat{H}(\beta)=\hat{H}-\hat{\tilde{H}}$的本征空间。这给出
+\begin{equation}\hat{a}=\hat{\tilde{a}}^\dagger\tanh\theta(\beta)=\hat{\tilde{a}}^\dagger\exp(-\beta\omega/2),\quad \hat{\tilde{a}}=\hat{a}^\dagger\exp(-\beta\omega/2).\end{equation}
+这和式(\ref{234RFVbb})在代数结构上相同。需要说明的是，这里涉及无穷维空间分析，也是群结构介入的原因之一，后续在动量表象的场位型算符中还能看到类似的结构。\\
+\\
+最后，我们总结一下\textsl{TFD}的代数结构。对于一个具有$\hat{H}=\omega\hat{a}^\dagger\hat{a}$的自由平衡全同粒子系统，
+\begin{itemize}\item 热角度$\theta(\beta)$：费米\,$\exp(-\beta\omega/2)=\tan\theta(\beta)$，玻色\,$\exp(-\beta\omega/2)=\tanh\theta(\beta)$。\item 物理湮灭算符$\hat{a}$：费米和玻色一样，都是\begin{equation}\hat{a}\ket{0,\beta}=\hat{\tilde{a}}^\dagger\exp(-\beta\omega/2)\ket{0,\beta}=\hat{\tilde{a}}^\dagger\exp(-\beta\hat{H}(\beta)/2)\ket{0,\beta};\end{equation}\item 飘号态湮灭算符$\hat{\tilde{a}}$：玻色符号为正，费米符号为负，总结为\begin{equation}\hat{\tilde{a}}\ket{0,\beta}=(-1)^{\abs{a}}\hat{a}^\dagger\exp(-\beta\omega/2)\ket{0,\beta}=(-1)^{\abs{a}}\hat{a}^\dagger\exp(-\beta\hat{H}(\beta)/2)\ket{0,\beta}.\end{equation}其中$\abs{a}$是算符的\textsl{Grassmann}势，费米为$1$，玻色为$0$；\item 对易性：在热态空间中，对于式(\ref{QtyE23RFc})型的\textit{Hamiltonian}，我们有\begin{equation}\comm{\hat{H}(\beta)}{\hat{a}}=-\omega\hat{a},\quad \comm{\hat{H}(\beta)}{\hat{\tilde{a}}}=\omega\hat{\tilde{a}},\quad \comm{\hat{H}(\beta)}{\hat{a}^\dagger}=\omega\hat{a}^\dagger,\quad \comm{\hat{H}(\beta)}{\hat{\tilde{a}}^\dagger}=-\omega\hat{a}.\end{equation}\end{itemize}
+以上就是占有数算符的飘号变换规则，当然这些都可以从第\ref{WVhV5y53}节中，从能量表象出发得到的一般算符的变换规则得到，请读者自行写出。还是需要强调，上述理论只针对自由平衡情形，对于相互作用和非平衡需要额外处理。
 
-\subsubsection{玻色子的热场动力学}
+
+
+
+
+
+
+
+
 \subsubsection{波函数场的热场动力学}
+\subsubsection{相互作用热场动力学}
 \subsubsection{热场动力学中的响应和耗散}
 \subsection{线性响应下的输运系数}
 \subsection{临界点附近的响应发散}
@@ -17150,6 +17212,7 @@ $$I=\oint y^{}_i\dd x^i,$$
 \bibitem{VVB6--.78} Leaf, Boris. \emph{Weyl Transformation and the Classical Limit of Quantum Mechanics}. 1968. J. Mathematical Physics. January; 9 (1); 65-72. ISSN 0022-2488; \url{https://doi.org/10.1063/1.1664478}.
 \bibitem{VnmI--*} Rundle, Russell; Everitt, Mark. \emph{Overview of the Phase Space Formulation of Quantum Mechanics with Application to Quantum Technologies}. 2021/04/01. Advanced Quantum Technologies. Vol 4. \url{https://doi.org/10.1002/qute.202100016}.
 \bibitem{Curt//..ht} Curtright, Thomas; Fairlie, David; Zachos, Cosmas. (2016). A Concise Treatise on Quantum Mechanics in Phase Space. (1st ed.). World Scientific Publishing Co Pte Ltd. ISBN-13 978-9-814-52043-0.
+\bibitem{VR2Gvdb} Truax, D. Rodney. \emph{Baker-Campbell-Hausdorff relations and unitarity of SU(2) and SU(1,1) squeeze operators}. Phys. Rev. D. 1985; 8 (31); 1988--1991. \url{https://link.aps.org/doi/10.1103/PhysRevD.31.1988} 
 \bibitem{Cvqe12} Rammer, J. (2007). Quantum Field Theory of Non-equilibrium States. Cambridge: Cambridge University Press. ISBN 978-0-511-61895-6.
 \bibitem{NbCF} Roger G. Newton. \emph{Optical theorem and beyond}. Am. J. Phys. 1 July 1976; 44 (7): 639–642. \url{https://doi.org/10.1119/1.10324}.
 \bibitem{Lbnlp} Philippe, Francesco.; Pierre, Mathieu.; David, Sénéchal. (1996). Conformal Field Theory. (1st ed.). Springer-Verlag New York, Inc. ISBN 978-0-387-94785-3.
